@@ -67,7 +67,11 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 
 ### Jenkins Plugin ###
 
-> If you want to monitor a [Jenkins](http://jenkins-ci.org/) server, you can install JavaMelody by pointing and clicking with a [Jenkins plugin](http://wiki.jenkins-ci.org/display/Jenkins/Monitoring). For this, open Jenkins and click "Manage Jenkins", "Manage plugins", "Available" then check the plugin called "Monitoring" and click the "Install" button at the bottom of the page. Restart Jenkins after the installation of the plugin. You can then open the report from the "Manage Jenkins" page or from the address `http://yourhost/monitoring`. You can also open the report for the nodes from the address `http://yourhost/monitoring/nodes`. That's it.
+> If you want to monitor a [Jenkins](http://jenkins-ci.org/) server, you can install JavaMelody by pointing and clicking with a [Jenkins plugin](http://wiki.jenkins-ci.org/display/Jenkins/Monitoring).
+
+> For this, open Jenkins and click "Manage Jenkins", "Manage plugins", "Available" then check the plugin called "Monitoring" and click the "Install" button at the bottom of the page. Restart Jenkins after the installation of the plugin.
+
+> You can then open the report from the "Manage Jenkins" page or from the address `http://yourhost/monitoring`. You can also open the report for the nodes from the address `http://yourhost/monitoring/nodes`. That's it.
 
 ### Atlassian JIRA, Confluence and Bamboo Plugin ###
 
