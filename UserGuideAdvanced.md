@@ -1,4 +1,4 @@
-# Advanced documentation of Java Melody #
+# Advanced documentation of JavaMelody #
 
 For standard documentation, see [UserGuide](UserGuide.md)
 
