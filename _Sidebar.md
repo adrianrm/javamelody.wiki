@@ -2,7 +2,6 @@
 * [Screenshots](Screenshots)
 * [Donate](Donate)
 
-***
 * [Release notes](ReleaseNotes)
 * [User's guide](UserGuide)
 * [Advanced user's guide](UserGuideAdvanced)
