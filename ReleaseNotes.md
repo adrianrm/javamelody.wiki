@@ -1,7 +1,7 @@
 ### Next release (master) ###
 
-  * fix: check if async before flushing the response, ([2bb18a6](../../commit/2bb18a6f2d7aefdbf8eda489fd68f57487e67570) thanks to _Mark Thomas_)
-  * fix [issue 338](../../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (thanks to _Violeta Georgieva_). The [web.xml example](../wiki/UserGuide.md#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
+  * fix: check if async before flushing the response, ([2bb18a6](../commit/2bb18a6f2d7aefdbf8eda489fd68f57487e67570) thanks to _Mark Thomas_)
+  * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
   * fix: in latest JIRA versions, monitoring report outputs garbage (gzip compression is now enabled by default in JIRA)
 
 ### 1.56.0 ###
@@ -12,8 +12,8 @@
   * fix [issue 460](../../issues/460): In WildFly 8.2, "ClassNotFoundException: Can't find a delegate" when monitoring JPA
   * fix [issue 477](../../issues/477): In the processes list, CPU and Command are sometimes in the wrong column
   * added: MULTILINE & DOTALL flags for transform-patterns regexps ([issue 474](../../issues/474), thanks to _Michal Bergmann_).
-  * doc added: Example of [embedding JavaMelody in a standalone application](UserGuideAdvanced#Embedding_in_a_standalone_app.md) (non webapp), thanks to _Philip Zeyliger_ and _let4time_
-  * doc updated: Examples of web.xml and of context-param updated in the [user's guide](UserGuide#2._web.xml_file.md) to be sure that parameters are not ignored in some case of webapp v3.1 with JDK8 ([issue 459](../../issues/459)).
+  * doc added: Example of [embedding JavaMelody in a standalone application](UserGuideAdvanced#embedding-javamelody-in-a-standalone-app) (non webapp), thanks to _Philip Zeyliger_ and _let4time_
+  * doc updated: Examples of web.xml and of context-param updated in the [user's guide](UserGuide#2-webxml-file) to be sure that parameters are not ignored in some case of webapp v3.1 with JDK8 ([issue 459](../../issues/459)).
   * Sources from [SVN](http://javamelody.googlecode.com/svn/trunk/javamelody-core/) are now mirrored in Github: https://github.com/evernat/javamelody. The Github mirror is synchronized once a day by this Jenkins [job](https://javamelody.ci.cloudbees.com/job/svn_to_git_mirroring/). (This mirror does not include [Jenkins](https://github.com/jenkinsci/monitoring-plugin), [Liferay](https://github.com/evernat/liferay-javamelody), [Grails](https://github.com/evernat/grails-melody-plugin) and [Sonar](https://github.com/evernat/sonar-javamelody) plugins.)
 
   * Contributors to code can fork the github mirror [repository](https://github.com/evernat/javamelody) and submit [pull requests](https://github.com/evernat/javamelody/pulls): the diff of the PR will be merged into SVN. Or contributors can still checkout from [SVN](http://javamelody.googlecode.com/svn/trunk/) and submit patches in [issues](https://code.google.com/p/javamelody/issues/list) as before.
@@ -41,10 +41,10 @@
   * fix [issue 342](../../issues/342): In JIRA logs since JIRA v6.0.8, "RuntimeException converting item 'net.bull.javamelody:net.bull.javamelody.jira-web-item' to Simple link"
   * fix [issue 439](../../issues/439): Display Linux version in "System informations", and not "Linux unknown"
   * improved: Portuguese translation ([revision 3885](https://code.google.com/p/javamelody/source/detail?r=3885), thanks to _Fernando Boaglio_)
-  * added: new parameter "sampling-included-packages" for a white list in [cpu hotspots](UserGuideAdvanced#Enable_Hotspots_detection.md), instead of using the "sampling-excluded-packages" parameter ([issue 424](../../issues/424), thanks to _alf.hogemark_)
+  * added: new parameter "sampling-included-packages" for a white list in [cpu hotspots](UserGuideAdvanced#Enable-Hotspots-detection), instead of using the "sampling-excluded-packages" parameter ([issue 424](../../issues/424), thanks to _alf.hogemark_)
   * added: new parameter "authorized-users" for **BASIC authentication** with username and password to access the reports in the monitored webapp or in the optional collect server ([revision 3890](https://code.google.com/p/javamelody/source/detail?r=3890), [revision 3914](https://code.google.com/p/javamelody/source/detail?r=3914), thanks to _Benjamin Durand_).
 
-If you want BASIC auth but do no want to [use a realm and "security-constraint" in web.xml](UserGuide#16._Security.md), you can add the parameter "**authorized-users**" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6._Optional_parameters.md). For example in your WEB-INF/web.xml file:
+If you want BASIC auth but do no want to [use a realm and "security-constraint" in web.xml](UserGuide#16-security), you can add the parameter "**authorized-users**" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example in your WEB-INF/web.xml file:
 ```
 	<filter>
 		<filter-name>javamelody</filter-name>
@@ -96,11 +96,11 @@ If you want BASIC auth but do no want to [use a realm and "security-constraint" 
   * fix from [grails PR 16](https://github.com/evernat/grails-melody-plugin/pull/16): In the JavaMelody Grails plugin, getting the disabled property from the grails javamelody config when running test-app (thanks to _stiancor_)
   * fix: the optional collector server may stop collecting in case of errors in notifications ([revision 3703](https://code.google.com/p/javamelody/source/detail?r=3703))
   * improved: In the US, depending on the browser's language or on the javamelody parameter "locale", the paper size is now Letter in the US, instead of A4 like in the other countries. ([revision 3679](https://code.google.com/p/javamelody/source/detail?r=3679), thanks to _Dennis_)
-  * improved css styles: font finally fixed to Arial/Helvetica ([revision 3718](https://code.google.com/p/javamelody/source/detail?r=3718)). Note: You can [customize styles and other resources](UserGuideAdvanced#Customizing_styles,_icons_and_other_resources_in_the_html_report.md).
+  * improved css styles: font finally fixed to Arial/Helvetica ([revision 3718](https://code.google.com/p/javamelody/source/detail?r=3718)). Note: You can [customize styles and other resources](UserGuideAdvanced#customizing-styles-icons-and-other-resources-in-the-html-reports).
 
-  * added: **Menu**. A floating button is available on the right of the main report to drag a menu in or out. The menu displays the list of chapters in the report and allows to jump easily between them, see [Demo](Demo.md) ([revision 3705](https://code.google.com/p/javamelody/source/detail?r=3705)).
+  * added: **Menu**. A floating button is available on the right of the main report to drag a menu in or out. The menu displays the list of chapters in the report and allows to jump easily between them ([revision 3705](https://code.google.com/p/javamelody/source/detail?r=3705)).
   * added: **Custom reports**. You can now include links to your custom reports in the floating menu described above.
-For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide#6._Optional_parameters.md). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
+For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide#6-optional-parameters). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
 For example:
 ```
 		<init-param>
@@ -163,7 +163,7 @@ But if that's not the case of if you want to force the implementation set the pr
 ### 1.49.0 ###
 
   * fix [issue 367](../../issues/367): soap error, in java 1.5
-  * fix ~~[liferay issue 2](https://github.com/evernat/liferay-javamelody/issues/2)~~: The [Liferay plugin](UserGuide#Liferay_Plugin.md) v1.48.0 does not work with Liferay 6.2.0 GA1 CE
+  * fix ~~[liferay issue 2](https://github.com/evernat/liferay-javamelody/issues/2)~~: The [Liferay plugin](UserGuide#liferay-plugin) v1.48.0 does not work with Liferay 6.2.0 GA1 CE
   * fix [issue 361](../../issues/361): InvocationTargetException when Accessing Monitoring URL on JIRA, with v1.48.0
   * improved: In the [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody), display the usernames in the list of http sessions ([revision 3590](https://code.google.com/p/javamelody/source/detail?r=3590))
   * improved: When I call the "Invalidate http sessions" action, invalidate all sessions except mine (I can still invalidate my session individually after that, [revision 3591](https://code.google.com/p/javamelody/source/detail?r=3591))
@@ -173,7 +173,7 @@ But if that's not the case of if you want to force the implementation set the pr
     * Heap histogram of that node
     * Actions for GC, heap dump
     * (~~[JENKINS-20935](https://issues.jenkins-ci.org/browse/JENKINS-20935)~~, with help from _Oleg Nenashev_)
-  * improved css styles with the come back of shadows in Firefox and with hovers for images, see [Demo](Demo.md) ([revision 3614](https://code.google.com/p/javamelody/source/detail?r=3614)). Note: You can [customize styles and other resources](UserGuideAdvanced#Customizing_styles,_icons_and_other_resources_in_the_html_report.md).
+  * improved css styles with the come back of shadows in Firefox and with hovers for images ([revision 3614](https://code.google.com/p/javamelody/source/detail?r=3614)). Note: You can [customize styles and other resources](UserGuideAdvanced#customizing-styles-icons-and-other-resources-in-the-html-reports).
 
 ### 1.48.0 ###
 
@@ -182,8 +182,8 @@ But if that's not the case of if you want to force the implementation set the pr
   * fix [issue 354](../../issues/354): With the java update 1.7\_u45, the **Desktop app** of the monitoring does not start
   * fix [issue 355](../../issues/355): ClassNotFoundException when serializing session breaks the sessions view
   * fix [issue 350](../../issues/350): Hotspots are not being gathered when using centralized monitoring (with help from _kalnas2_)
-  * fix: In the [Liferay plugin](UserGuide#Liferay_Plugin.md), to secure the access to the monitoring page, authentication and portal "Administrator" role is now required.
-  * [Source](https://github.com/evernat/liferay-javamelody), [downloads](https://github.com/evernat/liferay-javamelody/releases) and [issues](https://github.com/evernat/liferay-javamelody/issues?page=1&state=open) of the [Liferay plugin](UserGuide#Liferay_Plugin.md) are moved to GitHub. You can submit [pull requests](https://github.com/evernat/liferay-javamelody/pulls) to fix issues.
+  * fix: In the [Liferay plugin](UserGuide#liferay-plugin), to secure the access to the monitoring page, authentication and portal "Administrator" role is now required.
+  * [Source](https://github.com/evernat/liferay-javamelody), [downloads](https://github.com/evernat/liferay-javamelody/releases) and [issues](https://github.com/evernat/liferay-javamelody/issues?page=1&state=open) of the [Liferay plugin](UserGuide#liferay-plugin) are moved to GitHub. You can submit [pull requests](https://github.com/evernat/liferay-javamelody/pulls) to fix issues.
   * Optimize jdbc overhead, when there are more than 100000 sql hits per minute ([issue 353](../../issues/353), with help from _kalnas2_)
   * New parameter to optimize opened jdbc connections, when there are more than 100000 sql hits per minute ([issue 352](../../issues/352))
   * display incoming **web-services SOAP** methods in the http statistics ([issue 228](../../issues/228), thanks to _roy.paterson_)
@@ -199,11 +199,11 @@ But if that's not the case of if you want to force the implementation set the pr
   * fix ~~[grails issue 11](https://github.com/evernat/grails-melody-plugin/issues/11)~~: In the JavaMelody Grails plugin, private def closure causes MissingMethodException (thanks to _Yunpeng Bai_)
   * fix ~~[grails issue 13](https://github.com/evernat/grails-melody-plugin/issues/13)~~: In the JavaMelody Grails plugin, even if the plugin is disabled via config option, Service Proxys are still attached (thanks to _Yunpeng Bai_)
   * fix ~~[grails issue 9](https://github.com/evernat/grails-melody-plugin/issues/9)~~: In the JavaMelody Grails plugin, Overloaded service method does not work (thanks to _macrosak_)
-  * added: In the optional collect server, send an email when an application becomes unavailable. For this, it will be needed to configure a mail session and 2 javamelody parameters like for [the reports by mail](UserGuide#14._Weekly,_daily_or_monthly_reports_by_mail.md) (for example, in the Tomcat context of the collector webapp. [Issue 333](../../issues/333))
+  * added: In the optional collect server, send an email when an application becomes unavailable. For this, it will be needed to configure a mail session and 2 javamelody parameters like for [the reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) (for example, in the Tomcat context of the collector webapp. [Issue 333](../../issues/333))
   * added: [MonitoringTargetInterceptor](https://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/MonitoringTargetInterceptor.java) as an alternative to [MonitoringInterceptor](https://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/MonitoringInterceptor.java) for EJB monitoring
   * added: **detect cpu hotspots** ([issue 149](../../issues/149), with some ideas from _Cédric Lime_).
 
-In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in executed methods for all the JVM. Like javamelody, the overhead of hotspots is low: it is based on sampling of stack-traces of threads, without instrumentation. And like javamelody, it is made to be always active if enabled. (It is currently not enabled by default. It may be enabled by default in the future.) Two parameters can be defined in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6._Optional_parameters.md):
+In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in executed methods for all the JVM. Like javamelody, the overhead of hotspots is low: it is based on sampling of stack-traces of threads, without instrumentation. And like javamelody, it is made to be always active if enabled. (It is currently not enabled by default. It may be enabled by default in the future.) Two parameters can be defined in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters):
 
   * "sampling-seconds" to enable the sampling and to define its period. A period of 10 seconds can be recommended to have the lowest overhead, but then a few hours may be needed to have significant results for a webapp under real use. If you don't mind having a bit more overhead or want a result faster in test, you can use a value of 1 or 0.1 in second for this parameter.
   * "sampling-excluded-packages" to change the list of the excluded packages ("java,sun,com.sun,javax,org.apache,org.hibernate,oracle,org.postgresql,org.eclipse" by default)
@@ -216,7 +216,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * fix: used jdbc connections count is sometimes incorrect ([revision 3437](https://code.google.com/p/javamelody/source/detail?r=3437))
   * In Jenkins, use a timeout for the monitoring of slaves, when a slave is online but does not respond
   * In Jenkins, fix NPE when manually purging the obsolete monitoring files of slaves
-  * New [javamelody plugin](https://github.com/evernat/sonar-javamelody) to monitor a [Sonar](http://www.sonarqube.org/) server. Documentation is [here](UserGuide#Sonar_Plugin.md)
+  * New [javamelody plugin](https://github.com/evernat/sonar-javamelody) to monitor a [Sonar](http://www.sonarqube.org/) server. Documentation is [here](UserGuide#sonar-plugin)
 
 ### 1.45.2 (JIRA / Confluence / Bamboo plugin) ###
 
@@ -238,7 +238,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * fix [issue 298](../../issues/298): for the database reports, spclocation was removed in postgresql 9.2 and datconfig was removed in postgresql 9.0
   * added: For Postgresql, enhance the locks report by displaying the relation name and the database name of each lock ([revision 3403](https://code.google.com/p/javamelody/source/detail?r=3403))
   * fix [issue 303](../../issues/303): SQL monitoring doesn't work on SpringSource tc Runtime
-  * fix: adding an application in the collect server works, then does not work anymore after restart of the collect server, if the access to the application data is secured by basic authentication with the [documented](UserGuideAdvanced#5._Security_with_a_collect_server.md) login "monitoring" ([revision 3355](https://code.google.com/p/javamelody/source/detail?r=3355))
+  * fix: adding an application in the collect server works, then does not work anymore after restart of the collect server, if the access to the application data is secured by basic authentication with the [documented](UserGuideAdvanced#5-security-with-a-collect-server) login "monitoring" ([revision 3355](https://code.google.com/p/javamelody/source/detail?r=3355))
   * added: button to kill a thread from the current requests ([issue 302](../../issues/302))
   * added: button to donate in the html reports, to better inform users of this possibility
 
@@ -275,7 +275,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * fix [issue 258](../../issues/258): The IText files causes NullPointerException in FlyingSaucer
   * fix: in the optional collect server, use parallel collect threads for the case when there are some slow applications to monitor (from the [users' group](https://groups.google.com/d/msg/javamelody/osIyFXlEYTM/PhantDkWx-gJ))
   * added: PDF report for the JNDI tree. [Example](http://demo.javamelody.cloudbees.net/monitoring?part=jndi&path=comp&format=pdf) in the demo.
-  * added: plugin to monitor **Liferay v6.1** or later. Documentation is [here](UserGuide#Liferay_Plugin.md)
+  * added: plugin to monitor **Liferay v6.1** or later. Documentation is [here](UserGuide#liferay-plugin)
 
   * added (beta): New alternative User Interface for the monitoring reports with a **Rich Desktop Application**. Highlights :
     * All reports and data like in the web UI
@@ -292,7 +292,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 
   * [issue 244](../../issues/244) and [issue 245](../../issues/245) were Resin issues when using javamelody and they are fixed in [Resin v4.0.31](http://caucho.com/resin-4.0/changes/changes.xtp#4031Sep122012)
   * fix [issue 252](../../issues/252): Add XSS protection
-  * fix [issue 255](../../issues/255): exception while collecting data java.io.FileNotFoundException: Could not open ....rrd [existent](non.md)
+  * fix [issue 255](../../issues/255): exception while collecting data java.io.FileNotFoundException: Could not open ....rrd
   * fix [issue 248](../../issues/248): JsfActionListener sends two requests when javamelody is disabled
   * enhanced the display of the list of applications in the optional collector server, when there are more than 10 applications ([revision 3047](https://code.google.com/p/javamelody/source/detail?r=3047))
   * added: allow extend servlet security check ([issue 256](../../issues/256))
@@ -304,8 +304,8 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * fix [issue 233](../../issues/233): The monitoring reports should not set autoCommit(false) on JDBC connections obtained from datasources.
   * fix [issue 243](../../issues/243): Spring config files may trigger internet access
   * fix [Jenkins issue 14050](https://issues.jenkins-ci.org/browse/JENKINS-14050) also for the /nodes reports in the [Jenkins monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring).
-  * added in the external API: XML and JSON exports of MBeans, and of JNDI tree given a JNDI context path. Documentation is [here](ExternalAPI#XML.md). For example: [MBeans](http://demo.javamelody.cloudbees.net/monitoring?format=xml&part=mbeans) and [JNDI](http://demo.javamelody.cloudbees.net/monitoring?format=json&part=jndi&path=comp).
-  * added: The new parameter `gzip-compression-disabled` makes possible to disable the compression of the monitoring reports, for example if there is another mechanism which would compress a second time (false by default: the reports are compressed by default if the browser supports it). Documented with the other optional parameters in the [user guide](UserGuide#6._Optional_parameters.md).
+  * added in the external API: XML and JSON exports of MBeans, and of JNDI tree given a JNDI context path. Documentation is [here](ExternalAPI#xml). For example: [MBeans](http://demo.javamelody.cloudbees.net/monitoring?format=xml&part=mbeans) and [JNDI](http://demo.javamelody.cloudbees.net/monitoring?format=json&part=jndi&path=comp).
+  * added: The new parameter `gzip-compression-disabled` makes possible to disable the compression of the monitoring reports, for example if there is another mechanism which would compress a second time (false by default: the reports are compressed by default if the browser supports it). Documented with the other optional parameters in the [user guide](UserGuide#6-optional-parameters).
 
 ### 1.39.0 ###
 
@@ -315,14 +315,14 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 ### 1.38.0 ###
 
   * fix [Jenkins issue 14050](https://issues.jenkins-ci.org/browse/JENKINS-14050), but only when security is not enabled in Jenkins: Unreadable HTML response for the monitoring reports in the [Jenkins monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring)
-  * fix major [issue 138](../../issues/138): It is now possible to monitor SQL requests and jdbc connections with a JNDI DataSource in GlassFish v3, (thanks to _Pieter_ for the analysis and to _Bhun Kho_ for the initial workaround). This can work with whatever version of JavaMelody from 1.23 to the latest. Documentation is [here](UserGuideAdvanced#Monitoring_of_sql_requests_and_of_jdbc_connections_in_v3+.md)
+  * fix major [issue 138](../../issues/138): It is now possible to monitor SQL requests and jdbc connections with a JNDI DataSource in GlassFish v3, (thanks to _Pieter_ for the analysis and to _Bhun Kho_ for the initial workaround). This can work with whatever version of JavaMelody from 1.23 to the latest. Documentation is [here](UserGuideAdvanced#monitoring-of-sql-requests-and-of-jdbc-connections-in-glassfish-v3)
   * fix [issue 229](../../issues/229): In Glassfish v2.1.1, Exception in NamingManagerImpl copyMutableObject() for a JNDI DataSource
   * fix [issue 217](../../issues/217): AsyncContext.getResponse().getWriter() throws IllegalStateException "getOutputStream() has already been called for this response" in Tomcat
   * fix [issue 198](../../issues/198): In [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody), monitoring of http sessions was not working after a few minutes or a few hours with JIRA 4.4 or Confluence 4.1
   * fix minor [issue 210](../../issues/210): In [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody) with a JIRA server, there was sometimes an error in log about "jira-web-item".
-  * In JIRA 5.0, changing the dbconfig.xml with a JdbcDriver does not work anymore to monitor jdbc connections and SQL requests: the [user guide](UserGuide#Atlassian_JIRA,_Confluence_and_Bamboo_Plugin.md) has been updated to use a datasource from jndi instead ([issue 225](../../issues/225)).
-  * added: When using the [optional collect server](UserGuideAdvanced#Optional_centralization_server_setup.md), enable use of http Basic authentication to secure access to the monitored webapp, for example when the ip-address of the collect server is not known upfront ([issue 214](../../issues/214), thanks to _purnhar_). Documentation is [here](UserGuideAdvanced#5._Security_with_a_collect_server.md).
-  * added: When using the [optional collect server](UserGuideAdvanced#Optional_centralization_server_setup.md), the size of the stream, between the monitored webapp and the collect server, is now written in the log of the collect server for each call. (Note that the stream is compressed if more than 50 KB ; when compressed, the log gives the compressed size. [revision 2828](https://code.google.com/p/javamelody/source/detail?r=2828))
+  * In JIRA 5.0, changing the dbconfig.xml with a JdbcDriver does not work anymore to monitor jdbc connections and SQL requests: the [user guide](UserGuide#atlassian-jira-confluence-and-bamboo-plugin) has been updated to use a datasource from jndi instead ([issue 225](../../issues/225)).
+  * added: When using the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), enable use of http Basic authentication to secure access to the monitored webapp, for example when the ip-address of the collect server is not known upfront ([issue 214](../../issues/214), thanks to _purnhar_). Documentation is [here](UserGuideAdvanced#5-security-with-a-collect-server).
+  * added: When using the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), the size of the stream, between the monitored webapp and the collect server, is now written in the log of the collect server for each call. (Note that the stream is compressed if more than 50 KB ; when compressed, the log gives the compressed size. [revision 2828](https://code.google.com/p/javamelody/source/detail?r=2828))
 
 ### 1.37.0 ###
 
@@ -341,11 +341,6 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 
 > Anytime, you can download the latest **[nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/)** (beta, snapshot from trunk). You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/). There is also a [continuous integration](https://javamelody.ci.cloudbees.com/job/jenkins%20plugin/) for the [Jenkins Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring).
 
-> And there is a public **demo of JavaMelody**. It is based on the latest source in trunk and is continuously deployed with DEV@CLOUD. It features http (GWT), services (java interfaces) and SQL (jdbc, Mysql) monitoring in particular.
-    * First, you can play with this quick and dirty [GWT application](http://demo.javamelody.cloudbees.net/) to have some data (thanks Benjamin)
-    * Then you can view the charts and the statistics in the [monitoring reports](http://demo.javamelody.cloudbees.net/monitoring) (no password)
-    * Some JavaMelody features are not in the demo, see the [Screenshots](Screenshots.md) for other features.
-
 > Other notes:
     * fix blocking [issue 194](../../issues/194) and [issue 143](../../issues/143), [issue 199](../../issues/199), [issue 200](../../issues/200): The jrobin v1.5.9 artifacts are now available in the **Maven central** repository as you can see [here](http://search.maven.org/#artifactdetails|org.jrobin|jrobin|1.5.9|jar). The external (and currently unreachable) repository in the pom is now useless and removed.
     * fix minor [issue 192](../../issues/192): In a Bamboo server v3.1+, internal server error when viewed by non-admin user.
@@ -354,8 +349,8 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
     * fix [issue 195](../../issues/195): In the database reports, compatibility of "innodb status" with both Mysql 5.5 and Mysql 4
     * fix [issue 201](../../issues/201): Unable to render MBeans tree when some JMX-retrieval exception occurs
     * fix [issue 204](../../issues/204): There should not be any blocking exception when initializing the JSF action listener
-    * added: monitoring-spring-datasource.xml, as an alternative to monitoring-spring.xml, to monitor only the datasources when there is some conflict ([issue 172](../../issues/172)). See [doc](UserGuide#7._JDBC.md) at the end of the JDBC chapter.
-    * added: Possibility to customize styles, icons and other resources in the html reports ([issue 196](../../issues/196)). See [doc](UserGuideAdvanced#Customizing_styles,_icons_and_other_resources_in_the_html_report.md) in the advanced user guide. Please submit your best [CSS file](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/resources/net/bull/javamelody/resource/monitoring.css) to the [users' group](http://groups.google.com/group/javamelody).
+    * added: monitoring-spring-datasource.xml, as an alternative to monitoring-spring.xml, to monitor only the datasources when there is some conflict ([issue 172](../../issues/172)). See [doc](UserGuide#7-jdbc) at the end of the JDBC chapter.
+    * added: Possibility to customize styles, icons and other resources in the html reports ([issue 196](../../issues/196)). See [doc](UserGuideAdvanced#customizing-styles-icons-and-other-resources-in-the-html-reports) in the advanced user guide. Please submit your best [CSS file](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/resources/net/bull/javamelody/resource/monitoring.css) to the [users' group](http://groups.google.com/group/javamelody).
     * added: if there are deadlocked threads in the JVM, print a warning message with the names of the deadlocked threads at the top of threads dump, like in the html and pdf reports ([revision 2678](https://code.google.com/p/javamelody/source/detail?r=2678))
 
 ### 1.35.0 ###
@@ -418,7 +413,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * [issue 133](../../issues/133): [Documentation](UserGuideAdvanced#Usage_of_in_JBoss_AS_7_%28which_uses_OSGI%29.md) added on OSGI configuration when using JBoss AS 7
   * To display the username in the list of http sessions, look at ACEGI\_SECURITY\_LAST\_USERNAME and SPRING\_SECURITY\_LAST\_USERNAME if getRemoteUser() was null (In particular, for Jenkins/Hudson. [Revision 2003](https://code.google.com/p/javamelody/source/detail?r=2003)).
 
-  * The JRobin dependency is now available in the maven glassfish repository as JavaMelody: http://maven.glassfish.org/content/groups/public/org/jrobin/jrobin/1.5.9/. So it is not necessary to add the jrobin repository or the jrobin dependency in your pom.xml. The jrobin dependency is included transitively with javamelody-core. Reference: [UserGuide#Dependencies](UserGuide#Dependencies.md)
+  * The JRobin dependency is now available in the maven glassfish repository as JavaMelody: http://maven.glassfish.org/content/groups/public/org/jrobin/jrobin/1.5.9/. So it is not necessary to add the jrobin repository or the jrobin dependency in your pom.xml. The jrobin dependency is included transitively with javamelody-core. Reference: [UserGuide#Dependencies](UserGuide#dependencies)
 
 ### 1.30.0 ###
 
@@ -448,7 +443,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * fix [issue 97](../../issues/97): StackOverflowError in JBoss 4 when using JNDI dataSources with several monitored webapps (fix verified by _Saurabh Arora_).
   * grammar fixes in English user guides and online help by _Stéphanie Bourbon_
   * added: pdf report of "Runtime dependencies" for EJB3/Spring/Guice/Services (needs the iText jar dependency)
-  * added: pdf report of MBeans (system actions must be [enabled](UserGuide#6._Optional_parameters.md))
+  * added: pdf report of MBeans (system actions must be [enabled](UserGuide#6-optional-parameters))
   * added: [SpringDataSourceFactoryBean](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/SpringDataSourceFactoryBean.java), as an alternative to excludedDatasources in [SpringDataSourceBeanPostProcessor](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/SpringDataSourceBeanPostProcessor.java), in order to define which datasources are monitored ([issue 90](../../issues/90), patch by _David Karlsen_)
   * [JavaMelody Grails Plugin](http://www.grails.org/plugin/grails-melody): use dependency resolution ([issue 92](../../issues/92)).<br />Dependencies of the plugin are now declared in [BuildConfig.groovy](https://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/grails-app/conf/BuildConfig.groovy) instead of jar files in the plugin. As a consequence and starting from JavaMelody Grails plugin v1.2, a network connection will be needed the first time to download the dependencies with Ivy.
 
@@ -491,7 +486,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 
   * added: In the system actions, new view "**MBeans**" with the values and the descriptions of the attributes. (MBeans contain configuration and low-level data on the application server and on the JVM). The values are viewable but not writable and operations can not be performed.
 
-  * added for **[Munin](http://munin.projects.linpro.no/)/[Nagios](http://www.nagios.org/)**: for each MBean attribute, a link on the left of the attribute is provided to have only the current value of an attribute in plain text. And a link below zoomed graphics is also provided to have only the last value in the graphic. For example, the following URLs can be used in this version: [1](http://localhost:8080/context/monitoring?part=lastValue&graph=usedMemory,cpu) and [2](http://localhost:8080/context/monitoring?jmxValue=Catalina:type=GlobalRequestProcessor,name=http-8080.bytesSent|java.lang:type=OperatingSystem.ProcessCpuTime). (To use the url for a MBean value, the system actions must be [enabled](UserGuide#6._Optional_parameters.md)).<br />This feature can probably be used to write a Munin/Nagios plugin using something like [this](https://github.com/coderholic/munin-popularity-plugins) in order to have in Munin the same graphics as in JavaMelody or to have some new graphics based on MBeans values.
+  * added for **[Munin](http://munin.projects.linpro.no/)/[Nagios](http://www.nagios.org/)**: for each MBean attribute, a link on the left of the attribute is provided to have only the current value of an attribute in plain text. And a link below zoomed graphics is also provided to have only the last value in the graphic. For example, the following URLs can be used in this version: [1](http://localhost:8080/context/monitoring?part=lastValue&graph=usedMemory,cpu) and [2](http://localhost:8080/context/monitoring?jmxValue=Catalina:type=GlobalRequestProcessor,name=http-8080.bytesSent|java.lang:type=OperatingSystem.ProcessCpuTime). (To use the url for a MBean value, the system actions must be [enabled](UserGuide#6-optional-parameters)).<br />This feature can probably be used to write a Munin/Nagios plugin using something like [this](https://github.com/coderholic/munin-popularity-plugins) in order to have in Munin the same graphics as in JavaMelody or to have some new graphics based on MBeans values.
 
   * added in the [Hudson Monitoring plugin](http://wiki.hudson-ci.org/display/HUDSON/Monitoring): **Monitoring of the Hudson nodes** (slaves in general) similar to the monitoring of the Hudson master.<br />If the monitoring of the Hudson master is available at `http://localhost:8080/monitoring` then the monitoring of the Hudson nodes is available at `http://localhost:8080/monitoring/nodes`.<br /><br />The monitoring of the Hudson nodes includes:
     * Aggregated "used memory" chart, aggregated "% cpu" chart (between 0 and 100) for day, week, month, year or a custom period.
@@ -528,7 +523,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * added major feature for **Hudson and Jira/Confluence/Bamboo plugins**: graphic of the number of sessions and details on http sessions with the link in "System informations" (this is [emulated](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/PluginMonitoringFilter.java) without httpsessionlistener, because httpsessionlistener can't be used in Hudson plugins or in Atlassian plugins)
   * added: @MonitoredWithSpring can be added on interfaces like on implementation classes. See [doc](UserGuide#9._Business_facades_(if_Spring).md).
   * added: the system property -Djavamelody.plugin-authentication-disabled=true can be added to a Hudson, JIRA, Confluence or Bamboo server in order to disable authentication of the monitoring page in the javamelody plugin and to be able to add the server to a centralized collect server. See [doc](UserGuideAdvanced#4._Results_with_a_collect_server.md). (A system property like -Djavamelody.allowed-addr-pattern=127\.0\.0\.1 can also be added with the ip address of the collect server)
-  * removed: because parameters in environment variables can't work well in all OS, the possibility to use environment variables is removed. Use [this](UserGuide#6._Optional_parameters.md) instead.
+  * removed: because parameters in environment variables can't work well in all OS, the possibility to use environment variables is removed. Use [this](UserGuide#6-optional-parameters) instead.
 
 ### 1.21.0 ###
 
@@ -550,7 +545,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 ### 1.20.0 ###
 
   * added: **German translation** thanks to _Ewald Arnold_. We would like to have [feedback here](http://groups.google.fr/group/javamelody/browse_thread/thread/5656e63513436b64).
-  * added: Documentation on using JavaMelody with a **[maven dependency](UserGuide#Dependencies.md)**
+  * added: Documentation on using JavaMelody with a **[maven dependency](UserGuide#dependencies)**
   * fix: In the html display of the **current requests**, put back the complete http request with query parameters and values, like it was displayed before v1.16.0
   * fix [issue 45](../../issues/45): **Optimization** of html rendering when there are thousands of threads or current requests: the threads are displayed in their own page when there are more than 500 threads, and the "current requests" are also displayed in their own page when there are more than 500 of them. If there are less than 500 threads or current requests, then nothing is changed in the reports.
   * Note that a webapp with JavaMelody has no problem with 7000 threads and 7000 active http requests ! and that html reports are already highly compressed in this case.
@@ -564,7 +559,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * added: **[Alternative for sql requests monitoring](UserGuideAdvanced#Alternative_for_monitoring_of_sql_requests.md)** when jdbc datasource or jdbc driver can't be used and when Hibernate is used: HibernateBatcherFactory
   * **[Logs for debugging](UserGuideAdvanced#Debugging_logs.md)** added using either logback if found, or log4j if found or java.util.logging, and using the category "net.bull.javamelody" and the level "debug". Moreover, existing stack-traces of exceptions are no longer printed in the error console of the server, and they are now logged in logback or log4j or java.util.logging, using the category "net.bull.javamelody" and the level "info" or "warn". Logging of http requests is unchanged.
   * added: Names of **[MonitoringProxies](UserGuideAdvanced#Business_facades_%28without_EJB3_and_without_Spring_and_without_Gu.md)** can now be customized.
-  * added: [Documentation](UserGuide#6._Optional_parameters.md) on the javamelody parameter `no-database`
+  * added: [Documentation](UserGuide#6-optional-parameters) on the javamelody parameter `no-database`
   * added: [Documentation](UserGuideAdvanced#Report_written_before_last_shutdown.md) on the report written before the last shutdown
 
 ### 1.18.0 ###
