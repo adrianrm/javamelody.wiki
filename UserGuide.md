@@ -1003,8 +1003,8 @@ The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream
 
 ## Advanced documentation (setup with an ear, centralized collect server ...) ##
 
-> To setup with an ear, to deploy a centralized collect server, to have debugging logs and more, see [UserGuideAdvanced](UserGuideAdvanced)
+> To setup with an ear, to deploy a centralized collect server, to have debugging logs and more, see the [Advanced user's guide](UserGuideAdvanced)
 
 ## Compilation and development ##
 
-> See [DevGuide](DevGuide)
+> See the [Developer's guide](DevGuide)
