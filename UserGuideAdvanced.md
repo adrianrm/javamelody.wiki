@@ -1,6 +1,6 @@
 # Advanced documentation of JavaMelody #
 
-For standard documentation, see [UserGuide](UserGuide)
+For standard documentation, see the [User's guide](UserGuide)
 
 ## Table of contents ##
 
