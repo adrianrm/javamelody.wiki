@@ -126,7 +126,7 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 
 > If you deploy your application with a war file or with an equivalent directory, read the following chapters.
 
-> But if you deploy your application with an ear file, probably because you use EJBs, follow the [UserGuideAdvanced](UserGuideAdvanced).
+> But if you deploy your application with an ear file, probably because you use EJBs, follow the [Advanced user's guide](UserGuideAdvanced).
 
 > Please note that the javamelody.war file is not used in installation here. And the javamelody.war file is **not needed** in most use cases.
 
@@ -305,7 +305,7 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 > And the parameters `ejb-transform-pattern`, `spring-transform-pattern`, `guice-transform-pattern`, `error-transform-pattern`, `log-transform-pattern`, `job-transform-pattern`, `jsf-transform-pattern`, `struts-transform-pattern` and `jsp-transform-pattern` can transform descriptions of
 > ejb3 methods, of spring methods, of guice methods, of http system errors, of system error logs, of names of jobs, of jsf actions, of struts actions or of jsp pages (in order to aggregate by ejb components and not by ejb methods for example)
 
-> The parameter `displayed-counters` can modify the displayed counters for the statistics and for the graphics (`http,sql,error,log` by default). So the counters displayed by default are those with keys http, sql, error and log. The counters with keys jsf, struts, jsp, ejb, spring, guice and services are automatically displayed when they are used (see below for ejb, spring, guice or struts and see the UserGuideAdvanced for services without ejb, spring and guice).
+> The parameter `displayed-counters` can modify the displayed counters for the statistics and for the graphics (`http,sql,error,log` by default). So the counters displayed by default are those with keys http, sql, error and log. The counters with keys jsf, struts, jsp, ejb, spring, guice and services are automatically displayed when they are used (see below for ejb, spring, guice or struts and see the [Advanced user's guide](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice) for services without ejb, spring and guice).
 > So the parameter `displayed-counters` can hide some counters with for example the value `http,sql,ejb,spring`.
 
 > The parameter `log` can activate logs of http requests at the INFO level (`false` by default).
