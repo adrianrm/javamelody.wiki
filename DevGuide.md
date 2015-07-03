@@ -1,4 +1,4 @@
-# Nightly build, compilation and development of Java Melody #
+# Nightly build, compilation and development of JavaMelody #
 
 ### Download nightly build ###
 
