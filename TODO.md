@@ -1,5 +1,3 @@
-## TODO list of features ##
-
 Here is a list of wishes of features.
 
 JavaMelody is opensource:
