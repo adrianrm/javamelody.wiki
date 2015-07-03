@@ -111,7 +111,7 @@ Some discussions on the monitoring [overhead in production](Overhead) were archi
 ## JavaMelody Setup ##
 
 > An important value of the monitoring is a very simple and fast installation process.
-> And in general, integration is done by the software provider without any intervention from the client.
+> And in general, integration in an application is done by the software provider without any intervention from the client.
 
 > This integration can be done in less than 10 minutes, by automatic discovery of environment:
 > it only requires to copy 2 jar files and to add 10 lines in a xml file.
