@@ -25,12 +25,12 @@ Other pages are available as you can see in those monitoring pages.
 
 For example: http://localhost:8080/mywebapp/monitoring?part=counterSummaryPerClass&counter=guice&period=jour
 
-The "part" parameter can be "threads", "currentRequests", "counterSummaryPerClass" and if system actions are [enabled](UserGuide.md#6-optional-parameters) (true by default), it can be "heaphisto", "sessions", "web.xml", "mbeans", "processes", "jndi", "connections" or "database".
+The "part" parameter can be "threads", "currentRequests", "counterSummaryPerClass" and if system actions are [enabled](UserGuide#6-optional-parameters) (true by default), it can be "heaphisto", "sessions", "web.xml", "mbeans", "processes", "jndi", "connections" or "database".
 
 
 ### PDF ###
 
-The monitoring data is also available in the PDF format if the [iText dependency](UserGuide.md#dependencies) is available in the webapp.
+The monitoring data is also available in the PDF format if the [iText dependency](UserGuide#dependencies) is available in the webapp.
 
 For example, for the day period you can use the URL: http://localhost:8080/mywebapp/monitoring?format=pdf&period=jour
 
@@ -68,12 +68,12 @@ Note: There is also a [Nagios plugin](https://github.com/sbower/nagios_javamelod
 
 For each MBean (JMX) attribute, a link on the left of the attribute in the MBeans page is provided to have only the current value of an attribute in plain text. For example, the following URL retrieves the bytes sent and the process cpu time for a Tomcat server: http://localhost:8080/mywebapp/monitoring?jmxValue=Catalina:type=GlobalRequestProcessor,name=http-8080.bytesSent|java.lang:type=OperatingSystem.ProcessCpuTime
 
-To use the URL for a MBean value, the system actions must be [enabled](UserGuide.md#6-optional-parameters) (true by default).
+To use the URL for a MBean value, the system actions must be [enabled](UserGuide#6-optional-parameters) (true by default).
 
 
 ### XML ###
 
-The monitoring data is available as XML over http if the [XStream and XPP3 dependencies](UserGuide.md#dependencies) are available in the webapp. (XPP3 is a transitive dependency of XStream so you just need to add the XStream dependency if you have a Maven project).
+The monitoring data is available as XML over http if the [XStream and XPP3 dependencies](UserGuide#dependencies) are available in the webapp. (XPP3 is a transitive dependency of XStream so you just need to add the XStream dependency if you have a Maven project).
 
 **Warning**: The XML and JSON formats are dependent on the internal structure of data in JavaMelody. By using this XML/JSON format, you are coupled on this specific internal structure, which may change anytime without notice. (But of course, you may be more loosely coupled than by using the JavaMelody classes directly.) So use the XML/JSON API after acknowledging the risks of coupling.
 
@@ -87,14 +87,14 @@ Other data is available and the URLs are the same as for the HTML pages except t
 For example, some aggregated statistics in a counter are available with the following URL:
 http://localhost:8080/mywebapp/monitoring?format=xml&part=counterSummaryPerClass&counter=guice&period=jour
 
-The "part" parameter in the URL can be replaced with "threads", "counterSummaryPerClass" and if system actions are [enabled](UserGuide.md#6-optional-parameters) (true by default), it can be replaced with "heaphisto", "sessions", "mbeans", "jndi", "processes", "connections" or "database". ("counterSummaryPerClass" needs a "counter" parameter, "sessions" may need a "sessionId" parameter to have session details, "database" may need a "request" parameter to select a predefined database report and "jndi" may need a "path" parameter to select a jndi context path).
+The "part" parameter in the URL can be replaced with "threads", "counterSummaryPerClass" and if system actions are [enabled](UserGuide#6-optional-parameters) (true by default), it can be replaced with "heaphisto", "sessions", "mbeans", "jndi", "processes", "connections" or "database". ("counterSummaryPerClass" needs a "counter" parameter, "sessions" may need a "sessionId" parameter to have session details, "database" may need a "request" parameter to select a predefined database report and "jndi" may need a "path" parameter to select a jndi context path).
 
 The response data is automatically compressed in gzip by JavaMelody, if the response size is more than 50 KB and if the client supports it (if the "Accept-Encoding" header contains "gzip" such as for browsers).
 
 
 ### JSON ###
 
-The monitoring data is also available as JSON over http if the [XStream dependency](UserGuide.md#dependencies) is available in the webapp. (the XPP3 transitive dependency is not needed for JSON).
+The monitoring data is also available as JSON over http if the [XStream dependency](UserGuide#dependencies) is available in the webapp. (the XPP3 transitive dependency is not needed for JSON).
 
 The JSON API works the same as the XML API: just use "json" as "format" parameter instead of "xml" in the URLs given above.
 
@@ -107,7 +107,7 @@ This format is recommended only for the communication between a collect server a
 
 ### API when using a collect server ###
 
-Most of the API above works when using a [centralized collect server](UserGuideAdvanced.md#optional-centralization-server-setup), including lastValue, jmxValue, XML and JSON.
+Most of the API above works when using a [centralized collect server](UserGuideAdvanced#optional-centralization-server-setup), including lastValue, jmxValue, XML and JSON.
 
 You just need to add an "application" parameter with the name of the app, like "&application=myapp" in all the URLs above.
 
