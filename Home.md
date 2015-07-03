@@ -2,7 +2,7 @@
 <a href='Screenshots#charts'><img src='wiki/resources/screenshots/graphs.png' alt='Screenshots' width='50%' title='Screenshots' /></a>
 <a href='Donate'><img src='wiki/resources/images/donate.gif' /></a>
 <br /><br />
-The goal of JavaMelody is to monitor Java or Java EE application servers in QA and production environments. It is not a tool to simulate requests from users, it is a tool to measure and calculate statistics on real operation of an application depending on the usage of the application by users.
+The goal of JavaMelody is to monitor Java or Java EE applications in QA and production environments. It is not a tool to simulate requests from users, it is a tool to measure and calculate statistics on real operation of an application depending on the usage of the application by users.
 
 JavaMelody is opensource (ASL) and production ready: in production in an application of 25 person years. JavaMelody is easy to integrate in most applications and is lightweight (no profiling and no database).
 
