@@ -2,7 +2,7 @@
 
 ### Download nightly build ###
 
-> You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/) (snapshot from master), from [CloudBees](http://www.cloudbees.com/) Jenkins CI. <a href='http://www.cloudbees.com/'><img src='resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='20%' /></a>
+You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/) (snapshot from master), from [CloudBees](http://www.cloudbees.com/) Jenkins CI. <a href='http://www.cloudbees.com/'><img src='resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='20%' /></a>
 
 ### Browsing the sources and javadoc ###
 
