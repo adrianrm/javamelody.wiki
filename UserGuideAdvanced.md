@@ -98,8 +98,8 @@ For standard documentation, see [UserGuide](UserGuide)
 
 ### 4 to 17. Other settings (optional parameters, JDBC, EJB3, etc) ###
 
-> To complete the settings, just follow chapters 4 to 17 of the [UserGuide](UserGuide).
-> As you use an ear file, you may be interested by the chapter "Business façades (ejb-jar.xml file if EJB3)" for example.
+> To complete the settings, just follow chapters 4 to 17 of the [UserGuide](UserGuide#4-pdf-report-generation).
+> As you use an ear file, you may be interested by the chapter "[Business façades (ejb-jar.xml file if EJB3)](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3)" for example.
 
 
 ## Optional centralization server setup ##
