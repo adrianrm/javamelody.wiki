@@ -1,4 +1,4 @@
-# Documentation of Java Melody #
+# Documentation of JavaMelody #
 
 ## Table of contents ##
   * [Introduction](#introduction)
