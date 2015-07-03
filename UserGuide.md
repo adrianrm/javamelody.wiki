@@ -29,7 +29,7 @@
     * [17. SecurityManager](#17-securitymanager)
     * [18. Full results](#18-full-results)
   * [Dependencies](#dependencies)
-  * [Advanced documentation (setup with an ear, centralized collect server, monitoring of sql requests in GlassFish v3, JBoss AS 7, JonAS 5, debugging logs...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server-sql-requests-in-glassfish-v3-jboss-as-7-jonas-5-debugging-logs)
+  * [Advanced documentation (setup with an ear, centralized collect server, debugging logs...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server-debugging-logs)
   * [Compilation and development](#compilation-and-development)
 
 ## Introduction ##
@@ -83,7 +83,7 @@ or MSIE9 (MSIE7 not recommended).
 
 ## Overhead ##
 
-Some discussions on the monitoring [overhead in production](Overhead.md) were archived for information.
+Some discussions on the monitoring [overhead in production](Overhead) were archived for information.
 
 ## JavaMelody Plugins ##
 
@@ -94,7 +94,7 @@ Some discussions on the monitoring [overhead in production](Overhead.md) were ar
 ### Atlassian JIRA, Confluence and Bamboo Plugin ###
 
 > If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/),
-> [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, see the following [page](AtlassianPlugin.md)
+> [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, see the following [page](AtlassianPlugin)
 
 ### Liferay Plugin ###
 
@@ -144,7 +144,7 @@ Some discussions on the monitoring [overhead in production](Overhead.md) were ar
 
 > If you deploy your application with a war file or with an equivalent directory, read the following chapters.
 
-> But if you deploy your application with an ear file, probably because you use EJBs, follow the [UserGuideAdvanced](UserGuideAdvanced.md).
+> But if you deploy your application with an ear file, probably because you use EJBs, follow the [UserGuideAdvanced](UserGuideAdvanced).
 
 > Please note that the javamelody.war file is not used in installation here. And the javamelody.war file is **not needed** in most use cases.
 
@@ -1019,10 +1019,10 @@ The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream
 	</dependency>
 ```
 
-## Advanced documentation (setup with an ear, centralized collect server, sql requests in GlassFish v3, JBoss AS 7, JonAS 5, debugging logs...) ##
+## Advanced documentation (setup with an ear, centralized collect server, debugging logs ...) ##
 
-> To setup with an ear, to deploy a centralized collect server, to monitor sql requests in GlassFish v3, or to enable debugging logs, see [UserGuideAdvanced](UserGuideAdvanced.md)
+> To setup with an ear, to deploy a centralized collect server and more, to have debugging logs, see [UserGuideAdvanced](UserGuideAdvanced)
 
 ## Compilation and development ##
 
-> See [DevGuide](DevGuide.md)
+> See [DevGuide](DevGuide)
