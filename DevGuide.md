@@ -6,7 +6,7 @@
 
 ### Browsing the sources and javadoc ###
 
-> You can [browse](../..) the development sources from svn or you can [download](../../releases) the zip file of a release which includes the sources of that release.
+> You can [browse](..) the development sources from GitHub or you can [download](../releases) the zip file of a release which includes the sources of that release.
 
 > You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/) from the [CloudBees](http://www.cloudbees.com/) Jenkins CI (snapshot from trunk).
 
@@ -38,7 +38,7 @@
 
 > The development is done with [Eclipse](http://www.eclipse.org) in its latest version and with the jdk 1.7 at least for compilation.
 
-> The manager of sources is GitHub at	http://javamelody.googlecode.com/svn/trunk/ [TODO]
+> The manager of sources is GitHub at http://javamelody.googlecode.com/svn/trunk/ [TODO]
 
 > The charset of files is UTF-8. The Eclipse configuration is supplied in sources with the configuration of
 > code formater, clean-up, warnings and of checkstyle, pmd, findbugs and lint4j plugins.
