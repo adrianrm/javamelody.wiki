@@ -14,7 +14,7 @@
 
 ### Building from sources ###
 
-> The zip file available in "[Releases](../../releases)" contains the java sources with an [ant](http://ant.apache.org) script build.xml and a pom.xml file for [maven](http://maven.apache.org)
+> The zip file available in "[Releases](../releases)" contains the java sources with an [ant](http://ant.apache.org) script build.xml and a pom.xml file for [maven](http://maven.apache.org)
 > and contains also the javadoc, the eclipse project, the jar files.
 > If you want to rebuild the development version and not a particular release, clone from
 > http://javamelody.googlecode.com/svn/trunk/javamelody-core/ [TODO]
