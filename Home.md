@@ -1,4 +1,4 @@
-<a href='Screenshots.md#charts'><img src='resources/screenshots/graphs.png' alt='Screenshots' width='50%' title='Screenshots' /></a>
+<a href='Screenshots.md#charts'><img src='wiki/resources/screenshots/graphs.png' alt='Screenshots' width='50%' title='Screenshots' /></a>
 <a href='Donate.md'><img src='wiki/resources/images/donate.gif' /></a>
 <br /><br />
 The goal of JavaMelody is to monitor Java or Java EE application servers in QA and production environments. It is not a tool to simulate requests from users, it is a tool to measure and calculate statistics on real operation of an application depending on the usage of the application by users.
@@ -46,4 +46,4 @@ The JIRA/Confluence/Bamboo plugin is available [here](https://marketplace.atlass
 [Roots conference slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) by David Karlsen
 
 [Nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/), [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html)
-<a href='http://www.cloudbees.com/'><img src='resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='15%' /></a>
+<a href='http://www.cloudbees.com/'><img src='wiki/resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='15%' /></a>
