@@ -29,7 +29,7 @@
     * [17. SecurityManager](#17-securitymanager)
     * [18. Full results](#18-full-results)
   * [Dependencies](#dependencies)
-  * [Advanced documentation (setup with an ear, centralized collect server ...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server)
+  * [Advanced documentation (setup with an ear, centralized collect server ...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server-)
   * [Compilation and development](#compilation-and-development)
 
 ## Introduction ##
