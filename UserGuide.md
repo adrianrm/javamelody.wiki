@@ -36,50 +36,26 @@
 
 The goal of JavaMelody is to monitor Java or Java EE application servers in QA and production environments.
 
-It is not a tool to simulate requests from users, it is a tool to measure and calculate statistics on real operation of an application depending on the usage of the application by users.
-
-JavaMelody is mainly based on statistics of requests and on evolution charts.
+It is not a tool to simulate requests from users, it is a tool to measure and calculate statistics on real operation of an application depending on the usage of the application by users. JavaMelody is mainly based on statistics of requests and on evolution charts.
 
 It allows to improve applications in QA and production and helps to:
-
   * give facts about the average response times and number of executions
-
   * make decisions when trends are bad, before problems become too serious
-
   * optimize based on the more limiting response times
-
   * find the root causes of response times
-
   * verify the real improvement after optimizations
 
-License: ASL since v1.50, LGPL before v1.50
-
-URL: http://javamelody.googlecode.com/
-
-Java version required for execution:
-
-  * 1.6 or later
-
-  * JDK or JRE from Sun or JRockit from Oracle/BEA or J9 from IBM
-
-Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
+Info
+  * License: ASL since v1.50, LGPL before v1.50
+  * URL: http://javamelody.googlecode.com/
+  * Java version required for execution: 1.6 or later (JDK or JRE from Sun or JRockit from Oracle/BEA or J9 from IBM)
+  * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
 like Tomcat 5.5, 6 or 7, GlassFish v2 or v3, JBoss 4, 5, 6 or 7, Jonas 4 or 5, Jetty 6 or 7, WebLogic 9, 10 or 11
-
-Required dependency: JRobin (LGPL) for evolution charts
-
-Optional dependencies: iText v2.1.x (LGPL or MPL) for reports in pdf format in addition to html, Spring AOP, AOP alliance, Spring core, Spring beans and Commons logging for monitoring of Spring beans, Ehcache for monitoring of caches, Quartz for monitoring of batch jobs
-
-Language: English, French, German, Portuguese and Chinese
-
-Browser: The html report of JavaMelody is best viewed with
-[Firefox](http://www.mozilla.com),
-[Chrome](http://www.google.com/chrome)
-or MSIE9 (MSIE7 not recommended).
-
-[Online help](../master/javamelody-core/src/site/resources/Online_help_of_the_monitoring.pdf)
-
-[Roots conference slides by David Karlsen](http://www.slideshare.net/djkarlsen/significance-of-metrics)
-
+  * Required dependency: JRobin (LGPL) for evolution charts
+  * Optional dependencies: iText v2.1.7 (MPL or LGPL) for reports in pdf format in addition to html.
+  * Languages: English, French, German, Portuguese and Chinese
+  * [Online help](../master/javamelody-core/src/site/resources/Online_help_of_the_monitoring.pdf)
+  * [Roots conference slides by David Karlsen](http://www.slideshare.net/djkarlsen/significance-of-metrics)
 
 ## Overhead ##
 
