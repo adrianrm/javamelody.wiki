@@ -1,5 +1,5 @@
 ### [Home](Home) ###
-### [Screenshots](Screenshots) ###
+### [Screenshots](Screenshots#charts) ###
 ### [Donate](Donate) ###
 
 ### [Release notes](ReleaseNotes) ###
