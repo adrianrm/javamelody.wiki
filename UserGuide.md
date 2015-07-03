@@ -1,4 +1,4 @@
-# Description and documentation of Java Melody : monitoring of Java EE applications #
+# Documentation of Java Melody #
 
 ## Table of contents ##
   * [Introduction](#introduction)
