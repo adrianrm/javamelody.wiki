@@ -1021,7 +1021,7 @@ The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream
 
 ## Advanced documentation (setup with an ear, centralized collect server, sql requests in GlassFish v3, JBoss AS 7, JonAS 5, debugging logs...) ##
 
-> To setup with an ear, to deploy a centralized collect server, to monitor sql requests in GlassFish v3, to use JBoss AS 7, JonAS 5 or to enable debugging logs, see [UserGuideAdvanced](UserGuideAdvanced.md)
+> To setup with an ear, to deploy a centralized collect server, to monitor sql requests in GlassFish v3, or to enable debugging logs, see [UserGuideAdvanced](UserGuideAdvanced.md)
 
 ## Compilation and development ##
 
