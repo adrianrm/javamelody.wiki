@@ -7,7 +7,7 @@
 <br />
 <b>in US-Dollars</b>
 </td><td align='center'>
-<blockquote>or<br>
+or<br>
 </td><td align='center'>
 <a href='https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=62HZLCPN8WEE2'><img src='https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif' /></a>
 <br />
