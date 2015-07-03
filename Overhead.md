@@ -100,3 +100,9 @@ to look somewhere else. If you know your application usually takes 500 mb then t
 application logged when the memory went high.
 
 Currently we have JavaMelody embedded to all our applications and JavaMelody is automatically up everytime and mostly used in production and helps solving unexpected problems.
+
+### evernat (Jul 7, 2015) : ###
+
+At my day job, JavaMelody is used in production, on a public web site, continuously for a year now.
+It was particularly useful during communication campaigns with high load (up to 20k http sessions, up to 100 concurrently active threads in Tomcat).
+There was no problem with JavaMelody (it can't be said the same for the firewall in front of the web site ;-).
