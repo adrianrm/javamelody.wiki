@@ -38,7 +38,7 @@ For standard documentation, see [UserGuide](UserGuide)
 
 > (Written based on a contribution by 'dhartford')
 
-> If you deploy your application with a war file or with an equivalent directory, just follow the [UserGuide](UserGuide).
+> If you deploy your application with a war file or with an equivalent directory, just follow the [UserGuide](UserGuide#javamelody-setup).
 
 > If you deploy your application with an ear file, probably because you use EJBs, this chapter will guide you to setup JavaMelody in your ear.
 
@@ -80,7 +80,7 @@ For standard documentation, see [UserGuide](UserGuide)
 > You need to have the war of a single monitored webapp in your ear.
 > If you do not have a war, you need to create and deploy a war just for having the monitoring: create it with a simple `web.xml` file in the WEB-INF directory of the war.
 
-> Modify the `web.xml` file of this war like written in chapter "`web.xml` file" of the [UserGuide](UserGuide).
+> Modify the `web.xml` file of this war like written in chapter "`web.xml` file" of the [UserGuide](UserGuide#2-webxml-file).
 
 > Make sure that the javamelody.jar file is only in the EAR/lib directory, and not also in the WAR/WEB-INF/lib directory, otherwise you might get issues with class loading (recorded data might be in a different class loader than the one of the monitoring web app.)
 > Note that if you have class loading issues with an ear, the use of a single war instead of an ear could help (and with JavaEE 6, you can even use EJBs in a single war).
