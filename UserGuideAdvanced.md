@@ -445,17 +445,17 @@ Then add a system property in your launch file: -Djonas.felix.configuration.file
 	</listener>
 ```
 
-> In this conf/web.xml file of tomcat, some parameters can be added as written in the [user guide](UserGuide).
+> In this conf/web.xml file of tomcat, some parameters can be added as written in the [user guide](UserGuide#6-optional-parameters).
 
 > So and without modification of the webapps, all webapps deployed in this Tomcat instance are monitored
-> (and it is then not possible to choose which, otherwise than with the url-exclude-pattern parameter described in the [user guide](UserGuide)).
-> This technique is specific to Tomcat 6 and does not apply to other JavaEE implementations.
+> (and it is then not possible to choose which, otherwise than with the url-exclude-pattern parameter described in the [user guide](UserGuide#6-optional-parameters)).
+> This technique is specific to Tomcat 6+ and does not apply to other JavaEE implementations.
 
 > The `ClassLoader` in application servers is a complex subject. In consequence :
 
   * This feature is considered as beta for now
 
-  * It works only in Tomcat 6 or 7 (Tomcat 5.5 is not supported)
+  * It works only in Tomcat 6, 7 or 8 (Tomcat 5.5 is not supported)
 
   * Hot reployment is not supported when using this technique
 
