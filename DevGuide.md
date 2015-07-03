@@ -51,7 +51,7 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 
 ### Tests ###
 
-> The JUnit tests can be launched with the "test" target of the ant script, or with maven or in [ContinuousIntegration](ContinuousIntegration.md).
+> The JUnit tests can be launched with the "test" target of the ant script, or with maven or in [ContinuousIntegration](ContinuousIntegration).
 
 > The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan.ods).
 
@@ -63,9 +63,9 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 
 > [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/evernat/grails-melody-plugin (previously Subversion at http://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/)
 
-> [Liferay plugin](UserGuide#Liferay_Plugin.md) : The manager of sources for the JavaMelody plugin for Liferay is git at https://github.com/evernat/liferay-javamelody
+> [Liferay plugin](UserGuide#liferay-plugin) : The manager of sources for the JavaMelody plugin for Liferay is git at https://github.com/evernat/liferay-javamelody
 
-> [Sonar plugin](UserGuide#Sonar_Plugin.md) : The manager of sources for the JavaMelody plugin for Sonar is git at https://github.com/evernat/sonar-javamelody
+> [Sonar plugin](UserGuide#sonar-plugin) : The manager of sources for the JavaMelody plugin for Sonar is git at https://github.com/evernat/sonar-javamelody
 
 > [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/evernat/grails-melody-plugin
 
@@ -114,7 +114,7 @@ This is an internal reminder of the steps of the release process.
     * mvn clean package to package the jar file in the target directory
     * create [release](https://github.com/evernat/liferay-javamelody/releases) and attach the jar file
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
-  * increment maven version in [UserGuide#Dependencies](UserGuide#Dependencies.md)
+  * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies)
   * **grails plugin** (https://github.com/evernat/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
     * increment javamelody-core version in grails-app/conf/BuildConfig.groovy
     * increment plugin version in GrailsMelodyGrailsPlugin.groovy
