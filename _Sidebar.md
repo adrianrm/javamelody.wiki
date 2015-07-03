@@ -6,7 +6,7 @@
 ### [User's guide](UserGuide) ###
 
 ***
-* [Advanced user's guide](UserGuideAdvanced) *
+* [Advanced user's guide](UserGuideAdvanced)
 * [JavaMelody users' group](http://groups.google.com/group/javamelody)
 * [External API](ExternalAPI)
 * [JavaMelody on the Internet](JavaMelodyOnTheInternet)
