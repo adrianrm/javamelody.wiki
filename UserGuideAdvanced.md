@@ -394,7 +394,7 @@ or use the following asadmin command
 
 ` asadmin create-custom-resource --restype javax.naming.spi.ObjectFactory --factoryclass javamelody.CachedObjectFactory --property jndi-ref=jdbc/MyDataSource_uncached jdbc/MyDataSource `
 
-or you can use the ` asadmin add-resources /path/to/sample-resource.xml ` command with the file [sample-resource.xml](../master/javamelody-core/src/main/objectfactory/javamelody/sample-resource.xml)
+or you can use the ` asadmin add-resources /path/to/sample-resource.xml ` command with the file [sample-resource.xml](../blob/master/javamelody-core/src/main/objectfactory/javamelody/sample-resource.xml)
 
   * Then in the details of the resource in the GlassFish admin console, define the target of the custom resource if the monitored webapp is deployed on another target instance than the Admin Server
   * Test: Webapp uses "jdbc/MyDataSource" as before to lookup from JNDI (and now it is the custom resource referencing "jdbc/MyDataSource\_uncached"). After some usage of the webapp, the statistics of the SQL requests should be displayed in the monitoring report.
@@ -641,7 +641,7 @@ For example:
 ```
 
 If the path starts with '/', it will be considered as a JSP (or a servlet) inside the webapp. Otherwise it will be considered as an URL (http://example.com).
-As example of JSP, you can add the file "/WEB-INF/pages/myCustomReport.jsp" in your webapp, with a content like [this one](../master/javamelody-core/src/test/test-webapp/WEB-INF/pages/myCustomReport.jsp).
+As example of JSP, you can add the file "/WEB-INF/pages/myCustomReport.jsp" in your webapp, with a content like [this one](../blob/master/javamelody-core/src/test/test-webapp/WEB-INF/pages/myCustomReport.jsp).
 
 ## Customizing styles, icons and other resources in the html reports ##
 
@@ -669,9 +669,9 @@ As example of JSP, you can add the file "/WEB-INF/pages/myCustomReport.jsp" in y
 ```
 
 > Then add files "customMonitoring.css" and "static/bullets/red.png" at the root of the web content in your webapp.
-> You can replace every web resource in this directory and its sub-directories: "[src/main/resources/net/bull/javamelody/resource](../../tree/master/javamelody-core/src/main/resources/net/bull/javamelody/resource)".
+> You can replace every web resource in this directory and its sub-directories: "[src/main/resources/net/bull/javamelody/resource](../tree/master/javamelody-core/src/main/resources/net/bull/javamelody/resource)".
 
-> This configuration is for a monitored webapp. For the optional collector server, see [issue 414](../../issues/414) instead.
+> This configuration is for a monitored webapp. For the optional collector server, see [issue 414](../issues/414) instead.
 
 ## Using a servlet to display the monitoring reports ##
 
