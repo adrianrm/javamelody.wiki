@@ -29,7 +29,7 @@
     * [17. SecurityManager](#17-securitymanager)
     * [18. Full results](#18-full-results)
   * [Dependencies](#dependencies)
-  * [Advanced documentation (setup with an ear, centralized collect server, debugging logs...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server-debugging-logs)
+  * [Advanced documentation (setup with an ear, centralized collect server ...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server)
   * [Compilation and development](#compilation-and-development)
 
 ## Introduction ##
@@ -1019,9 +1019,9 @@ The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream
 	</dependency>
 ```
 
-## Advanced documentation (setup with an ear, centralized collect server, debugging logs ...) ##
+## Advanced documentation (setup with an ear, centralized collect server ...) ##
 
-> To setup with an ear, to deploy a centralized collect server and more, to have debugging logs, see [UserGuideAdvanced](UserGuideAdvanced)
+> To setup with an ear, to deploy a centralized collect server, to have debugging logs and more, see [UserGuideAdvanced](UserGuideAdvanced)
 
 ## Compilation and development ##
 
