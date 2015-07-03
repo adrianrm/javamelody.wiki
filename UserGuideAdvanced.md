@@ -1,6 +1,6 @@
 # Advanced documentation of JavaMelody #
 
-For standard documentation, see [UserGuide](UserGuide.md)
+For standard documentation, see [UserGuide](UserGuide)
 
 ## Table of contents ##
 
@@ -38,7 +38,7 @@ For standard documentation, see [UserGuide](UserGuide.md)
 
 > (Written based on a contribution by 'dhartford')
 
-> If you deploy your application with a war file or with an equivalent directory, just follow the [UserGuide](UserGuide.md).
+> If you deploy your application with a war file or with an equivalent directory, just follow the [UserGuide](UserGuide).
 
 > If you deploy your application with an ear file, probably because you use EJBs, this chapter will guide you to setup JavaMelody in your ear.
 
@@ -80,7 +80,7 @@ For standard documentation, see [UserGuide](UserGuide.md)
 > You need to have the war of a single monitored webapp in your ear.
 > If you do not have a war, you need to create and deploy a war just for having the monitoring: create it with a simple `web.xml` file in the WEB-INF directory of the war.
 
-> Modify the `web.xml` file of this war like written in chapter "`web.xml` file" of the [UserGuide](UserGuide.md).
+> Modify the `web.xml` file of this war like written in chapter "`web.xml` file" of the [UserGuide](UserGuide).
 
 > Make sure that the javamelody.jar file is only in the EAR/lib directory, and not also in the WAR/WEB-INF/lib directory, otherwise you might get issues with class loading (recorded data might be in a different class loader than the one of the monitoring web app.)
 > Note that if you have class loading issues with an ear, the use of a single war instead of an ear could help (and with JavaEE 6, you can even use EJBs in a single war).
@@ -98,7 +98,7 @@ For standard documentation, see [UserGuide](UserGuide.md)
 
 ### 4 to 17. Other settings (optional parameters, JDBC, EJB3, etc) ###
 
-> To complete the settings, just follow chapters 4 to 17 of the [UserGuide](UserGuide.md).
+> To complete the settings, just follow chapters 4 to 17 of the [UserGuide](UserGuide).
 > As you use an ear file, you may be interested by the chapter "Business façades (ejb-jar.xml file if EJB3)" for example.
 
 
@@ -110,7 +110,7 @@ For standard documentation, see [UserGuide](UserGuide.md)
 > and / or the monitoring of an application with several instances of servers (a cluster for example).
 > So the reports, the storage and the charts are moved out of the monitored application to the collect server.
 
-> Please note that the centralized collect server with javamelody.war only works if the [monitoring](UserGuide.md) already works with javamelody.jar in the target application at `http://<host>:<port>/<context>/monitoring`. An application must not be monitored from two collector servers.
+> Please note that the centralized collect server with javamelody.war only works if the [monitoring](UserGuide) already works with javamelody.jar in the target application at `http://<host>:<port>/<context>/monitoring`. An application must not be monitored from two collector servers.
 
 ### 1. War file of the webapp of monitoring ###
 
@@ -136,9 +136,9 @@ For standard documentation, see [UserGuide](UserGuide.md)
 > The optional parameters `resolution-seconds`, `storage-directory`, `log`, `warning-threshold-millis`,
 > `severe-threshold-millis` and `allowed-addr-pattern` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
 
-> They have the same effects on the collect server than those of a monitored application as written in the [UserGuide](UserGuide.md). In particular the parameter `resolution-seconds` defines the period of calls to urls of applications from collect server and the resolution of charts in the monitoring. Logs such as connect exceptions are printed in the standard output of the server, and to have more logs you can add the system property `-Djavamelody.log=true`
+> They have the same effects on the collect server than those of a monitored application as written in the [UserGuide](UserGuide). In particular the parameter `resolution-seconds` defines the period of calls to urls of applications from collect server and the resolution of charts in the monitoring. Logs such as connect exceptions are printed in the standard output of the server, and to have more logs you can add the system property `-Djavamelody.log=true`
 
-> The collect server can send weekly, daily or monthly reports by mail for each monitored application. For this, use in the collect server (in Tomcat context for example) exactly the same mail session, the same parameters and the same jar files as those in [Weekly, daily or monthly reports by mail](UserGuide.md#14-weekly-daily-or-monthly-reports-by-mail).
+> The collect server can send weekly, daily or monthly reports by mail for each monitored application. For this, use in the collect server (in Tomcat context for example) exactly the same mail session, the same parameters and the same jar files as those in [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail).
 
 > If xml format is desired instead of java serialization as transport format between a collect server and monitored applications, a parameter `transport-format` which is specific to the collect server can be added with 'xml' for value. The java serialization is the transport format by default and it is recommended for best performances. The xml transport format needs a dependency on libraries xstream (BSD) and xpp3 (Public Domain) in the monitored webapps.
 
@@ -249,7 +249,7 @@ For standard documentation, see [UserGuide](UserGuide.md)
         </tomcat-users>
 ```
 
-> Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide.md#6-optional-parameters). For example with a system property -Djavamelody.authorized-users=user1:pwd1,user2:pwd2 (_since v1.53_)
+> Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example with a system property -Djavamelody.authorized-users=user1:pwd1,user2:pwd2 (_since v1.53_)
 
 > Then, when you add the monitored application in the collector server, define the username and the password in the URL. For example, the URL of the monitored application, as given to the collect server, could be:
 > http://myusername:mypassword@myhost:8080/mywebapp
@@ -316,7 +316,7 @@ When enabled, the Hotspots screen displays CPU hotspots in executed methods for 
 
 The overhead of hotspots detection is low: it is based on sampling of stack-traces of threads, without instrumentation. And it is made to be always active if enabled. (It is currently not enabled by default. It may be enabled by default in the future.)
 
-Three parameters can be defined in web.xml, in context or in system properties like the other [parameters](UserGuide.md#6-optional-parameters):
+Three parameters can be defined in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters):
 
   * "sampling-seconds" to enable the hotspots sampling and to define its period. A period of 10 seconds can be recommended to have the lowest overhead, but then a few hours may be needed to have significant results for a webapp under real use. If you don't mind having a bit more overhead or want a result faster in test, you can use a value of 1 or 0.1 in second for this parameter.
   * "sampling-excluded-packages" to change the list of the excluded packages ("java,sun,com.sun,javax,org.apache,org.hibernate,oracle,org.postgresql,org.eclipse" by default)
@@ -445,10 +445,10 @@ Then add a system property in your launch file: -Djonas.felix.configuration.file
 	</listener>
 ```
 
-> In this conf/web.xml file of tomcat, some parameters can be added as written in the [user guide](UserGuide.md).
+> In this conf/web.xml file of tomcat, some parameters can be added as written in the [user guide](UserGuide).
 
 > So and without modification of the webapps, all webapps deployed in this Tomcat instance are monitored
-> (and it is then not possible to choose which, otherwise than with the url-exclude-pattern parameter described in the [user guide](UserGuide.md)).
+> (and it is then not possible to choose which, otherwise than with the url-exclude-pattern parameter described in the [user guide](UserGuide)).
 > This technique is specific to Tomcat 6 and does not apply to other JavaEE implementations.
 
 > The `ClassLoader` in application servers is a complex subject. In consequence :
@@ -622,7 +622,7 @@ Then add a system property in your launch file: -Djonas.felix.configuration.file
 
 You can include links to your custom reports in the floating menu on the right of the report (_since v1.50_).
 
-For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide.md#6-optional-parameters). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
+For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide#6-optional-parameters). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
 
 For example:
 ```
@@ -675,7 +675,7 @@ As example of JSP, you can add the file "/WEB-INF/pages/myCustomReport.jsp" in y
 
 ## Using a servlet to display the monitoring reports ##
 
-> The MonitoringFilter documented in the [user guide](UserGuide.md#2-webxml-file) is enough to display reports for the "/monitoring" url. You can also change that url with the [monitoring-path parameter](UserGuide.md#6-optional-parameters).
+> The MonitoringFilter documented in the [user guide](UserGuide#2-webxml-file) is enough to display reports for the "/monitoring" url. You can also change that url with the [monitoring-path parameter](UserGuide#6-optional-parameters).
 
 > If for some reason, you want to use a servlet to display the reports, then such a servlet already exists and you can use it by adding the following in the WEB-INF/web.xml file of your webapp:
 
@@ -707,4 +707,4 @@ As example of JSP, you can add the file "/WEB-INF/pages/myCustomReport.jsp" in y
 
 ## Compilation and development ##
 
-> See [DevGuide](DevGuide.md)
+> See [DevGuide](DevGuide)
