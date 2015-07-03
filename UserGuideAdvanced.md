@@ -38,7 +38,7 @@ For standard documentation, see the [User's guide](UserGuide)
 
 > (Written based on a contribution by 'dhartford')
 
-> If you deploy your application with a war file or with an equivalent directory, just follow the [UserGuide](UserGuide#javamelody-setup).
+> If you deploy your application with a war file or with an equivalent directory, just follow the [User's guide](UserGuide#javamelody-setup).
 
 > If you deploy your application with an ear file, probably because you use EJBs, this chapter will guide you to setup JavaMelody in your ear.
 
