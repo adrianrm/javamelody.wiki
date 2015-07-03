@@ -10,8 +10,6 @@
 
 ***
 * [External API](ExternalAPI)
-* [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring)
-* [JIRA/Confluence/Bamboo plugin](AtlassianPlugin)
 * [JavaMelody on the Internet](JavaMelodyOnTheInternet)
 * [Continuous integration](ContinuousIntegration)
 * [Developer's guide](DevGuide)
