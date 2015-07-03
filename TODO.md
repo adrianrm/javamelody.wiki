@@ -7,10 +7,10 @@ There is no promise of dates or that a particular feature will ever be done.
 Follow JRobin issues:
   * ~~http://issues.opennms.org/browse/JRB-20,~~ (done)
   * http://sourceforge.net/tracker/?func=detail&aid=3403733&group_id=82668&atid=566807,
-  * ~~and http://sourceforge.net/mailarchive/message.php?msg_id=28038427 (one issue submitted in JIRA: http://issues.opennms.org/browse/JRB-26)~~ (done in 1.46, [issue 96](https://code.google.com/p/javamelody/issues/detail?id=96))
+  * ~~and http://sourceforge.net/mailarchive/message.php?msg_id=28038427 (one issue submitted in JIRA: http://issues.opennms.org/browse/JRB-26)~~ (done in 1.46, [issue 96](../issues/96))
 
 And
-  1. Fix [issues](../../issues)
+  1. Fix [issues](../issues)
   1. More unit tests
   1. More integration tests (all JDK/JRE and versions, all OS, all application servers and versions, all navigators)
   1. **Translations** (Italian, Spanish...)
@@ -19,16 +19,16 @@ And
   1. If the transaction isolation level is not read committed (unusual), display a warning about slowness or bugs
   1. ~~Add pdf/xml/json reports for the counter summary per class~~ (done)
   1. Display the 100 latest slow requests for each counter (duration at severe level when they were executed), including user and http parameters
-  1. ~~Sampling of thread stack traces to detect cpu hotspots (similarly to VisuaVM sampler but with a lower rate and with no configuration). The packages java, javax, sun, com.sun should be excluded. (And for memory hotspots?).~~ (done in 1.47, [issue 149](https://code.google.com/p/javamelody/issues/detail?id=149))
+  1. ~~Sampling of thread stack traces to detect cpu hotspots (similarly to VisuaVM sampler but with a lower rate and with no configuration). The packages java, javax, sun, com.sun should be excluded. (And for memory hotspots?).~~ (done in 1.47, [issue 149](../issues/149))
   1. ~~In the collector server, do not display all the applications at the top if there are more than 10 of them, and display them with a show and collapse link~~. (done)
   1. Cannot remove in the GUI an application from the collector server when the application is no longer using javamelody. When trying to select it, the collector server is showing an error 500 with the message "Data unavailable for the application". (Meanwhile, it is possible to remove the application directly from the applications.properties file in the temp directory.)
   1. Inline drill-down in child requests, for example in the detail of a request
   1. Add a pdf report of the detail of a request
   1. Add the 90th or 95th percentile in zoomed graphics, besides the mean (org.jrobin.data.DataProcessor.getPercentile)
   1. ~~Stack-traces: Link to open a popup with the stack-trace (in addition to the tooltip)~~ (canceled, there is an action "Dump threads as text" now)
-  1. Monitor ~~incoming or~~ outgoing web-services when using Apache CXF or JavaEE7-JAX-RS2. See [Interceptors](http://cxf.apache.org/docs/interceptors.html) or [this one](http://code.google.com/p/xebia-france/wiki/CxfMonitoring#Spring_configuration) for CXF and [this one](http://www.oracle.com/technetwork/articles/java/jaxrs20-1929352.html) for JAX-RS2 (incoming web-services done with [issue 228](https://code.google.com/p/javamelody/issues/detail?id=228))
-  1. ~~Test the compatibility or the non-compatibility with Quartz 2.0~~ (done, see [issue 121](https://code.google.com/p/javamelody/issues/detail?id=121))
-  1. ~~Test the monitoring of sql requests with a datasource from jndi in **[Glassfish 3](https://groups.google.com/group/javamelody/t/39da9d1d1fe5f275)**~~ (done, see [issue 138](https://code.google.com/p/javamelody/issues/detail?id=138))
+  1. Monitor ~~incoming or~~ outgoing web-services when using Apache CXF or JavaEE7-JAX-RS2. See [Interceptors](http://cxf.apache.org/docs/interceptors.html) or [this one](http://code.google.com/p/xebia-france/wiki/CxfMonitoring#Spring_configuration) for CXF and [this one](http://www.oracle.com/technetwork/articles/java/jaxrs20-1929352.html) for JAX-RS2 (incoming web-services done with [issue 228](../issues/228))
+  1. ~~Test the compatibility or the non-compatibility with Quartz 2.0~~ (done, see [issue 121](../issues/121))
+  1. ~~Test the monitoring of sql requests with a datasource from jndi in **[Glassfish 3](https://groups.google.com/group/javamelody/t/39da9d1d1fe5f275)**~~ (done, see [issue 138](../issues/138))
   1. Test the monitoring of sql requests with a datasource from jndi in **Resin**
   1. ~~Test the jndi report in **Websphere**~~ (done)
   1. Option in the UI to change from cumulative times (http times include sql) to **non-cumulative times**, via a link and a persistent http cookie or at least a parameter (from user group)
@@ -54,7 +54,7 @@ And
   1. Add a plugin interceptor to monitor sql requests in mybatis when no other sql monitoring, such as a datasource from JNDI, is used
   1. Play framework, see [stackoverflow](http://stackoverflow.com/questions/7409112/javamelody-and-play-framework)
   1. Extract informations from bonecp such as max connections like from dbcp
-  1. Custom processing in counters's events ([issue 173](https://code.google.com/p/javamelody/issues/detail?id=173))
+  1. Custom processing in counters's events ([issue 173](../issues/173))
   1. Possibility to add graphics based on configurable MBeans values (such as business metrics)
   1. In the list of dependencies of the webapp, add a link to a new page to display for each dependency the name with a link to the dependency's url, Maven ID with groupId:artifactId:version, the name of the license with a link to its URL (like Jenkins)
   1. In the list of Quartz jobs, if a job is an InterruptableJob and is currently executing, display a red cross next to the progress bar (like Jenkins jobs) to be able to [interrupt](http://grepcode.com/file/repo1.maven.org/maven2/org.quartz-scheduler/quartz/2.1.3/org/quartz/Scheduler.java#Scheduler.interrupt%28org.quartz.JobKey%29) the job in [QuartzAdapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/QuartzAdapter.java) and [Quartz2Adapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/quartz/net/bull/javamelody/Quartz2Adapter.java).
