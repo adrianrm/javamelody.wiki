@@ -10,7 +10,7 @@ Follow JRobin issues:
   * ~~and http://sourceforge.net/mailarchive/message.php?msg_id=28038427 (one issue submitted in JIRA: http://issues.opennms.org/browse/JRB-26)~~ (done in 1.46, [issue 96](../issues/96))
 
 And
-  1. Fix [issues](../issues)
+  1. Fix [bugs](../issues)
   1. More unit tests
   1. More integration tests (all JDK/JRE and versions, all OS, all application servers and versions, all navigators)
   1. **Translations** (Italian, Spanish...)
