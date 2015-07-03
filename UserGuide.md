@@ -3,11 +3,12 @@
 ## Table of contents ##
   * [Introduction](#introduction)
   * [Overhead](#overhead)
-  * [Jenkins Plugin](#jenkins-plugin)
-  * [Atlassian JIRA, Confluence and Bamboo Plugin](#atlassian-jira-confluence-and-bamboo-plugin)
-  * [Liferay Plugin](#liferay-plugin)
-  * [Sonar Plugin](#sonar-plugin)
-  * [Grails Plugin](#grails-plugin)
+  * [JavaMelody Plugins](#javamelody-plugins)
+    * [Jenkins Plugin](#jenkins-plugin)
+    * [Atlassian JIRA, Confluence and Bamboo Plugin](#atlassian-jira-confluence-and-bamboo-plugin)
+    * [Liferay Plugin](#liferay-plugin)
+    * [Sonar Plugin](#sonar-plugin)
+    * [Grails Plugin](#grails-plugin)
   * [JavaMelody Setup](#javamelody-setup)
     * [1. Jar files](#1-jar-files)
     * [2. web.xml file](#2-webxml-file)
@@ -84,16 +85,18 @@ or MSIE9 (MSIE7 not recommended).
 
 Some discussions on the monitoring [overhead in production](Overhead.md) were archived for information.
 
-## Jenkins Plugin ##
+## JavaMelody Plugins ##
+
+### Jenkins Plugin ###
 
 > If you want to monitor a [Jenkins](http://jenkins-ci.org/) server, you can install JavaMelody by pointing and clicking with a [Jenkins plugin](http://wiki.jenkins-ci.org/display/Jenkins/Monitoring). For this, open Jenkins and click "Manage Jenkins", "Manage plugins", "Available" then check the plugin called "Monitoring" and click the "Install" button at the bottom of the page. Restart Jenkins after the installation of the plugin. You can then open the report from the "Manage Jenkins" page or from the address `http://yourhost/monitoring`. You can also open the report for the nodes from the address `http://yourhost/monitoring/nodes`. That's it.
 
-## Atlassian JIRA, Confluence and Bamboo Plugin ##
+### Atlassian JIRA, Confluence and Bamboo Plugin ###
 
 > If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/),
 > [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, see the following [page](AtlassianPlugin.md)
 
-## Liferay Plugin ##
+### Liferay Plugin ###
 
 > To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can install a [Liferay javamelody plugin](https://github.com/evernat/liferay-javamelody):
     * Download the latest Liferay plugin file from [releases](https://github.com/evernat/liferay-javamelody/releases)
@@ -109,7 +112,7 @@ Some discussions on the monitoring [overhead in production](Overhead.md) were ar
 
 > Known [issues](https://github.com/evernat/liferay-javamelody/issues): The SQL requests are not monitored. And pull requests are welcome.
 
-## Sonar Plugin ##
+### Sonar Plugin ###
 
 > To monitor a [Sonar](http://www.sonarqube.org/) server v3.1 or later, you can install a [Sonar javamelody plugin](https://github.com/evernat/sonar-javamelody):
     * Download the latest Sonar plugin jar file from [releases](https://github.com/evernat/sonar-javamelody/releases)
@@ -122,11 +125,12 @@ Some discussions on the monitoring [overhead in production](Overhead.md) were ar
 
 > Known [issues](https://github.com/evernat/sonar-javamelody/issues): There is currently no authentication to secure the access to the monitoring page. The SQL requests are not monitored. And pull requests are welcome.
 
-## Grails Plugin ##
+### Grails Plugin ###
 
 > If you want to monitor an application developed with [Grails](http://www.grails.org), you can install JavaMelody in just one command with a Grails plugin: [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody).
 
 > `grails install-plugin grails-melody`
+
 
 ## JavaMelody Setup ##
 
