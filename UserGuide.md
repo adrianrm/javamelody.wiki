@@ -126,7 +126,7 @@ Some discussions on the monitoring [overhead in production](Overhead) were archi
 
 ### 1. Jar files ###
 
-> Copy the files [javamelody.jar](https://github.com/javamelody/javamelody/releases) and [jrobin-x.jar](http://javamelody.googlecode.com/files/jrobin-1.5.9.jar), located at the root of the supplied [javamelody.zip](https://github.com/javamelody/javamelody/releases) file,
+> Copy the files [javamelody.jar](../releases) and [jrobin-x.jar](../releases/download/javamelody-core-1.49.0/jrobin-1.5.9.jar), located at the root of the supplied [javamelody.zip](../releases) file,
 > to the WEB-INF/lib directory of the war of the webapp to monitor.
 
 > Or if you use Maven, add the javamelody-core [dependency](#dependencies) in the pom.xml file of your webapp.
@@ -947,7 +947,7 @@ or
 
 ## Dependencies ##
 
-> If you don't have Maven, the jar files can be found in the zip file in "[Download](https://github.com/javamelody/javamelody/releases)" inside the root directory and inside the directory `src/test/test-webapp/WEB-INF/lib`
+> If you don't have Maven, the jar files can be found in the zip file in "[Download](../releases)" inside the root directory and inside the directory `src/test/test-webapp/WEB-INF/lib`
 
 > If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is included transitively with javamelody-core), and optionally `itext` to add PDF export, in your `pom.xml` like this:
 
