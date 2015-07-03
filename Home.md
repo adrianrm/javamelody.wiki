@@ -1,3 +1,4 @@
+# JavaMelody : monitoring of JavaEE applications #
 <a href='Screenshots.md#charts'><img src='wiki/resources/screenshots/graphs.png' alt='Screenshots' width='50%' title='Screenshots' /></a>
 <a href='Donate.md'><img src='wiki/resources/images/donate.gif' /></a>
 <br /><br />
