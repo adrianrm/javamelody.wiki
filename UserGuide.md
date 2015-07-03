@@ -179,8 +179,8 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 
 ### 4. PDF report generation ###
 
-> To generate PDF reports as well as html reports, adding the library iText [v2.1.x](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom) is required
-> (licence [LGPL or MPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom), the iText jar file alone is enough, without the other dependencies like iText-rtf).
+> To generate PDF reports as well as html reports, adding the library iText [v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom) is required
+> (licence [MPL or LGPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom), the iText jar file alone is enough, without the other dependencies like iText-rtf).
 
 > Copy the file `itext-2.1.7.jar`, located in the directory `src/test/test-webapp/WEB-INF/lib/` of the supplied javamelody.zip file,
 > to the WEB-INF/lib directory of the war of the webapp to monitor. The PDF link will be available at the top of the html report.
