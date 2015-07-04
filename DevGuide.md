@@ -87,7 +87,7 @@ This is an internal reminder of the steps of the release process.
     * tag is created [here](../releases)
   * call **ant** target "zip" of build.xml to package files
   * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
-  * **draft a new release** and **upload** jar, war, zip and jira-javamelody.jar files to the [release](../releases)
+  * **draft a new release** with the [tag](../releases) and **upload** jar, war, zip and jira-javamelody.jar files
   * **update [Release notes](ReleaseNotes)** with version
   * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone
   * **publish artefacts in Maven central**
