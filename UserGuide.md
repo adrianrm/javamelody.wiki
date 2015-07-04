@@ -45,9 +45,9 @@ It allows to improve applications in QA and production and helps to:
   * find the root causes of response times
   * verify the real improvement after optimizations
 
-Info
+Informations
   * License: ASL since v1.50, LGPL before v1.50
-  * URL: http://javamelody.googlecode.com/
+  * URL: https://github.com/javamelody/javamelody/wiki
   * Java version required for execution: 1.6 or later (JDK or JRE from Sun or JRockit from Oracle/BEA or J9 from IBM)
   * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
 like Tomcat 5.5, 6 or 7, GlassFish v2 or v3, JBoss 4, 5, 6 or 7, Jonas 4 or 5, Jetty 6 or 7, WebLogic 9, 10 or 11
