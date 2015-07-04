@@ -84,10 +84,10 @@ This is an internal reminder of the steps of the release process.
   * **javamelody-core** (https://github.com/javamelody/javamelody/tree/master/javamelody-core)
     * revert files if needed
     * mvn release:prepare release:perform
-    * tag is created in (../releases)
+    * tag is created [here](../releases)
   * call **ant** target "zip" of build.xml to package files
   * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
-  * **draft a new release** and **upload** jar, war, zip and jira-javamelody.jar files to (../releases)
+  * **draft a new release** and **upload** jar, war, zip and jira-javamelody.jar files to the [release](../releases)
   * **update [Release notes](ReleaseNotes)** with version
   * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone
   * **publish artefacts in Maven central**
@@ -121,6 +121,6 @@ This is an internal reminder of the steps of the release process.
     * edit user / password in .grails\settings.groovy
     * grails publish-plugin
     * (Edit plugin if needed in http://www.grails.org/plugin/grails-melody)
-  * **publish** drafted release at (../releases)
+  * **publish** [drafted release] (../releases)
   * **twitter announce** https://twitter.com/#!/java_melody
   * **users' group announce** https://groups.google.com/forum/?fromgroups#!forum/javamelody ([example](https://groups.google.com/forum/?fromgroups#!topic/javamelody/w-8Xhi7G5x8))
