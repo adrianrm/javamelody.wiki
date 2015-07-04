@@ -17,9 +17,9 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 > The zip file available in "[Releases](../releases)" contains the java sources with an [ant](http://ant.apache.org) script build.xml and a pom.xml file for [maven](http://maven.apache.org)
 > and contains also the javadoc, the eclipse project, the jar files.
 > If you want to rebuild the development version and not a particular release, clone from
-> http://javamelody.googlecode.com/svn/trunk/javamelody-core/ [TODO]
+> https://github.com/javamelody/javamelody/
 
-> After decompressing the zip file or after the checkout, you can use the "all" target of the ant script (without maven) to recompile from sources
+> After decompressing the zip file or after the checkout, you can use the "all" target of the ant script (without maven) to recompile from sources in javamelody-core
 > and to build the javamelody.jar, jira-javamelody.jar and javamelody.war files which are those available in "Releases".
 > You must define the environment variable JAVA\_HOME with the path
 > of a JDK 1.7 to compile the sources.
@@ -38,7 +38,7 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 
 > The development is done with [Eclipse](http://www.eclipse.org) in its latest version and with the jdk 1.7 at least for compilation.
 
-> The manager of sources is GitHub at http://javamelody.googlecode.com/svn/trunk/ [TODO]
+> The manager of sources is GitHub at https://github.com/javamelody/javamelody/
 
 > The charset of files is UTF-8. The Eclipse configuration is supplied in sources with the configuration of
 > code formater, clean-up, warnings and of checkstyle, pmd, findbugs and lint4j plugins.
@@ -59,7 +59,7 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 
 > [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody) : The sources for the JIRA/Confluence/Bamboo plugin are with the sources of JavaMelody at http://javamelody.googlecode.com/svn/trunk/javamelody-core/. As said above, you can use the "all" target of the ant script to build the jira-javamelody.jar file.
 
-> [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) : The manager of sources for the Jenkins Monitoring plugin is git at https://github.com/jenkinsci/monitoring-plugin (previously Subversion at http://svn.jenkins-ci.org/trunk/hudson/plugins/monitoring/). Use maven commands "mvn hpi:run" or "mvn package" like for all [Jenkins plugins](http://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial).
+> [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) : The manager of sources for the Jenkins Monitoring plugin is git at https://github.com/jenkinsci/monitoring-plugin. Use maven commands "mvn hpi:run" or "mvn package" like for all [Jenkins plugins](http://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial).
 
 > [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/evernat/grails-melody-plugin (previously Subversion at http://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/)
 
@@ -81,21 +81,21 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 This is an internal reminder of the steps of the release process.
 
   * Edit Maven password
-  * **javamelody-core** (https://javamelody.googlecode.com/svn/trunk/javamelody-core)
+  * **javamelody-core** (https://github.com/javamelody/javamelody/tree/master/javamelody-core)
     * revert files if needed
     * mvn release:prepare release:perform
-    * tag is created in http://javamelody.googlecode.com/svn/tags/
+    * tag is created in (../releases)
   * call **ant** target "zip" of build.xml to package files
-  * Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md
-  * **draft a new release** and **upload** jar, war, zip and jira-javamelody.jar files to https://github.com/javamelody/javamelody/releases
-  * **update [Release notes](http://code.google.com/p/javamelody/wiki/ReleaseNotes)** with version
+  * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
+  * **draft a new release** and **upload** jar, war, zip and jira-javamelody.jar files to (../releases)
+  * **update [Release notes](ReleaseNotes)** with version
   * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone
   * **publish artefacts in Maven central**
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version.jar
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-sources.jar -Dclassifier=sources
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-javadoc.jar -Dclassifier=javadoc
     * https://oss.sonatype.org/ : log in, close and release
-  * **jenkins / hudson plugin** (https://github.com/jenkinsci/monitoring-plugin ~~https://svn.jenkins-ci.org/trunk/hudson/plugins/monitoring~~)
+  * **jenkins plugin** (https://github.com/jenkinsci/monitoring-plugin)
     * increment javamelody-core version in pom.xml
     * ~~mvn release:prepare release:perform~~
     * mvn versions:set -DnewVersion=1.xx.0 -DgenerateBackupPoms=false
@@ -121,6 +121,6 @@ This is an internal reminder of the steps of the release process.
     * edit user / password in .grails\settings.groovy
     * grails publish-plugin
     * (Edit plugin if needed in http://www.grails.org/plugin/grails-melody)
-  * **publish** drafted release at https://github.com/javamelody/javamelody/releases
+  * **publish** drafted release at (../releases)
   * **twitter announce** https://twitter.com/#!/java_melody
   * **users' group announce** https://groups.google.com/forum/?fromgroups#!forum/javamelody ([example](https://groups.google.com/forum/?fromgroups#!topic/javamelody/w-8Xhi7G5x8))
