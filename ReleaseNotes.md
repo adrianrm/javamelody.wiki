@@ -4,6 +4,8 @@
   * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
   * fix: in latest JIRA versions, monitoring report outputs garbage (gzip compression is now enabled by default in JIRA)
 
+### JavaMelody migration ###
+
   * The JavaMelody project is now migrated from GoogleCode (https://code.google.com/p/javamelody) to GitHub. The new project home page is: https://github.com/javamelody/javamelody/wiki
   * JavaMelody [Issues](../issues), [Releases (downloads)](../releases), [Release notes](ReleaseNotes), [User's guide](UserGuide) have new pages.
   * Contributors to code can now fork the github [repository](..) and submit [pull requests](../pulls)
