@@ -63,13 +63,13 @@ You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/jav
 
 > [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) : The manager of sources for the Jenkins Monitoring plugin is git at https://github.com/jenkinsci/monitoring-plugin. Use maven commands "mvn hpi:run" or "mvn package" like for all [Jenkins plugins](http://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial).
 
-> [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/evernat/grails-melody-plugin (previously Subversion at http://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/)
+> [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/javamelody/grails-melody-plugin (previously Subversion at http://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/)
 
-> [Liferay plugin](UserGuide#liferay-plugin) : The manager of sources for the JavaMelody plugin for Liferay is git at https://github.com/evernat/liferay-javamelody
+> [Liferay plugin](UserGuide#liferay-plugin) : The manager of sources for the JavaMelody plugin for Liferay is git at https://github.com/javamelody/liferay-javamelody
 
-> [Sonar plugin](UserGuide#sonar-plugin) : The manager of sources for the JavaMelody plugin for Sonar is git at https://github.com/evernat/sonar-javamelody
+> [Sonar plugin](UserGuide#sonar-plugin) : The manager of sources for the JavaMelody plugin for Sonar is git at https://github.com/javamelody/sonar-javamelody
 
-> [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/evernat/grails-melody-plugin
+> [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/javamelody/grails-melody-plugin
 
 ### Other plugins ###
 
@@ -108,16 +108,16 @@ This is an internal reminder of the steps of the release process.
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
     * add version with jira-javamelody-version.jar
   * **sonar plugin**
-    * increment javamelody-core version and project's version in https://github.com/evernat/sonar-javamelody/blob/master/pom.xml
+    * increment javamelody-core version and project's version in https://github.com/javamelody/sonar-javamelody/blob/master/pom.xml
     * mvn clean package to package the jar file in the target directory
-    * create [release](https://github.com/evernat/sonar-javamelody/releases) and attach the jar file
+    * create [release](https://github.com/javamelody/sonar-javamelody/releases) and attach the jar file
   * **liferay plugin**
-    * increment javamelody-core version and project's version in https://github.com/evernat/liferay-javamelody/blob/master/pom.xml
+    * increment javamelody-core version and project's version in https://github.com/javamelody/liferay-javamelody/blob/master/pom.xml
     * mvn clean package to package the jar file in the target directory
-    * create [release](https://github.com/evernat/liferay-javamelody/releases) and attach the jar file
+    * create [release](https://github.com/javamelody/liferay-javamelody/releases) and attach the jar file
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies)
-  * **grails plugin** (https://github.com/evernat/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
+  * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
     * increment javamelody-core version in grails-app/conf/BuildConfig.groovy
     * increment plugin version in GrailsMelodyGrailsPlugin.groovy
     * edit user / password in .grails\settings.groovy
