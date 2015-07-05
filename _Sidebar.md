@@ -2,8 +2,8 @@
 ### [Screenshots](Screenshots#charts) ###
 ### [Donate](Donate) ###
 
-### [Release notes](ReleaseNotes) ###
 ### [User's guide](UserGuide) ###
+### [Release notes](ReleaseNotes) ###
 ### [Releases](../releases) ###
 ### [Issues](../issues) ###
 
