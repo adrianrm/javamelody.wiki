@@ -4,6 +4,8 @@
 
 You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/) (snapshot from master), from [CloudBees](http://www.cloudbees.com/) Jenkins CI. <a href='http://www.cloudbees.com/'><img src='resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='20%' /></a>
 
+[![Build Status](https://javamelody.ci.cloudbees.com/buildStatus/icon?job=javamelody)](https://javamelody.ci.cloudbees.com/job/javamelody/)
+
 ### Browsing the sources and javadoc ###
 
 > You can [browse](..) the development sources from GitHub or you can [download](../releases) the zip file of a release which includes the sources of that release.
