@@ -80,8 +80,8 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 
 ### Liferay Plugin ###
 
-> To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can install a [Liferay javamelody plugin](https://github.com/evernat/liferay-javamelody):
-    * Download the latest Liferay plugin file from [releases](https://github.com/evernat/liferay-javamelody/releases)
+> To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can install a [Liferay javamelody plugin](https://github.com/javamelody/liferay-javamelody):
+    * Download the latest Liferay plugin file from [releases](https://github.com/javamelody/liferay-javamelody/releases)
     * Copy the file into the "deploy" directory of your Liferay server and wait a few seconds
     * Liferay automatically deploys the file and removes it from "deploy"
 > That's it!
@@ -92,12 +92,12 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 
 > Authentication and portal "Administrator" role are required to access this monitoring page.
 
-> Known [issues](https://github.com/evernat/liferay-javamelody/issues): The SQL requests are not monitored. And pull requests are welcome.
+> Known [issues](https://github.com/javamelody/liferay-javamelody/issues): The SQL requests are not monitored. And pull requests are welcome.
 
 ### Sonar Plugin ###
 
-> To monitor a [Sonar](http://www.sonarqube.org/) server v3.1 or later, you can install a [Sonar javamelody plugin](https://github.com/evernat/sonar-javamelody):
-    * Download the latest Sonar plugin jar file from [releases](https://github.com/evernat/sonar-javamelody/releases)
+> To monitor a [Sonar](http://www.sonarqube.org/) server v3.1 or later, you can install a [Sonar javamelody plugin](https://github.com/javamelody/sonar-javamelody):
+    * Download the latest Sonar plugin jar file from [releases](https://github.com/javamelody/sonar-javamelody/releases)
     * Copy the file into the "extensions/plugins" directory of your Sonar server
     * Restart Sonar
 
@@ -105,7 +105,7 @@ To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails app
 
 > For example, if the server is local: `http://localhost:9000/monitoring`
 
-> Known [issues](https://github.com/evernat/sonar-javamelody/issues): There is currently no authentication to secure the access to the monitoring page. The SQL requests are not monitored. And pull requests are welcome.
+> Known [issues](https://github.com/javamelody/sonar-javamelody/issues): There is currently no authentication to secure the access to the monitoring page. The SQL requests are not monitored. And pull requests are welcome.
 
 ### Grails Plugin ###
 
