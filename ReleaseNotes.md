@@ -7,9 +7,9 @@
   * The JavaMelody project is now migrated from GoogleCode (https://code.google.com/p/javamelody) to GitHub. The new project home page is: https://github.com/javamelody/javamelody/wiki
   * JavaMelody [Issues](../issues), [Releases (downloads)](../releases), [Release notes](ReleaseNotes), [User's guide](UserGuide) have new pages.
   * Contributors to code can now fork the github [repository](..) and submit [pull requests](../pulls)
-  * The repository of the [http://www.grails.org/plugin/grails-melody Grails plugin] is also moved to https://github.com/javamelody/grails-melody-plugin
-  * The repository of the [UserGuide#liferay-plugin Liferay plugin] is moved to https://github.com/javamelody/liferay-javamelody
-  * The repository of the [UserGuide#sonar-plugin Sonar plugin] is moved to https://github.com/javamelody/sonar-javamelody
+  * The repository of the [Grails plugin](http://www.grails.org/plugin/grails-melody) is also moved to https://github.com/javamelody/grails-melody-plugin
+  * The repository of the [Liferay plugin](UserGuide#liferay-plugin) is moved to https://github.com/javamelody/liferay-javamelody
+  * The repository of the [Sonar plugin](UserGuide#sonar-plugin) is moved to https://github.com/javamelody/sonar-javamelody
 
 
 ### 1.56.0 ###
