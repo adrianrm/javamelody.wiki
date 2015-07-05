@@ -9,3 +9,5 @@ There is a public Jenkins Continuous Integration server hosted by [CloudBees](ht
 You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/) (snapshot from master).
 
 You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/).
+
+[![Build Status](https://javamelody.ci.cloudbees.com/buildStatus/icon?job=javamelody)](https://javamelody.ci.cloudbees.com/job/javamelody/)
