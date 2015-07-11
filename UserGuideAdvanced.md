@@ -467,7 +467,7 @@ Then add a system property in your launch file: -Djonas.felix.configuration.file
 
 > In general, JavaMelody is installed in a webapp with a server such as Tomcat. But if you want to monitor a standalone application (non webapp and no server), you can embed JavaMelody with a Jetty Server in your application. For that:
 
-  * add Jetty, and JavaMelody with JRobin dependencies in you application. If you use Maven, you can copy dependencies from this [pom.xml](../blob/master/javamelody-for-standalone/pom.xml).
+  * Add Jetty, and JavaMelody with JRobin dependencies in you application. If you use Maven, you can copy dependencies from this [pom.xml](../blob/master/javamelody-for-standalone/pom.xml).
 
   * Then, copy this example of [EmbeddedServer](../blob/master/javamelody-for-standalone/src/main/java/net/bull/javamelody/EmbeddedServer.java) class in your application.
 
@@ -494,7 +494,7 @@ Then add a system property in your launch file: -Djonas.felix.configuration.file
 
 If you want to monitor a spring-boot application:
 
-  * add [JavaMelody dependency](UserGuide#dependencies) in you application.
+  * Add [JavaMelody dependency](UserGuide#dependencies) in you application.
   * Then, copy this example of [JavaMelodyConfiguration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
   * If you want to monitor method calls on some Spring beans such as controllers, you can add ```@MonitoredWithSpring``` on beans like [this](../blob/master/javamelody-for-spring-boot/src/main/java/hello/HelloController.java)
   * That's it!
