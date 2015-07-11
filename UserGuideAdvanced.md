@@ -24,6 +24,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Usage of JavaMelody in JonAS 5 (which uses OSGI)](#usage-of-javamelody-in-jonas-5-which-uses-osgi)
   * [Deployment on Tomcat without modification of monitored webapps (beta)](#deployment-on-tomcat-without-modification-of-monitored-webapps-beta)
   * [Embedding JavaMelody in a standalone app](#embedding-javamelody-in-a-standalone-app)
+  * [Spring-boot app](#spring-boot-app)
   * [Debugging logs](#debugging-logs)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Custom reports](#custom-reports)
@@ -488,6 +489,17 @@ Then add a system property in your launch file: -Djonas.felix.configuration.file
 ```
 
 > When running you application with embedded JavaMelody, open http://localhost:8080 to browse the monitoring reports.
+
+## Spring-boot app ##
+
+If you want to monitor a spring-boot application:
+
+  * add [JavaMelody dependency](UserGuide#dependencies) in you application.
+  * Then, copy this example of [JavaMelodyConfiguration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
+  * If you want to monitor method calls on some Spring beans such as controllers, you can add ```@MonitoredWithSpring``` on beans like [this](javamelody-for-spring-boot/src/main/java/hello/HelloController.java)
+  * That's it!
+
+When running you spring-boot application, open http://localhost:8080/monitoring to browse the monitoring reports.
 
 ## Debugging logs ##
 
