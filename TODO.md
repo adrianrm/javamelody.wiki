@@ -83,4 +83,5 @@ And
   1. In the database informations report, be able to switch between DB when there are several, instead of displaying only the report for the first DB.
   1. When a http request is very very long without white-space, it may cause the statistics table to be much wider than the screen. The width of that column should be auto according to the content, but with a max.
   1. Like for the cpu, record allocated bytes by the current thread between beginning and end of requests/services, when possible. https://docs.oracle.com/javase/7/docs/jre/api/management/extension/com/sun/management/ThreadMXBean.html#getThreadAllocatedBytes%28long%29 (since 1.6_u25)
+  1. Publish and release a [Spring-boot-starter](https://github.com/spring-projects/spring-boot/tree/master/spring-boot-starters)? (but needs to be released each time) 
   1. More to come...
