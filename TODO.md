@@ -38,7 +38,7 @@ And
   1. ~~Statistics of JSF actions like for Struts actions~~ (done)
   1. ~~Possibly document the external API: [lastValue and jmxValue](ReleaseNotes#1.24.0) ; and also xml and json format on some pages~~ (done)
   1. Possibly document the rewrap-datasources parameter for Tomcat and Jonas
-  1. Format the sql requests before display in the sql statistics
+  1. ~~Highlight sql keywords or format sql requests before display in the sql statistics~~ ([Highlighted done](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
   1. Add a button to kill a system process and its children in the process list?
   1. Monitoring of [nio buffers](http://blogs.oracle.com/alanb/entry/monitoring_direct_buffers) if Java 7 and of the new [% system cpu](http://download.oracle.com/javase/7/docs/jre/api/management/extension/com/sun/management/OperatingSystemMXBean.html#getSystemCpuLoad%28%29) if Java 7 and Oracle JDK (in other charts?). getSystemCpuLoad may not be implemented on Windows (returns -1) and getProcessCpuLoad is probably useless given that there is already the "% cpu" for the process.
   1. Add a view with the classloader hierarchy
