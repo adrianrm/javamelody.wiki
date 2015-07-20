@@ -58,7 +58,7 @@ Usual graphics names include:
   * and httpHitsRate, httpMeanTimes, httpSystemErrors (and same with sql, ejb, spring, guice, jsp ... instead of http)
   * and systemLoad, fileDescriptors for Linux and Unix
   * and tomcatBusyThreads, tomcatBytesReceived, tomcatBytesSent for Tomcat
-  * and runningBuilds for Jenkins / Hudson nodes.
+  * and runningBuilds for Jenkins nodes.
 
 Note: The lastValue and jmxValue API may be used in a [Munin](http://munin.projects.linpro.no/) or [Nagios](http://www.nagios.org/) plugin, to make your own graphics or alerts using something like [this](https://github.com/coderholic/munin-popularity-plugins).
 
