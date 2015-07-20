@@ -118,3 +118,9 @@ or http://collectserver:8080/javamelody?format=xml&period=jour&application=myapp
 
 
 When monitoring an application with several monitored instances (cluster), some URLs retrieve aggregated data and some other URLs retrieve unaggregated data from a collect server. For example, the lastValue API and the statistics/heaphisto/sessions in XML format retrieve aggregated data, but the jmxValue API and the threads/processes in XML format retrieve unaggregated data: try the URLs by yourself.
+
+And you can retrieve the list of monitored applications, with exceptions if unavailables:
+http://collectserver:8080/javamelody?part=applications&format=xml
+or
+http://collectserver:8080/javamelody?part=applications&format=json
+This could be used to render a custom html dashboard using javascript.
