@@ -87,7 +87,7 @@ Other data is available and the URLs are the same as for the HTML pages except t
 For example, some aggregated statistics in a counter are available with the following URL:
 http://localhost:8080/mywebapp/monitoring?format=xml&part=counterSummaryPerClass&counter=guice&period=jour
 
-The "part" parameter in the URL can be replaced with "threads", "counterSummaryPerClass" and if system actions are [enabled](UserGuide#6-optional-parameters) (true by default), it can be replaced with "heaphisto", "sessions", "mbeans", "jndi", "processes", "connections" or "database". ("counterSummaryPerClass" needs a "counter" parameter, "sessions" may need a "sessionId" parameter to have session details, "database" may need a "request" parameter to select a predefined database report and "jndi" may need a "path" parameter to select a jndi context path).
+The "part" parameter in the URL can be replaced with "threads", "counterSummaryPerClass" and if system actions are [enabled](UserGuide#6-optional-parameters) (true by default), it can be replaced with "heaphisto", "sessions", "mbeans", "jndi", "processes", "connections" or "database" and if v1.57+, it can be "jvm". ("counterSummaryPerClass" needs a "counter" parameter, "sessions" may need a "sessionId" parameter to have session details, "database" may need a "request" parameter to select a predefined database report and "jndi" may need a "path" parameter to select a jndi context path).
 
 The response data is automatically compressed in gzip by JavaMelody, if the response size is more than 50 KB and if the client supports it (if the "Accept-Encoding" header contains "gzip" such as for browsers).
 
