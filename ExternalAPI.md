@@ -1,5 +1,7 @@
 This page documents the external API of JavaMelody, including how to get the monitoring data in a XML or JSON format.
 
+You can try many of these links in the api page of the monitoring in your webapp (monitoring?resource=help/api.html).
+
 ## Table of contents ##
 
   * [HTML](#html)
