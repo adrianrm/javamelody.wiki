@@ -4,7 +4,7 @@
   * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
   * fix: in latest JIRA versions, monitoring report outputs garbage (gzip compression is now enabled by default in JIRA)
   * improved: SQL keywords are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
-  * improved: An api page is now available in the monitoring of your webapp with links to the [ExternalAPI]. The path of the page is "monitoring?resource=help/api.html".
+  * improved: An api page is now available in the monitoring of your webapp with links to the [ExternalAPI](ExternalAPI). The path of the page is "monitoring?resource=help/api.html".
 
 
 ### JavaMelody migration ###
