@@ -1,4 +1,4 @@
-This page documents the external API of JavaMelody, including how to get the monitoring data in a XML format.
+This page documents the external API of JavaMelody, including how to get the monitoring data in a XML or JSON format.
 
 ## Table of contents ##
 
