@@ -468,9 +468,9 @@ If the application to monitor contains some business façades or other objects i
 a counter can be created for statistics of execution of methods. But it is not recommended for response time
 to monitor execution of all methods of Spring beans, for example the methods of low granularity as getters of entities.
 
-Step 1: Add the jar dependency spring-aop to your project (in pom.xml if maven).
+**Step 1:** Add the jar dependency spring-aop to your project (in pom.xml if maven).
 
-Step 2: Make sure the Spring configuration file (`net/bull/javamelody/monitoring-spring.xml`,
+**Step 2:** Make sure the Spring configuration file (`net/bull/javamelody/monitoring-spring.xml`,
 [included](../master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) in the provided jar) is loaded as one of the first configuration files.
 
 For example, if you use the `org.springframework.web.context.ContextLoaderListener` in your
@@ -488,7 +488,7 @@ For example, if you use the `org.springframework.web.context.ContextLoaderListen
 </context-param>
 ```
 
-Step 3: Assuming that the business façades have a common interface (or super-class)
+**Step 3:** Assuming that the business façades have a common interface (or super-class)
 `com.xyz.someapp.service.Facade` and that you want to monitor all methods of those façades,
 add the following lines in your applicationContext.xml file:
 
@@ -512,7 +512,7 @@ and then use it in your xml file as above, otherwise you can use an alternative 
 If you prefer, you have the choice with other alternatives for step 3.
 These alternatives are not exclusive: you can use one and complete it with another.
 
-  * Alternative to step 3: Use of an annotation of JavaMelody.
+  * **Alternative to step 3:** Use of an annotation of JavaMelody.
 
 (implies that the library javamelody.jar is included in your classpath for compilation)
 
@@ -545,7 +545,7 @@ This alternative with annotation also lets you change the names of displayed cla
 If the name displayed by the monitoring for the class or the method does not please you,
 you can add (name="my business use case") in brackets after the annotation on your class or on your method.
 
-  * Alternative to step 3: Use of JdkRegexpMethodPointcut.
+  * **Alternative to step 3:** Use of JdkRegexpMethodPointcut.
 
 Assuming that the business façades can be found with a regular expression,
 add the following lines in your applicationContext.xml file and adapt the value of the regular expression pattern:
@@ -560,7 +560,7 @@ add the following lines in your applicationContext.xml file and adapt the value 
 </bean>
 ```
 
-  * Alternative to step 3: Use of any pointcut provided by Spring or writing of your own pointcut.
+  * **Alternative to step 3:** Use of any pointcut provided by Spring or writing of your own pointcut.
 
 You can use any [pointcut](http://docs.spring.io/spring/docs/2.5.x/api/index.html)
 provided by Spring or you can write your own.
@@ -578,7 +578,7 @@ which implements org.springframework.aop.Pointcut and add the following lines in
 Note : The [documentation](http://docs.spring.io/spring/docs/2.5.6/reference/aop.html#aop-proxying) and [blog](http://spring.io/blog/2007/07/19/debunking-myths-proxies-impact-performance/)
 of Spring AOP advises to use JDK dynamic proxies and not CGLIB, which should pose no problem for facades with separate interfaces and implementations.
 
-  * Alternative in order to use AspectJ, in case that proxies don't work (thanks to [Witek Wolejszo](http://touk.pl/blog/2011/03/07/javamelody-spring-and-aspectj/))
+  * **Alternative in order to use AspectJ**, in case that proxies don't work (thanks to [Witek Wolejszo](http://touk.pl/blog/2011/03/07/javamelody-spring-and-aspectj/))
 
 Sometimes proxies can't work is some circumstances, for example if you don't use interfaces.
 In this case, it is possible to use AspectJ with the following context file:
@@ -613,10 +613,10 @@ If the application to monitor contains some business facades or other objects in
 a counter can be created for statistics of execution of methods. But it is not recommended for response time
 to monitor execution of all methods of Guice beans, for example the methods of low granularity as getters of entities.
 
-Step 1: Add the jar dependency guice to your project (in pom.xml if maven).
+**Step 1:** Add the jar dependency guice to your project (in pom.xml if maven).
 As pre-requisite for guice, the jar of javamelody must be available in the classpath used to compile sources.
 
-Step 2 (with annotations): Add the MonitoringGuiceModule to your Guice module. For example:
+**Step 2 (with annotations):** Add the MonitoringGuiceModule to your Guice module. For example:
 
 ```
 	final Module testModule = new AbstractModule() {
@@ -660,7 +660,7 @@ or on your method.
 As the Guice configuration of the monitoring is only for guice beans, make sure these classes are
 instantiated through Guice (i.e. declare them as a bind in a Guice module).
 
-As alternative to step 2, you can use an interface or a super-class in place of annotations.
+**As alternative to step 2**, you can use an interface or a super-class in place of annotations.
 Assuming that the business facades have a common interface or super-class
 `com.xyz.someapp.service.Facade` and that you want to monitor all methods of those facades,
 add only the following bindInterceptor in your Guice module:
