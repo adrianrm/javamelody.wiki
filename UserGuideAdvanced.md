@@ -52,26 +52,26 @@ If you want to have reports in PDF format or weekly reports by mail, copy also t
 To declare the jar files in the ear, modify the `/META-INF/application.xml` file in your ear like this:
 
 ```
-	<application version="5"
-		xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/application_5.xsd">
-		....
-		<module>
-			<java>lib/javamelody.jar</java>
-		</module>
-		<module>
-			<java>lib/jrobin-x.jar</java>
-		</module>
-		<module>
-			<java>lib/itext-x.jar</java>
-		</module>
-		<module>
-			<web>
-				<web-uri>mywebapp.war</web-uri>
-				<context-root>mycontext</context-root>
-			</web>
-		</module>
-		....
-	</application>
+<application version="5"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/application_5.xsd">
+	....
+	<module>
+		<java>lib/javamelody.jar</java>
+	</module>
+	<module>
+		<java>lib/jrobin-x.jar</java>
+	</module>
+	<module>
+		<java>lib/itext-x.jar</java>
+	</module>
+	<module>
+		<web>
+			<web-uri>mywebapp.war</web-uri>
+			<context-root>mycontext</context-root>
+		</web>
+	</module>
+	....
+</application>
 ```
 
 If you use Maven, you may want to use the maven ear plugin and the `includeInApplicationXml` flag to make this file.
@@ -128,10 +128,10 @@ If it is Tomcat, you can write an xml context file named 'javamelody.xml' in the
 conf/Catalina/localhost of Tomcat as in the following example:
 
 ```
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<Context docBase="<pathto>/javamelody.war" path="javamelody" reloadable="false" >
-		<Parameter name='javamelody.resolution-seconds' value='120' override='false'/>
-	</Context>
+<?xml version="1.0" encoding="UTF-8" ?>
+<Context docBase="<pathto>/javamelody.war" path="javamelody" reloadable="false" >
+	<Parameter name='javamelody.resolution-seconds' value='120' override='false'/>
+</Context>
 ```
 
 The optional parameters `resolution-seconds`, `storage-directory`, `log`, `warning-threshold-millis`,
@@ -154,27 +154,27 @@ of the monitoring parameters detailed above.
 Examples:
 
 ```
-	java -jar javamelody.war
-	java -Djavamelody.resolution-seconds=120 -jar javamelody.war
+java -jar javamelody.war
+java -Djavamelody.resolution-seconds=120 -jar javamelody.war
 ```
 
 The settings of http ports, server mode, memory and logs can be done like this:
 
 ```
-	java -server -Xmx128m -jar javamelody.war --httpPort=8080 --ajp13Port=8009 2>&1 >>javamelody.log
+java -server -Xmx128m -jar javamelody.war --httpPort=8080 --ajp13Port=8009 2>&1 >>javamelody.log
 ```
 
 Other parameters exist for the servlet container. You can read them with:
 
 ```
-	java -jar javamelody.war --usage
+java -jar javamelody.war --usage
 ```
 
 On Linux and Unix, it is possible to launch this server as a daemon (in background) and with logs like this
 ([wikipedia](http://fr.wikipedia.org/wiki/Nohup)):
 
 ```
-	nohup java -server -jar javamelody.war 0</dev/null 2>&1 >>javamelody.log &
+nohup java -server -jar javamelody.war 0</dev/null 2>&1 >>javamelody.log &
 ```
 
 
@@ -211,10 +211,10 @@ For example, if the monitored application is on the same server as the collect s
 can be added in the `web.xml` file of the monitored application to restrict access and to allow only the local collect server:
 
 ```
-	<init-param>
-		<param-name>allowed-addr-pattern</param-name>
-		<param-value>127\.0\.0\.1</param-value>
-	</init-param>
+<init-param>
+	<param-name>allowed-addr-pattern</param-name>
+	<param-value>127\.0\.0\.1</param-value>
+</init-param>
 ```
 
 If the monitored application is a Jenkins, JIRA, Confluence or Bamboo server, the system property -Djavamelody.plugin-authentication-disabled=true can be added to the monitored server in order to disable authentication of the monitoring page in the javamelody plugin and to be able to add the server to a centralized collect server. (A system property like -Djavamelody.allowed-addr-pattern=127\.0\.0\.1 can also be added with the ip address of the collect server.)
@@ -222,32 +222,32 @@ If the monitored application is a Jenkins, JIRA, Confluence or Bamboo server, th
 Instead of using `allowed-addr-pattern`, for example when you don't know upfront the ip address of the collect server, you may want to secure access with http basic authentication (username and password) in the monitored application. For that, add the following in the `web.xml` file of the monitored application:
 
 ```
-        <login-config>
-                <auth-method>BASIC</auth-method>
-                <realm-name>Monitoring</realm-name>
-        </login-config>
-        <security-role>
-                <role-name>monitoring</role-name>
-        </security-role>
-        <security-constraint>
-                <web-resource-collection>
-                        <web-resource-name>Monitoring</web-resource-name>
-                        <url-pattern>/monitoring</url-pattern>
-                </web-resource-collection>
-                <auth-constraint>
-                        <role-name>monitoring</role-name>
-                </auth-constraint>
-        </security-constraint>
+<login-config>
+	<auth-method>BASIC</auth-method>
+	<realm-name>Monitoring</realm-name>
+</login-config>
+<security-role>
+	<role-name>monitoring</role-name>
+</security-role>
+<security-constraint>
+	<web-resource-collection>
+		<web-resource-name>Monitoring</web-resource-name>
+		<url-pattern>/monitoring</url-pattern>
+	</web-resource-collection>
+	<auth-constraint>
+		<role-name>monitoring</role-name>
+	</auth-constraint>
+</security-constraint>
 ```
 
 The realm and the user used by the collect server must be defined in the monitored application server, and the user must have the "monitoring" role to have access. For example, if tomcat is used with the default realm in the monitored application server, modify the content of the conf/tomcat-users.xml file as follows:
 
 ```
-        <?xml version='1.0' encoding='utf-8'?>
-        <tomcat-users>
-             <role rolename="monitoring"/>
-             <user username="monitoring" password="monitoring" roles="monitoring"/>
-        </tomcat-users>
+<?xml version='1.0' encoding='utf-8'?>
+<tomcat-users>
+	<role rolename="monitoring"/>
+	<user username="monitoring" password="monitoring" roles="monitoring"/>
+</tomcat-users>
 ```
 
 Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example with a system property -Djavamelody.authorized-users=user1:pwd1,user2:pwd2 (_since v1.53_)
@@ -273,27 +273,27 @@ If the application to monitor contains some business façades with Java interfac
 First, if these façades are EJB3, Spring or Guice, then it is simpler to use the configuration described in the user guide. Otherwise let's say that a business façade has an interface with an implementation, which is instanciated in a factory for example as below:
 
 ```
-        public interface MyFacade { ... }
-        
-        public class MyFacadeImpl implements MyFacade { ... }
+public interface MyFacade { ... }
 
-        public class Factory {
-                public static MyFacade createMyFacade() {
-                        final MyFacade myFacade = new MyFacadeImpl();
-                        return myFacade;
-                }
-        }
+public class MyFacadeImpl implements MyFacade { ... }
+
+public class Factory {
+	public static MyFacade createMyFacade() {
+		final MyFacade myFacade = new MyFacadeImpl();
+		return myFacade;
+	}
+}
 ```
 
 So it is a standard Java interface (ie POJI or Plain Old Java Interface). Then you just need to modify the code of the instanciation like this:
 
 ```
-        public class Factory {
-                public static MyFacade createMyFacade() {
-                        final MyFacade myFacade = net.bull.javamelody.MonitoringProxy.createProxy(new MyFacadeImpl());
-                        return myFacade;
-                }
-        }
+public class Factory {
+	public static MyFacade createMyFacade() {
+		final MyFacade myFacade = net.bull.javamelody.MonitoringProxy.createProxy(new MyFacadeImpl());
+		return myFacade;
+	}
+}
 ```
 
 As pre-requisites for this, the jar of javamelody must be available in the classpath used to compile sources and façades must have interfaces and not only implementations.
@@ -302,12 +302,12 @@ If the name displayed by the monitoring for the class does not please you,
 you can name the proxy like this:
 
 ```
-	public class Factory {
-		public static MyFacade createMyFacade() {
-			final MyFacade myFacade = net.bull.javamelody.MonitoringProxy.createProxy(new MyFacadeImpl(), "my business use case");
-			return myFacade;
-		}
+public class Factory {
+	public static MyFacade createMyFacade() {
+		final MyFacade myFacade = net.bull.javamelody.MonitoringProxy.createProxy(new MyFacadeImpl(), "my business use case");
+		return myFacade;
 	}
+}
 ```
 
 
@@ -330,37 +330,37 @@ If you use JPA with a persistence.xml file, you can monitor main calls on the JP
 
 To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file. For example:
 ```
-	<?xml version="1.0" encoding="UTF-8"?>
-	<persistence version="2.0"
-				xmlns="http://java.sun.com/xml/ns/persistence"
-				xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-				xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
-				http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
-		<persistence-unit name="my-unit">
-			<provider>net.bull.javamelody.JpaPersistence</provider>
-			...
-		</persistence-unit>
-	</persistence>
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.0"
+			xmlns="http://java.sun.com/xml/ns/persistence"
+			xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+			xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
+			http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
+	<persistence-unit name="my-unit">
+		<provider>net.bull.javamelody.JpaPersistence</provider>
+		...
+	</persistence-unit>
+</persistence>
 ```
 
 If you have in your environment a single "real" JPA provider, it should be found automatically.
 But if that's not the case or if you want to force the implementation, set the property `net.bull.javamelody.jpa.provider` to the real implementation you want. For example:
 ```
-	<?xml version="1.0" encoding="UTF-8"?>
-	<persistence version="2.0"
-				xmlns="http://java.sun.com/xml/ns/persistence"
-				xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-				xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
-				http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
-		<persistence-unit name="my-unit">
-			<provider>net.bull.javamelody.JpaPersistence</provider>
-			<properties>
-				<property name="net.bull.javamelody.jpa.provider" value="org.hibernate.jpa.HibernatePersistenceProvider" />
-				...
-			</properties>
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.0"
+			xmlns="http://java.sun.com/xml/ns/persistence"
+			xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+			xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
+			http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
+	<persistence-unit name="my-unit">
+		<provider>net.bull.javamelody.JpaPersistence</provider>
+		<properties>
+			<property name="net.bull.javamelody.jpa.provider" value="org.hibernate.jpa.HibernatePersistenceProvider" />
 			...
-		</persistence-unit>
-	</persistence>
+		</properties>
+		...
+	</persistence-unit>
+</persistence>
 ```
 
 ## Alternative for monitoring of sql requests ##
@@ -375,7 +375,7 @@ For example, if you use an "hibernate.cfg.xml" file, add the following with the 
 properties:
 
 ```
-	<property name="hibernate.jdbc.factory_class">net.bull.javamelody.HibernateBatcherFactory</property>
+<property name="hibernate.jdbc.factory_class">net.bull.javamelody.HibernateBatcherFactory</property>
 ```
 
 ## Monitoring of sql requests and of jdbc connections in GlassFish v3+ ##
@@ -433,17 +433,17 @@ For this, copy the files `javamelody.jar` and `jrobin-x.jar` and optionally `ite
 Then add the following lines in the web.xml file of the conf directory of Tomcat (and not in the WEB-INF/web.xml files of the webapps).
 
 ```
-	<filter>
-		<filter-name>javamelody</filter-name>
-		<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
-	</filter>
-	<filter-mapping>
-		<filter-name>javamelody</filter-name>
-		<url-pattern>/*</url-pattern>
-	</filter-mapping>
-	<listener>
-		<listener-class>net.bull.javamelody.SessionListener</listener-class>
-	</listener>
+<filter>
+	<filter-name>javamelody</filter-name>
+	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
+</filter>
+<filter-mapping>
+	<filter-name>javamelody</filter-name>
+	<url-pattern>/*</url-pattern>
+</filter-mapping>
+<listener>
+	<listener-class>net.bull.javamelody.SessionListener</listener-class>
+</listener>
 ```
 
 In this conf/web.xml file of tomcat, some parameters can be added as written in the [user guide](UserGuide#6-optional-parameters).
@@ -469,18 +469,18 @@ In general, JavaMelody is installed in a webapp with a server such as Tomcat. Bu
   * And you can start the server [like this](../blob/master/javamelody-for-standalone/src/main/java/example/Main.java). For example, add the following in the main class of your application:
 
 ```
-                final Map<Parameter, String> parameters = new HashMap<>();
-                // you can add basic auth:
-                parameters.put(Parameter.AUTHORIZED_USERS, "admin:pwd");
-                // you can change the default storage directory:
-                parameters.put(Parameter.STORAGE_DIRECTORY, "/tmp/javamelody");
-                // you can enable hotspots sampling with a period of 1 second:
-                parameters.put(Parameter.SAMPLING_SECONDS, "1.0");
+final Map<Parameter, String> parameters = new HashMap<>();
+// you can add basic auth:
+parameters.put(Parameter.AUTHORIZED_USERS, "admin:pwd");
+// you can change the default storage directory:
+parameters.put(Parameter.STORAGE_DIRECTORY, "/tmp/javamelody");
+// you can enable hotspots sampling with a period of 1 second:
+parameters.put(Parameter.SAMPLING_SECONDS, "1.0");
 
-                // set the path of the reports:
-                parameters.put(Parameter.MONITORING_PATH, "/");
-                // start the embedded http server with javamelody
-                EmbeddedServer.start(8080, parameters);
+// set the path of the reports:
+parameters.put(Parameter.MONITORING_PATH, "/");
+// start the embedded http server with javamelody
+EmbeddedServer.start(8080, parameters);
 ```
 
 When running you application with embedded JavaMelody, open http://localhost:8080 to browse the monitoring reports.
@@ -511,59 +511,59 @@ If the logback library is available in your monitored webapp, you can display de
 by adding or modifying the "logback.xml" file in your "WEB-INF/classes" directory. For example:
 
 ```
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<configuration>
-		<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
-			<encoder>
-				<pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
-				</pattern>
-			</encoder>
-		</appender>
+<?xml version="1.0" encoding="UTF-8" ?>
+<configuration>
+	<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+		<encoder>
+			<pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+			</pattern>
+		</encoder>
+	</appender>
+
+	<!-- http requests log -->
+	<logger name="javamelody">
+		<level value="info" />
+	</logger>
 	
-		<!-- http requests log -->
-		<logger name="javamelody">
-			<level value="info" />
-		</logger>
-		
-		<!-- debugging log -->
-		<logger name="net.bull.javamelody">
-			<level value="debug" />
-		</logger>
-	
-		<root level="debug">
-			<appender-ref ref="STDOUT" />
-		</root>
-	</configuration>
+	<!-- debugging log -->
+	<logger name="net.bull.javamelody">
+		<level value="debug" />
+	</logger>
+
+	<root level="debug">
+		<appender-ref ref="STDOUT" />
+	</root>
+</configuration>
 ```
 
 Or if the log4j library is available in your monitored webapp, you can display debugging logs
 by adding or modifying the "log4j.xml" file in your "WEB-INF/classes" directory. For example:
 
 ```
-	<?xml version="1.0" encoding="UTF-8"?>
-	<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
-	<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/" debug="false">
-		<appender name="CONSOLE" class="org.apache.log4j.ConsoleAppender">
-			<param name="Threshold" value="DEBUG" />
-			<layout class="org.apache.log4j.PatternLayout">
-				<param name="ConversionPattern" value="%d{ABSOLUTE} %-5p [%c] %m%n" />
-			</layout>
-		</appender>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/" debug="false">
+	<appender name="CONSOLE" class="org.apache.log4j.ConsoleAppender">
+		<param name="Threshold" value="DEBUG" />
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern" value="%d{ABSOLUTE} %-5p [%c] %m%n" />
+		</layout>
+	</appender>
+
+	<!-- http requests log  -->
+	<category name="javamelody">
+		<priority value="info" />
+	</category>
 	
-		<!-- http requests log  -->
-		<category name="javamelody">
-			<priority value="info" />
-		</category>
-		
-		<!-- debugging log -->
-		<category name="net.bull.javamelody">
-			<priority value="debug" />
-		</category>
-		
-		<root>
-			<appender-ref ref="CONSOLE" />
-		</root>
-	</log4j:configuration>
+	<!-- debugging log -->
+	<category name="net.bull.javamelody">
+		<priority value="debug" />
+	</category>
+	
+	<root>
+		<appender-ref ref="CONSOLE" />
+	</root>
+</log4j:configuration>
 ```
 
 Here is an example of debugging logs:
@@ -631,18 +631,18 @@ For that, add a parameter named "custom-reports" like the other [javamelody para
 
 For example:
 ```
-		<init-param>
-			<param-name>custom-reports</param-name>
-			<param-value>Send feedback,My custom report</param-value>
-		</init-param>
-		<init-param>
-			<param-name>Send feedback</param-name>
-			<param-value>https://groups.google.com/forum/#!forum/javamelody</param-value>
-		</init-param>
-		<init-param>
-			<param-name>My custom report</param-name>
-			<param-value>/WEB-INF/pages/myCustomReport.jsp</param-value>
-		</init-param>
+<init-param>
+	<param-name>custom-reports</param-name>
+	<param-value>Send feedback,My custom report</param-value>
+</init-param>
+<init-param>
+	<param-name>Send feedback</param-name>
+	<param-value>https://groups.google.com/forum/#!forum/javamelody</param-value>
+</init-param>
+<init-param>
+	<param-name>My custom report</param-name>
+	<param-value>/WEB-INF/pages/myCustomReport.jsp</param-value>
+</init-param>
 ```
 
 If the path starts with '/', it will be considered as a JSP (or a servlet) inside the webapp. Otherwise it will be considered as an URL (http://example.com).
@@ -655,7 +655,7 @@ The reports can be adapted to the styles of some enterprise applications with th
 For example, add the following, before the monitoring filter, in the web.xml file of your webapp, in order to use your own css or icons:
 
 ```
- <filter>
+<filter>
 	<filter-name>customResourceFilter</filter-name>
 	<filter-class>net.bull.javamelody.CustomResourceFilter</filter-class>
 	<init-param>
@@ -666,11 +666,11 @@ For example, add the following, before the monitoring filter, in the web.xml fil
 		<param-name>bullets/green.png</param-name>
 		<param-value>/static/bullets/red.png</param-value>
 	</init-param>
- </filter>
- <filter-mapping>
+</filter>
+<filter-mapping>
 	<filter-name>customResourceFilter</filter-name>
 	<url-pattern>/monitoring</url-pattern>
- </filter-mapping>
+</filter-mapping>
 ```
 
 Then add files "customMonitoring.css" and "static/bullets/red.png" at the root of the web content in your webapp.
@@ -685,14 +685,14 @@ The MonitoringFilter documented in the [user guide](UserGuide#2-webxml-file) is 
 If for some reason, you want to use a servlet to display the reports, then such a servlet already exists and you can use it by adding the following in the WEB-INF/web.xml file of your webapp:
 
 ```
-	<servlet>
-		<servlet-name>monitoringServlet</servlet-name>
-		<servlet-class>net.bull.javamelody.ReportServlet</servlet-class>
-	</servlet>
-	<servlet-mapping>
-		<servlet-name>monitoringServlet</servlet-name>
-		<url-pattern>/admin/monitoring</url-pattern>
-	</servlet-mapping>
+<servlet>
+	<servlet-name>monitoringServlet</servlet-name>
+	<servlet-class>net.bull.javamelody.ReportServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+	<servlet-name>monitoringServlet</servlet-name>
+	<url-pattern>/admin/monitoring</url-pattern>
+</servlet-mapping>
 ```
 
 You can change the url-pattern above to anything you want, provided that you use the same path in your browser to access the reports.
