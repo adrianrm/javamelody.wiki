@@ -8,7 +8,7 @@
   * [Users' guide](UserGuide#javamelody-setup) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context file of the webapp in Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
 
 
-### JavaMelody migration ###
+### JavaMelody migration to Github ###
 
   * The JavaMelody project is now migrated from GoogleCode (https://code.google.com/p/javamelody) to GitHub. The new project home page is: https://github.com/javamelody/javamelody/wiki
 
