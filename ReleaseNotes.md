@@ -354,9 +354,9 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 
 <a href='http://www.cloudbees.com/'><img src='resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='20%' /></a>Thanks to [CloudBees](http://www.cloudbees.com), there is now a public [Jenkins](http://jenkins-ci.org) **Continuous Integration** server for the JavaMelody project:
 
-> Anytime, you can download the latest **[nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/)** (beta, snapshot from trunk). You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/). There is also a [continuous integration](https://javamelody.ci.cloudbees.com/job/jenkins%20plugin/) for the [Jenkins Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring).
+Anytime, you can download the latest **[nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/)** (beta, snapshot from trunk). You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/). There is also a [continuous integration](https://javamelody.ci.cloudbees.com/job/jenkins%20plugin/) for the [Jenkins Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring).
 
-> Other notes:
+Other notes:
     * fix blocking [issue 194](../issues/194) and [issue 143](../issues/143), [issue 199](../issues/199), [issue 200](../issues/200): The jrobin v1.5.9 artifacts are now available in the **Maven central** repository as you can see [here](http://search.maven.org/#artifactdetails|org.jrobin|jrobin|1.5.9|jar). The external (and currently unreachable) repository in the pom is now useless and removed.
     * fix minor [issue 192](../issues/192): In a Bamboo server v3.1+, internal server error when viewed by non-admin user.
     * fix [issue 193](../issues/193): Make "Deployment on Tomcat without modification of monitored webapps" work like before v1.32
