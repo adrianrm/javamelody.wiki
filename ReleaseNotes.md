@@ -5,7 +5,7 @@
   * fix: in latest JIRA versions, monitoring report outputs garbage (gzip compression is now enabled by default in JIRA)
   * improved: SQL keywords are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
   * improved: An api page is now available in the monitoring of your webapp with links to the [ExternalAPI](ExternalAPI). The path of the page is "monitoring?resource=help/api.html".
-  * [Users' guide](UserGuide#javamelody-setup) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-7.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context xml file of Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
+  * [Users' guide](UserGuide#javamelody-setup) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context xml file of Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
 
 
 ### JavaMelody migration ###
