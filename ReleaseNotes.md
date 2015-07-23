@@ -357,16 +357,16 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 Anytime, you can download the latest **[nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/)** (beta, snapshot from trunk). You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/). There is also a [continuous integration](https://javamelody.ci.cloudbees.com/job/jenkins%20plugin/) for the [Jenkins Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring).
 
 Other notes:
-    * fix blocking [issue 194](../issues/194) and [issue 143](../issues/143), [issue 199](../issues/199), [issue 200](../issues/200): The jrobin v1.5.9 artifacts are now available in the **Maven central** repository as you can see [here](http://search.maven.org/#artifactdetails|org.jrobin|jrobin|1.5.9|jar). The external (and currently unreachable) repository in the pom is now useless and removed.
-    * fix minor [issue 192](../issues/192): In a Bamboo server v3.1+, internal server error when viewed by non-admin user.
-    * fix [issue 193](../issues/193): Make "Deployment on Tomcat without modification of monitored webapps" work like before v1.32
-    * fix [issue 189](../issues/189): Should not set autoCommit to false on datasource connections
-    * fix [issue 195](../issues/195): In the database reports, compatibility of "innodb status" with both Mysql 5.5 and Mysql 4
-    * fix [issue 201](../issues/201): Unable to render MBeans tree when some JMX-retrieval exception occurs
-    * fix [issue 204](../issues/204): There should not be any blocking exception when initializing the JSF action listener
-    * added: monitoring-spring-datasource.xml, as an alternative to monitoring-spring.xml, to monitor only the datasources when there is some conflict ([issue 172](../issues/172)). See [doc](UserGuide#7-jdbc) at the end of the JDBC chapter.
-    * added: Possibility to customize styles, icons and other resources in the html reports ([issue 196](../issues/196)). See [doc](UserGuideAdvanced#customizing-styles-icons-and-other-resources-in-the-html-reports) in the advanced user guide. Please submit your best [CSS file](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/resources/net/bull/javamelody/resource/monitoring.css) to the [users' group](http://groups.google.com/group/javamelody).
-    * added: if there are deadlocked threads in the JVM, print a warning message with the names of the deadlocked threads at the top of threads dump, like in the html and pdf reports ([revision 2678](https://code.google.com/p/javamelody/source/detail?r=2678))
+  * fix blocking [issue 194](../issues/194) and [issue 143](../issues/143), [issue 199](../issues/199), [issue 200](../issues/200): The jrobin v1.5.9 artifacts are now available in the **Maven central** repository as you can see [here](http://search.maven.org/#artifactdetails|org.jrobin|jrobin|1.5.9|jar). The external (and currently unreachable) repository in the pom is now useless and removed.
+  * fix minor [issue 192](../issues/192): In a Bamboo server v3.1+, internal server error when viewed by non-admin user.
+  * fix [issue 193](../issues/193): Make "Deployment on Tomcat without modification of monitored webapps" work like before v1.32
+  * fix [issue 189](../issues/189): Should not set autoCommit to false on datasource connections
+  * fix [issue 195](../issues/195): In the database reports, compatibility of "innodb status" with both Mysql 5.5 and Mysql 4
+  * fix [issue 201](../issues/201): Unable to render MBeans tree when some JMX-retrieval exception occurs
+  * fix [issue 204](../issues/204): There should not be any blocking exception when initializing the JSF action listener
+  * added: monitoring-spring-datasource.xml, as an alternative to monitoring-spring.xml, to monitor only the datasources when there is some conflict ([issue 172](../issues/172)). See [doc](UserGuide#7-jdbc) at the end of the JDBC chapter.
+  * added: Possibility to customize styles, icons and other resources in the html reports ([issue 196](../issues/196)). See [doc](UserGuideAdvanced#customizing-styles-icons-and-other-resources-in-the-html-reports) in the advanced user guide. Please submit your best [CSS file](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/resources/net/bull/javamelody/resource/monitoring.css) to the [users' group](http://groups.google.com/group/javamelody).
+  * added: if there are deadlocked threads in the JVM, print a warning message with the names of the deadlocked threads at the top of threads dump, like in the html and pdf reports ([revision 2678](https://code.google.com/p/javamelody/source/detail?r=2678))
 
 ### 1.35.0 ###
 
