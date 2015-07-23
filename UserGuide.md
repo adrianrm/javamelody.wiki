@@ -317,7 +317,7 @@ The parameter `storage-directory` is the name of the directory of storage (javam
 If the name of the directory starts with '/' (or on Windows, with drive specifier followed by '\', or if its prefix is "\\"), it is considered as an absolute path,
 otherwise it is considered as relative to the temporary directory
 (`<temp>`  in `TOMCAT_HOME` for tomcat).
-If this parameter is changed it is recommended to rename the physical directory at the same time.
+If this parameter is changed later, it is recommended to rename the physical directory at the same time.
 
 The parameter `resolution-seconds` is the resolution of charts in seconds (60 by default).
 A resolution between 60 and 600 is recommended (ie 1 to 10 minutes).
