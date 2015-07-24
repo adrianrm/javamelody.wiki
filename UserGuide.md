@@ -294,8 +294,8 @@ to exclude some urls from monitoring as written above.
 
 The parameter `http-transform-pattern` is a
 [regular expression](http://java.sun.com/javase/8/docs/api/java/util/regex/Pattern.html)
-to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example)
-in order to be able to aggregate on these requests
+to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example),
+in order to aggregate the statistics on these requests irrespective of dynamic parts. This parameter replaces any part of the URL that matches the regular expression with a "$". So setting `http-transform-pattern` to `\d+` means that the URLs "/get/entity/10" and "/get/entity/20" both have their digits matched by the regular expression, and are then aggregated into the URL "/get/entity/$". (You can use lookbehind regexp if necessary.) This also reduces the number of RRD files in the storage directory, as new ones are no longer created for every id.
 
 Similarly, the parameter `sql-transform-pattern` is a
 [regular expression](http://java.sun.com/javase/8/docs/api/java/util/regex/Pattern.html)
