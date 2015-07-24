@@ -285,9 +285,6 @@ Or in the context xml file of Tomcat conf or in Glassfish, for example:
 ```
 
 
-The parameter `system-actions-enabled` (`true` by default) enables or disables the system actions garbage collector, http sessions, heap dump, memory histogram, process list, jndi tree, opened jdbc connections, database (near the bottom of reports).
-These actions have confirmations when necessary.
-
 The parameter `url-exclude-pattern` is a
 [regular expression](http://java.sun.com/javase/8/docs/api/java/util/regex/Pattern.html)
 to exclude some urls from monitoring as written above.
@@ -305,9 +302,6 @@ in order to be able to aggregate on these requests.
 And the parameters `ejb-transform-pattern`, `spring-transform-pattern`, `guice-transform-pattern`, `error-transform-pattern`, `log-transform-pattern`, `job-transform-pattern`, `jsf-transform-pattern`, `struts-transform-pattern` and `jsp-transform-pattern` can transform descriptions of
 ejb3 methods, of spring methods, of guice methods, of http system errors, of system error logs, of names of jobs, of jsf actions, of struts actions or of jsp pages (in order to aggregate by ejb components and not by ejb methods for example)
 
-The parameter `displayed-counters` can modify the displayed counters for the statistics and for the graphics (`http,sql,error,log` by default). So the counters displayed by default are those with keys http, sql, error and log. The counters with keys jsf, struts, jsp, ejb, spring, guice and services are automatically displayed when they are used (see below for ejb, spring, guice or struts and see the [Advanced user's guide](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice) for services without ejb, spring and guice).
-So the parameter `displayed-counters` can hide some counters with for example the value `http,sql,ejb,spring`.
-
 The parameter `log` can activate logs of http requests at the INFO level (`false` by default).
 The http request will be logged with the duration and the size of the response
 in the log category corresponding to the name of the filter set in `web.xml` file,
@@ -324,16 +318,17 @@ A resolution between 60 and 600 is recommended (ie 1 to 10 minutes).
 If this parameter is decreased, stored `*.rrd` files should be deleted for the parameter to be taken into account.
 
 The parameters `warning-threshold-millis` and `severe-threshold-millis` are the thresholds in milliseconds
-(global mean + 1 standard deviation and global mean + 2 x standard deviation by default,
-this default setting gives dynamic thresholds which indicate the requests with unusual mean times regardless of the
-application).
-Beyond the thresholds the mean times are displayed in orange or in red and are separately counted in summary tables
-with their average time percentages, hits, etc.
-These threshold parameters can serve as a basis for a SLA (service level) of an application, for which
-constraints can be defined such as "response time less than 2s for 90% of http requests".
+(global mean + 1 standard deviation and global mean + 2 x standard deviation by default, this default setting gives dynamic thresholds which indicate the requests with unusual mean times regardless of the application). Beyond the thresholds the mean times are displayed in orange or in red and are separately counted in summary tables with their average time percentages, hits, etc.
+These threshold parameters can serve as a basis for a SLA (service level) of an application, for which constraints can be defined such as "response time less than 2s for 90% of http requests".
+
+The parameter `displayed-counters` can modify the displayed counters for the statistics and for the graphics (`http,sql,error,log` by default). So the counters displayed by default are those with keys http, sql, error and log. The counters with keys jsf, struts, jsp, ejb, spring, guice and services are automatically displayed when they are used (see below for ejb, spring, guice or struts and see the [Advanced user's guide](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice) for services without ejb, spring and guice).
+So the parameter `displayed-counters` can hide some counters with for example the value `http,sql,ejb,spring`.
 
 The parameter `monitoring-path` (`/monitoring` by default) is used to change the path in the URL to open
 the report of the monitoring. For example, `http://.../admin/performance` in place of `http://.../monitoring`
+
+The parameter `system-actions-enabled` (`true` by default) enables or disables the system actions garbage collector, http sessions, heap dump, memory histogram, process list, jndi tree, opened jdbc connections, database (near the bottom of reports).
+These actions have confirmations when necessary.
 
 The parameter `gzip-compression-disabled` disables the compression of the monitoring reports,
 for example if there is another mechanism which would compress a second time
