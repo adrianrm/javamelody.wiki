@@ -9,6 +9,7 @@
   * [User's guide](UserGuide#6-optional-parameters) updated: better explain when to use http-transform-pattern or sql-transform-pattern (with help from _[Siegfried Goeschl](http://people.apache.org/~sgoeschl/blog/posts/javamelody/using-java-melody/)_)
   * [User's guide](UserGuide#6-optional-parameters) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context file of the webapp in Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
   * [Advanced User's guide](UserGuideAdvanced#spring-boot-app) updated: JavaMelody install in Spring-boot is documented, with example app.
+  * [Jenkins plugin](https://github.com/jenkinsci/monitoring-plugin): examples updated to get data from slaves in [Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts), below the scripts for Jenkins master.
 
 ### JavaMelody migration to Github ###
 
