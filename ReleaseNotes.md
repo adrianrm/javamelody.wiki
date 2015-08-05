@@ -1,15 +1,15 @@
 ### Next release (master) ###
 
   * fix: check if async before flushing the response, ([2bb18a6](../commit/2bb18a6f2d7aefdbf8eda489fd68f57487e67570) thanks to _Mark Thomas_)
-  * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
-  * fix: in latest JIRA versions, monitoring report outputs garbage (gzip compression is now enabled by default in JIRA)
+  * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (fix thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
+  * fix: in latest JIRA versions, the monitoring report outputs garbage (because gzip compression is now enabled by default in JIRA; the fix disables the gzip compression of the monitoring report)
   * fix [issue 480](../issues/480): StackOverflowError when applying sql-transform-pattern
   * improved: SQL keywords are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
   * improved: An [api page](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/help/api.html) is now available in the monitoring of your webapp with links to the [ExternalAPI](ExternalAPI). The path of the page in your webapp is "monitoring?resource=help/api.html".
   * [User's guide](UserGuide#6-optional-parameters) updated: better explain when to use http-transform-pattern or sql-transform-pattern (with help from _[Siegfried Goeschl](http://people.apache.org/~sgoeschl/blog/posts/javamelody/using-java-melody/)_)
   * [User's guide](UserGuide#6-optional-parameters) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context file of the webapp in Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
   * [Advanced User's guide](UserGuideAdvanced#spring-boot-app) updated: JavaMelody install in Spring-boot is documented, with example app.
-  * [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): examples updated to get data from slaves in [Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts), below the scripts for Jenkins master.
+  * [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): scripts examples updated to get data from slaves in [Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts), below the scripts for Jenkins master.
 
 ### JavaMelody migration to Github ###
 
