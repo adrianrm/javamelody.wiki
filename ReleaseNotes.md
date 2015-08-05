@@ -1,7 +1,7 @@
 ### Next release (master) ###
 
   * fix: check if async before flushing the response, ([2bb18a6](../commit/2bb18a6f2d7aefdbf8eda489fd68f57487e67570) thanks to _Mark Thomas_)
-  * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (fix thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for Async requests with Servlet API 3.0.
+  * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (fix thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for those Async requests with Servlet API 3.0.
   * fix: in latest JIRA versions, the monitoring report outputs garbage (because gzip compression is now enabled by default in JIRA; the fix disables the gzip compression of the monitoring report)
   * fix [issue 480](../issues/480): StackOverflowError when applying sql-transform-pattern
   * improved: SQL keywords are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
