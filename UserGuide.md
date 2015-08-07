@@ -50,7 +50,7 @@ Informations
   * URL: https://github.com/javamelody/javamelody/wiki
   * Java version required for execution: 1.6 or later (JDK or JRE from Sun or JRockit from Oracle/BEA or J9 from IBM)
   * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
-like Tomcat 5.5, 6 or 7, GlassFish v2 or v3, JBoss 4, 5, 6 or 7, Jonas 4 or 5, Jetty 6 or 7, WebLogic 9, 10 or 11
+like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jonas 4+, Jetty 6+, WebLogic 9+
   * Required dependency: JRobin (LGPL) for evolution charts
   * Optional dependencies: iText v2.1.7 (MPL or LGPL) for reports in pdf format in addition to html.
   * Languages: English, French, German, Portuguese and Chinese
