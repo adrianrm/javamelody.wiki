@@ -48,7 +48,7 @@ It allows to improve applications in QA and production and helps to:
 Informations
   * License: ASL since v1.50, LGPL before v1.50
   * URL: https://github.com/javamelody/javamelody/wiki
-  * Java version required for execution: 1.6 or later (JDK or JRE from Sun or JRockit from Oracle/BEA or J9 from IBM)
+  * Java version required for execution: 1.6 or later (JDK or JRE or JRockit from Oracle or J9 from IBM)
   * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
 like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jonas 4+, Jetty 6+, WebLogic 9+
   * Required dependency: JRobin (LGPL) for evolution charts
