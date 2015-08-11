@@ -5,6 +5,7 @@
   * fix: used/max file descriptor counts are not displayed in oracle java 8 ([c04ef79](../commit/c04ef7925977f17566581b81909bb62780b947e9) thanks to _Colin Ingarfield_)
   * fix [issue 488](../issues/488): IllegalStateException if a filter calls getWriter() before the MonitoringFilter
   * fix: in latest JIRA versions, the monitoring report outputs garbage (because gzip compression is now enabled by default in JIRA ; the fix disables the gzip compression of the monitoring report)
+  * fix the monitoring of JNDI DataSources in Tomcat 8, for example in Confluence 5.8 ([99767fb](../commit/99767fbe782805436a70543cd6adbdb2f26808a4)).
   * fix [issue 480](../issues/480): StackOverflowError when applying sql-transform-pattern
   * improved: SQL keywords are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
   * improved: An [api page](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/help/api.html) is now available in the monitoring of your webapp with links to the [ExternalAPI](ExternalAPI). The path of the page in your webapp is "monitoring?resource=help/api.html".
