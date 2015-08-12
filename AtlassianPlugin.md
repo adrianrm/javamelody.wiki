@@ -12,7 +12,7 @@ Restart the server.
 Then you can open the report from the address `http://<host>:<port>/monitoring` (the "Monitoring" link is also available in the "Administration" menu).
 That's it in general.
 
-Notes: The jdbc connections and the SQL requests are monitored automatically in JIRA 4.3.x or before, and they are monitored in JIRA 4.4+, Confluence and Bamboo if a jdbc datasource from jndi is used, instead of the default direct jdbc connection.
+Note: The jdbc connections and the SQL requests are monitored in JIRA, Confluence and Bamboo if a jdbc datasource from jndi is used, instead of the default direct jdbc connection.
 
 To configure Confluence with a datasource, see [this](http://confluence.atlassian.com/display/DOC/Database+Configuration) or [this](http://confluence.atlassian.com/display/DOC/Configuring+a+PostgreSQL+Datasource+in+Apache+Tomcat).
 
@@ -23,12 +23,7 @@ Alternatively for Bamboo, it is possible to replace the default hsqldb driver by
 	<property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 ```
 
-Since **JIRA 4.4**, the database configuration has been changed by Atlassian as said [here](http://confluence.atlassian.com/display/JIRA/JIRA+4.4+Upgrade+Notes#JIRA44UpgradeNotes-MigratingYourDatabaseConfiguration).
-If you are using JIRA 4.4 or later, you need to use a jdbc datasource from jndi in order to monitor jdbc connections and SQL requests.
-
-To use a datasource, replace in the dbconfig.xml file "`<jdbc-datasource>...</jdbc-datasource>`"
-with "`<jndi-datasource><jndi-name>java:comp/env/jdbc/JiraDS</jndi-name></jndi-datasource>`" (take a backup before),
-and add a Resource element for a datasource inside the Context element of the Tomcat's "JIRA/conf/server.xml" file:
+To configure JIRA with a datasource, replace in the dbconfig.xml file "`<jdbc-datasource>...</jdbc-datasource>`" with "`<jndi-datasource><jndi-name>java:comp/env/jdbc/JiraDS</jndi-name></jndi-datasource>`" (take a backup before), and add a Resource element for a datasource inside the Context element of the Tomcat's "JIRA/conf/server.xml" file:
 
 ```
 	...
