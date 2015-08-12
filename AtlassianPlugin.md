@@ -23,7 +23,7 @@ Alternatively for Bamboo, it is possible to replace the default hsqldb driver by
 	<property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 ```
 
-To configure JIRA with a datasource, replace in the dbconfig.xml file "`<jdbc-datasource>...</jdbc-datasource>`" with "`<jndi-datasource><jndi-name>java:comp/env/jdbc/JiraDS</jndi-name></jndi-datasource>`" (take a backup before), and add a Resource element for a datasource inside the Context element of the Tomcat's "JIRA/conf/server.xml" file:
+To configure JIRA with a datasource, replace in the `jira-home/dbconfig.xml' file "`<jdbc-datasource>...</jdbc-datasource>`" with "`<jndi-datasource><jndi-name>java:comp/env/jdbc/JiraDS</jndi-name></jndi-datasource>`" (take a backup before), and add a Resource element for a datasource inside the Context element of the Tomcat's "JIRA/conf/server.xml" file:
 
 ```
 	...
