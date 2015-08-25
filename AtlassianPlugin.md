@@ -9,7 +9,7 @@ If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confl
 
 Restart the server.
 
-Then you can open the report from the address `http://<host>:<port>/monitoring` (the "Monitoring" link is also available in the "Administration" menu).
+Then you can open the report from the address `http://<host>:<port>/monitoring` (the "Monitoring" link is also available in the "Administration" menu or "Manage add-ons" page).
 That's it in general.
 
 Note: The jdbc connections and the SQL requests are monitored in JIRA, Confluence and Bamboo if a jdbc datasource from jndi is used, instead of the default direct jdbc connection.
