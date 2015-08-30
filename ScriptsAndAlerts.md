@@ -17,7 +17,7 @@ If your webapp has BASIC authentication for [security](UserGuide#16-security) us
 To **execute a script periodically**:
 
 1. Create a freestyle job in Jenkins by clicking "New item".
-2. Check "Build periodically" and write a schedule. For example, */15 * * * * will run the job every 15 minutes.
+2. Check "Build periodically" and write a schedule. For example, ``` */15 * * * * ``` will run the job every 15 minutes.
 3. Add a build step "Execute system Groovy script" and write a script such as one below.
 4. You can also configure "Discard old builds" and write a description.
 5. Save.
