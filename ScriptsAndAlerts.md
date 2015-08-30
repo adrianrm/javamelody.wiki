@@ -25,7 +25,7 @@ To **execute a script periodically**:
 
 ## Scripts ##
 
-You can execute these scripts either in the Jenkins script console or in a Jenkins job as said above.
+You can execute these scripts either in the Jenkins script console or in a Jenkins job as said above. The monitoring values displayed can be used for thresholds of alerts as said at the bottom of this page.
 
 ### Display some memory data ###
 ```
