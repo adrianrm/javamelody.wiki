@@ -1,8 +1,8 @@
-This pages documents how to get monitoring values using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this. (_Version 1.57 or later is needed._)
+If you have a webapp monitored by JavaMelody, this pages documents how to get monitoring values using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this. (_Version 1.57 or later is needed._)
 
 ## Jenkins ##
 
-To run scripts and send alerts, we will use Jenkins:
+To run scripts and send alerts, you will need Jenkins:
 
 1. Download [jenkins.war](http://jenkins-ci.org/) and run it: `java -jar jenkins.war`
 2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring) (v1.57 or later): On the Jenkins home page, as a Jenkins administrator, click "Manage Jenkins", "Manage plugins", the "Available" tab, find the "Monitoring plugin" with the "Filter" box and check the box, click "Install without restart".
@@ -149,6 +149,10 @@ for (c in classes) {
 }
 ```
 
+### Other values ###
+
+You can also get other values, such as statistics, current requests, processes, database reports, opened connections, hotspots and more. See the [methods in the source](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/net/bull/javamelody/RemoteCall.html).
+
 ## Alerts ##
 
 You can send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin).
@@ -198,3 +202,7 @@ Or any script with monitoring values in this page.
 5. You can also configure "Discard old builds" and write a description.
 6. Save.
 7. Click "Build now" to test it.
+
+Example:
+<a href='resources/images/groovy-script.png'><img src='resources/images/groovy-script.png' alt='Groovy script in Jenkins' />
+</a>
