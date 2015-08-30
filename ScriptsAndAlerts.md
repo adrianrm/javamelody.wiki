@@ -1,0 +1,146 @@
+This pages documents how to get monitoring values using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this.
+
+## Jenkins ## 
+
+To use scripts and send alerts, we will use Jenkins:
+1. Download [jenkins.war](http://jenkins-ci.org/) and run it: `java -jar jenkins.war`
+2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): On the Jenkins home page, as a Jenkins administrator, click "Manage plugins", "Manage plugins", "Available" tab, find with the "Filter" box and check "Monitoring plugin", click "Install without restart".
+3. To execute a script periodically in a Jenkins job, install the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin): in the available plugins again, find and check "Groovy plugin", click "Install without restart".
+
+You can run groovy scripts with the Jenkins script console: click "Manage Jenkins" then "Script console", typically at http://server/jenkins/script
+
+To execute a script periodically:
+1. Create a freestyle job in Jenkins by clicking "New item".
+2. Check "Build periodically" and write a schedule. For example, */15 * * * * will run the job every 15 minutes.
+3. Add a build step "Execute system Groovy script" and write a script such as one below.
+4. You can also configure "Discard old builds" and write a description.
+5. Save.
+6. Click "Build now" to test it.
+
+## Scripts ##
+
+You can execute these scripts either in the Jenkins script console or in a Jenkins job as said above.
+
+### Display some memory data ### 
+```
+import net.bull.javamelody.*;
+
+java = new RemoteCall(url).collectJavaInformations();
+memory = java.memoryInformations;
+println "\nused memory:\n    " + Math.round(memory.usedMemory / 1024 / 1024) + " Mb";
+println "\nmax memory:\n    " + Math.round(memory.maxMemory / 1024 / 1024) + " Mb";
+println "\nused perm gen:\n    " + Math.round(memory.usedPermGen / 1024 / 1024) + " Mb";
+println "\nmax perm gen:\n    " + Math.round(memory.maxPermGen / 1024 / 1024) + " Mb";
+println "\nused non heap:\n    " +       Math.round(memory.usedNonHeapMemory / 1024 / 1024) + " Mb";
+println "\nused physical memory:\n    " +       Math.round(memory.usedPhysicalMemorySize / 1024 / 1024) + " Mb";
+println "\nused swap space:\n    " +       Math.round(memory.usedSwapSpaceSize / 1024 / 1024) + " Mb";
+```
+
+### Display some JVM data ###
+```
+import net.bull.javamelody.*;
+
+java = new RemoteCall(url).collectJavaInformations();
+println "\nsessions count:\n    " + java.sessionCount;
+println "\nactive HTTP threads count:\n    " + java.activeThreadCount;
+println "\nthreads count:\n    " + java.threadCount;
+println "\nsystem load average:\n    " + java.systemLoadAverage;
+println "\navailable processors:\n    " + java.availableProcessors;
+println "\nhost:\n    " + java.host;
+println "\nos:\n    " + java.os;
+println "\njava version:\n    " + java.javaVersion;
+println "\njvm version:\n    " + java.jvmVersion;
+println "\npid:\n    " + java.pid;
+println "\nserver info:\n    " + java.serverInfo;
+println "\ncontext path:\n    " + java.contextPath;
+println "\nstart date:\n    " + java.startDate;
+```
+
+### Display some graph last values ###
+```
+import net.bull.javamelody.*;
+
+graph = "usedMemory";
+long usedMemory = new RemoteCall(url).collectGraphLastValue(graph) / 1024 / 1024;
+println graph + " = " +  usedMemory + " Mb";
+graph = "cpu";
+println graph + " = " + new RemoteCall(url).collectGraphLastValue(graph);
+graph = "gc";
+println graph + " = " + new RemoteCall(url).collectGraphLastValue(graph);
+```
+
+### Display some MBean attributes values ###
+```
+import net.bull.javamelody.*;
+
+String exampleAttributes = "java.lang:type=OperatingSystem.ProcessCpuTime|java.lang:type=Memory.HeapMemoryUsage";
+println exampleAttributes + " = " + new RemoteCall(url).collectMBeanAttribute(exampleAttributes);
+```
+
+### Display a simple threads dump ### 
+```
+import net.bull.javamelody.*;
+
+java = new RemoteCall(url).collectJavaInformations();
+threads = java.getThreadInformationsList();
+println threads.size() + " threads (" + java.activeThreadCount + " http threads active):";
+for (thread in threads) {
+  println "";
+  println thread;
+  for (s in thread.getStackTrace())
+    println "    " + s;
+}
+```
+
+### Display deadlocked threads ### 
+```
+import net.bull.javamelody.*;
+
+java = new RemoteCall(url).collectJavaInformations();
+threads = java.getThreadInformationsList();
+deadlocked = new java.util.ArrayList();
+for (thread in threads) {
+  if (thread.deadlocked)
+    deadlocked.add(thread);
+}
+println deadlocked.size() + " deadlocked threads / " + threads.size() + " threads (" + java.activeThreadCount + " http threads active)";
+for (thread in deadlocked) {
+  println "";
+  println thread;
+  for (s in thread.getStackTrace())
+    println "    " + s;
+}
+```
+
+### Display HTTP sessions ### 
+```
+import net.bull.javamelody.*;
+
+url = "http://localhost:8090/test/monitoring";
+sessions = new RemoteCall(url).collectSessionInformations(null);
+println sessions.size() + " sessions:";
+for (session in sessions) {
+    println session;
+}
+```
+
+### Display heap histogram (object instances per class) ###
+```
+import net.bull.javamelody.*;
+
+heapHisto = new RemoteCall(url).collectHeapHistogram();
+classes = heapHisto.classes;
+println "class    instances    bytes    source";
+println "=====================================";
+for (c in classes) {
+    println c.name + "    " + c.instancesCount + "    " + c.bytes + "    " + c.source;
+}
+```
+
+## Alerts ##
+
+To send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin):
+1.
+2.
+3.
+4.
