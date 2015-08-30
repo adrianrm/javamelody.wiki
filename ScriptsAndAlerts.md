@@ -1,6 +1,6 @@
 This pages documents how to get monitoring values using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this.
 
-## Jenkins ## 
+## Jenkins ##
 
 To use scripts and send alerts, we will use Jenkins:
 1. Download [jenkins.war](http://jenkins-ci.org/) and run it: `java -jar jenkins.war`
@@ -21,7 +21,7 @@ To execute a script periodically:
 
 You can execute these scripts either in the Jenkins script console or in a Jenkins job as said above.
 
-### Display some memory data ### 
+### Display some memory data ###
 ```
 import net.bull.javamelody.*;
 
@@ -77,7 +77,7 @@ String exampleAttributes = "java.lang:type=OperatingSystem.ProcessCpuTime|java.l
 println exampleAttributes + " = " + new RemoteCall(url).collectMBeanAttribute(exampleAttributes);
 ```
 
-### Display a simple threads dump ### 
+### Display a simple threads dump ###
 ```
 import net.bull.javamelody.*;
 
@@ -92,7 +92,7 @@ for (thread in threads) {
 }
 ```
 
-### Display deadlocked threads ### 
+### Display deadlocked threads ###
 ```
 import net.bull.javamelody.*;
 
@@ -112,7 +112,7 @@ for (thread in deadlocked) {
 }
 ```
 
-### Display HTTP sessions ### 
+### Display HTTP sessions ###
 ```
 import net.bull.javamelody.*;
 
