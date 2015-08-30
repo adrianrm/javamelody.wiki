@@ -151,7 +151,9 @@ for (c in classes) {
 
 ## Alerts ##
 
-You can send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin). Suppose that you want to check each 15 minutes, if the latest GC is above 20% or if the system load average is above 50 or if the active threads count is above :
+You can send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin).
+
+Suppose that you want to check each 15 minutes, if the latest GC is above 20% or if the system load average is above 50 or if the active threads count is above 100 or if there are deadlocked threads:
 
 1. In Jenkins, create a freestyle job in Jenkins by clicking "New item".
 2. Check "Build periodically" and write a schedule, ``` */15 * * * * ``` for example.
@@ -171,9 +173,24 @@ println "used memory = " + Math.round(memory.usedMemory / 1024 / 1024) + " Mb";
 println "active HTTP threads count = " + java.activeThreadCount;
 println "system load average = " + java.systemLoadAverage;
 
+threads = java.getThreadInformationsList();
+deadlocked = new java.util.ArrayList();
+for (thread in threads) {
+  if (thread.deadlocked)
+    deadlocked.add(thread);
+}
+println deadlocked.size() + " deadlocked threads / " + threads.size() + " threads";
+for (thread in deadlocked) {
+  println "";
+  println thread;
+  for (s in thread.getStackTrace())
+    println "    " + s;
+}
+
 if (gc > 20) throw new Exception("Alert for mywebapp: gc is " + gc);
 if (java.systemLoadAverage > 50) throw new Exception("Alert for mywebapp: systemLoadAverage is " + java.systemLoadAverage);
 if (java.activeThreadCount > 100) throw new Exception("Alert for mywebapp: activeThreadCount is " + java.activeThreadCount);
+if (deadlocked.size() > 0) throw new Exception("Alert for mywebapp: " + deadlocked.size() + " deadlocked threads");
 ```
 Or any script with monitoring values in this page. 
 4. Add a post-build action "E-mail Notification" and write your email in "Recipients".
