@@ -10,7 +10,9 @@ To run scripts and send alerts, we will use Jenkins:
 
 You can run groovy scripts with the **Jenkins script console**: click "Manage Jenkins" then "Script console", typically at http://server/jenkins/script
 
-For each script, it is needed to write the url of the monitored webapp such as '''url = "http://myserver:8080/mywebapp/monitoring";'''. If your webapp has BASIC authentication for [security](UserGuide#16-security) using "security-constraint" in web.xml or using parameter authorized-users, write the url such as '''url = "http://myusername:mypassword@myserver:8080/mywebapp/monitoring";'''.
+For each script, it is needed to write the url of the monitored webapp such as ``` url = "http://myserver:8080/mywebapp/monitoring"; ```
+
+If your webapp has BASIC authentication for [security](UserGuide#16-security) using "security-constraint" in web.xml or using the parameter authorized-users, write the url such as ``` url = "http://myusername:mypassword@myserver:8080/mywebapp/monitoring"; ```
 
 To **execute a script periodically**:
 
