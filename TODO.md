@@ -45,7 +45,7 @@ And
   1. Simplify UI with [user feedback](http://groups.google.fr/group/javamelody/browse_thread/thread/d4ac1b796e366852)
   1. Details on GC types and on cpu per gc type (from user group)
   1. Display of graphs with **percentages of navigators, of OS, of countries/languages** based on user-agent and main locale, with jrobin and percentage one above the others up to 100%, and idem with types of requests (get,post,ajax,gwt or perhaps select/update/insert/delete)
-  1. **Alerts** based on thresholds, with mails to administrators
+  1. ~~**Alerts** based on thresholds, with mails to administrators~~ (done in 1.57, see the [documentation](ScriptsAndAlerts)
   1. ~~**CSV** exports of tables~~ (done in the rich desktop UI. Note that there are also [XML and JSON](ExternalAPI) exports possible in the web UI)
   1. ~~Rich **desktop UI**, with [swing](http://java.sun.com/docs/books/tutorial/uiswing/) and [java web start](http://java.sun.com/javase/technologies/desktop/javawebstart/index.jsp)~~ (done, [ReleaseNotes#1.42.0](ReleaseNotes#1.42.0))
   1. **[Munin](http://munin.projects.linpro.no/)/[Nagios](http://www.nagios.org/)/[Zabbix](http://www.zabbix.com)** plugin to display some graphs in those tools
