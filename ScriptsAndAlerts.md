@@ -8,11 +8,11 @@ To use scripts and send alerts, we will use Jenkins:
 2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): On the Jenkins home page, as a Jenkins administrator, click "Manage plugins", "Manage plugins", "Available" tab, find with the "Filter" box and check "Monitoring plugin", click "Install without restart".
 3. To execute a script periodically in a Jenkins job, install the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin): in the available plugins again, find and check "Groovy plugin", click "Install without restart".
 
-You can run groovy scripts with the *Jenkins script console*: click "Manage Jenkins" then "Script console", typically at http://server/jenkins/script
+You can run groovy scripts with the ** Jenkins script console **: click "Manage Jenkins" then "Script console", typically at http://server/jenkins/script
 
 For each script, it is needed to write the url of the monitored webapp such as '''url = "http://myserver:8080/mywebapp/monitoring";'''. If your webapp has BASIC authentication for [security](UserGuide#16-security) using "security-constraint" in web.xml or using parameter authorized-users, write the url such as '''url = "http://myusername:mypassword@myserver:8080/mywebapp/monitoring";'''.
 
-To *execute a script periodically*:
+To ** execute a script periodically **:
 
 1. Create a freestyle job in Jenkins by clicking "New item".
 2. Check "Build periodically" and write a schedule. For example, */15 * * * * will run the job every 15 minutes.
