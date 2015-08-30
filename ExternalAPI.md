@@ -2,7 +2,7 @@ This page documents the external API of JavaMelody, including how to get the mon
 
 You can try many of these links in the api page of the monitoring in your webapp (monitoring?resource=help/api.html).
 
-See also the [Scripts and alerts](ScriptsAndAlerts] page, to get the monitoring data in scripts.
+See also the [Scripts and alerts](ScriptsAndAlerts) page, to get the monitoring data in scripts.
 
 ## Table of contents ##
 
