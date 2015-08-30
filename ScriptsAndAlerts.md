@@ -160,9 +160,9 @@ You can send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.j
 
 Suppose that you want to check every 15 minutes, if the latest GC is above 20% or if the system load average is above 50 or if the active threads count is above 100 or if there are deadlocked threads:
 
-1. In Jenkins, create a freestyle job in Jenkins by clicking "New item".
-2. Check "Build periodically" and write a schedule, ``` */15 * * * * ``` for example.
-3. Add a build step "Execute system Groovy script" and write a script:
+* In Jenkins, create a freestyle job in Jenkins by clicking "New item".
+* Check "Build periodically" and write a schedule, ``` */15 * * * * ``` for example.
+* Add a build step "Execute system Groovy script" and write a script:
 ```
 import net.bull.javamelody.*;
 
@@ -199,10 +199,10 @@ if (deadlocked.size() > 0) throw new Exception("Alert for mywebapp: " + deadlock
 ```
 Or any script with monitoring values in this page. 
 
-4. Add a post-build action "E-mail Notification" and write your email in "Recipients".
-5. You can also configure "Discard old builds" and write a description.
-6. Save.
-7. Click "Build now" to test it.
+* Add a post-build action "E-mail Notification" and write your email in "Recipients".
+* You can also configure "Discard old builds" and write a description.
+* Save.
+* Click "Build now" to test it.
 
 Example:
 <a href='resources/images/groovy-script.png'><img src='resources/images/groovy-script.png' alt='Groovy script in Jenkins' />
