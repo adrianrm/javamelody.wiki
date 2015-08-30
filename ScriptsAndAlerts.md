@@ -193,6 +193,7 @@ if (java.activeThreadCount > 100) throw new Exception("Alert for mywebapp: activ
 if (deadlocked.size() > 0) throw new Exception("Alert for mywebapp: " + deadlocked.size() + " deadlocked threads");
 ```
 Or any script with monitoring values in this page. 
+
 4. Add a post-build action "E-mail Notification" and write your email in "Recipients".
 5. You can also configure "Discard old builds" and write a description.
 6. Save.
