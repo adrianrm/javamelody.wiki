@@ -38,9 +38,9 @@ println "\nused memory:\n    " + Math.round(memory.usedMemory / 1024 / 1024) + "
 println "\nmax memory:\n    " + Math.round(memory.maxMemory / 1024 / 1024) + " Mb";
 println "\nused perm gen:\n    " + Math.round(memory.usedPermGen / 1024 / 1024) + " Mb";
 println "\nmax perm gen:\n    " + Math.round(memory.maxPermGen / 1024 / 1024) + " Mb";
-println "\nused non heap:\n    " +       Math.round(memory.usedNonHeapMemory / 1024 / 1024) + " Mb";
-println "\nused physical memory:\n    " +       Math.round(memory.usedPhysicalMemorySize / 1024 / 1024) + " Mb";
-println "\nused swap space:\n    " +       Math.round(memory.usedSwapSpaceSize / 1024 / 1024) + " Mb";
+println "\nused non heap:\n    " + Math.round(memory.usedNonHeapMemory / 1024 / 1024) + " Mb";
+println "\nused physical memory:\n    " + Math.round(memory.usedPhysicalMemorySize / 1024 / 1024) + " Mb";
+println "\nused swap space:\n    " + Math.round(memory.usedSwapSpaceSize / 1024 / 1024) + " Mb";
 ```
 
 ### Display some JVM data ###
@@ -85,6 +85,7 @@ url = "http://myserver:8080/mywebapp/monitoring";
 exampleAttributes = "java.lang:type=OperatingSystem.ProcessCpuTime|java.lang:type=Memory.HeapMemoryUsage";
 println exampleAttributes + " = " + new RemoteCall(url).collectMBeanAttribute(exampleAttributes);
 ```
+Many JMX / MBean attributes are available. From the monitoring report, open the MBeans report and copy the attribute name which you want from the link on "-", on the left of the attribute.
 
 ### Display a simple threads dump ###
 ```
