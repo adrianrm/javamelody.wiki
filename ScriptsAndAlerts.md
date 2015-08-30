@@ -153,7 +153,7 @@ for (c in classes) {
 
 You can send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin).
 
-Suppose that you want to check each 15 minutes, if the latest GC is above 20% or if the system load average is above 50 or if the active threads count is above 100 or if there are deadlocked threads:
+Suppose that you want to check every 15 minutes, if the latest GC is above 20% or if the system load average is above 50 or if the active threads count is above 100 or if there are deadlocked threads:
 
 1. In Jenkins, create a freestyle job in Jenkins by clicking "New item".
 2. Check "Build periodically" and write a schedule, ``` */15 * * * * ``` for example.
