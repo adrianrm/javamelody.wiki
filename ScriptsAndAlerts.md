@@ -69,13 +69,12 @@ println "\nstart date:\n    " + java.startDate;
 import net.bull.javamelody.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
-graph = "usedMemory";
-long usedMemory = new RemoteCall(url).collectGraphLastValue(graph) / 1024 / 1024;
-println graph + " = " +  usedMemory + " Mb";
-graph = "cpu";
-println graph + " = " + new RemoteCall(url).collectGraphLastValue(graph);
-graph = "gc";
-println graph + " = " + new RemoteCall(url).collectGraphLastValue(graph);
+long usedMemory = new RemoteCall(url).collectGraphLastValue("usedMemory") / 1024 / 1024;
+println "usedMemory = " +  usedMemory + " Mb";
+double cpu = new RemoteCall(url).collectGraphLastValue("cpu");
+println "cpu = " + cpu;
+double gc = new RemoteCall(url).collectGraphLastValue("gc");
+println "gc = " + gc;
 ```
 
 ### Display some MBean attributes values ###
@@ -152,9 +151,32 @@ for (c in classes) {
 
 ## Alerts ##
 
-To send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin):
+You can send alerts with a Jenkins job, using the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin). Suppose that you want to check each 15 minutes, if the latest GC is above 20% or if the system load average is above 50 or if the active threads count is above :
 
-1.
-2.
-3.
-4.
+1. In Jenkins, create a freestyle job in Jenkins by clicking "New item".
+2. Check "Build periodically" and write a schedule, ``` */15 * * * * ``` for example.
+3. Add a build step "Execute system Groovy script" and write a script:
+```
+import net.bull.javamelody.*;
+
+url = "http://myserver:8080/mywebapp/monitoring";
+double cpu = new RemoteCall(url).collectGraphLastValue("cpu");
+println "cpu = " + cpu;
+double gc = new RemoteCall(url).collectGraphLastValue("gc");
+println "gc = " + gc;
+
+java = new RemoteCall(url).collectJavaInformations();
+memory = java.memoryInformations;
+println "used memory = " + Math.round(memory.usedMemory / 1024 / 1024) + " Mb";
+println "active HTTP threads count = " + java.activeThreadCount;
+println "system load average = " + java.systemLoadAverage;
+
+if (gc > 20) throw new Exception("Alert for mywebapp: gc is " + gc);
+if (java.systemLoadAverage > 50) throw new Exception("Alert for mywebapp: systemLoadAverage is " + java.systemLoadAverage);
+if (java.activeThreadCount > 100) throw new Exception("Alert for mywebapp: activeThreadCount is " + java.activeThreadCount);
+```
+Or any script with monitoring values in this page. 
+4. Add a post-build action "E-mail Notification" and write your email in "Recipients".
+5. You can also configure "Discard old builds" and write a description.
+6. Save.
+7. Click "Build now" to test it.
