@@ -27,6 +27,7 @@ You can execute these scripts either in the Jenkins script console or in a Jenki
 ```
 import net.bull.javamelody.*;
 
+url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
 memory = java.memoryInformations;
 println "\nused memory:\n    " + Math.round(memory.usedMemory / 1024 / 1024) + " Mb";
@@ -42,6 +43,7 @@ println "\nused swap space:\n    " +       Math.round(memory.usedSwapSpaceSize /
 ```
 import net.bull.javamelody.*;
 
+url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
 println "\nsessions count:\n    " + java.sessionCount;
 println "\nactive HTTP threads count:\n    " + java.activeThreadCount;
@@ -62,6 +64,7 @@ println "\nstart date:\n    " + java.startDate;
 ```
 import net.bull.javamelody.*;
 
+url = "http://myserver:8080/mywebapp/monitoring";
 graph = "usedMemory";
 long usedMemory = new RemoteCall(url).collectGraphLastValue(graph) / 1024 / 1024;
 println graph + " = " +  usedMemory + " Mb";
@@ -75,7 +78,8 @@ println graph + " = " + new RemoteCall(url).collectGraphLastValue(graph);
 ```
 import net.bull.javamelody.*;
 
-String exampleAttributes = "java.lang:type=OperatingSystem.ProcessCpuTime|java.lang:type=Memory.HeapMemoryUsage";
+url = "http://myserver:8080/mywebapp/monitoring";
+exampleAttributes = "java.lang:type=OperatingSystem.ProcessCpuTime|java.lang:type=Memory.HeapMemoryUsage";
 println exampleAttributes + " = " + new RemoteCall(url).collectMBeanAttribute(exampleAttributes);
 ```
 
@@ -83,6 +87,7 @@ println exampleAttributes + " = " + new RemoteCall(url).collectMBeanAttribute(ex
 ```
 import net.bull.javamelody.*;
 
+url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
 threads = java.getThreadInformationsList();
 println threads.size() + " threads (" + java.activeThreadCount + " http threads active):";
@@ -98,6 +103,7 @@ for (thread in threads) {
 ```
 import net.bull.javamelody.*;
 
+url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
 threads = java.getThreadInformationsList();
 deadlocked = new java.util.ArrayList();
@@ -118,7 +124,7 @@ for (thread in deadlocked) {
 ```
 import net.bull.javamelody.*;
 
-url = "http://localhost:8090/test/monitoring";
+url = "http://myserver:8080/mywebapp/monitoring";
 sessions = new RemoteCall(url).collectSessionInformations(null);
 println sessions.size() + " sessions:";
 for (session in sessions) {
@@ -130,6 +136,7 @@ for (session in sessions) {
 ```
 import net.bull.javamelody.*;
 
+url = "http://myserver:8080/mywebapp/monitoring";
 heapHisto = new RemoteCall(url).collectHeapHistogram();
 classes = heapHisto.classes;
 println "class    instances    bytes    source";
