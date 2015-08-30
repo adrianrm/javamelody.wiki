@@ -1,11 +1,11 @@
-This pages documents how to get monitoring values using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this.
+This pages documents how to get monitoring values using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this. (Version 1.57 or later is needed.)
 
 ## Jenkins ##
 
 To run scripts and send alerts, we will use Jenkins:
 
 1. Download [jenkins.war](http://jenkins-ci.org/) and run it: `java -jar jenkins.war`
-2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): On the Jenkins home page, as a Jenkins administrator, click "Manage plugins", "Manage plugins", "Available" tab, find with the "Filter" box and check "Monitoring plugin", click "Install without restart".
+2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring) v1.57 or later: On the Jenkins home page, as a Jenkins administrator, click "Manage plugins", "Manage plugins", "Available" tab, find with the "Filter" box and check "Monitoring plugin", click "Install without restart".
 3. To execute a script periodically in a Jenkins job, install the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin): in the available plugins again, find and check "Groovy plugin", click "Install without restart".
 
 You can run groovy scripts with the **Jenkins script console**: click "Manage Jenkins" then "Script console", typically at http://server/jenkins/script
