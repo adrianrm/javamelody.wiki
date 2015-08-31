@@ -1,5 +1,10 @@
 ### Next release (master) ###
 
+  *
+
+
+### 1.57.0 ###
+
   * fix: check if async before flushing the response ([2bb18a6](../commit/2bb18a6f2d7aefdbf8eda489fd68f57487e67570) thanks to _Mark Thomas_)
   * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (fix thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for those Async requests with Servlet API 3.0.
   * fix: used/max file descriptor counts are not displayed in oracle java 8 ([c04ef79](../commit/c04ef7925977f17566581b81909bb62780b947e9) thanks to _Colin Ingarfield_)
