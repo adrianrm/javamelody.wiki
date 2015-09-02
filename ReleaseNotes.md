@@ -20,7 +20,7 @@
   * [Advanced User's guide](UserGuideAdvanced#spring-boot-app) updated: JavaMelody install in Spring-boot is documented, with example app.
   * [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): scripts examples updated to get data from slaves in [Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts), below the scripts for Jenkins master.
   * added: javamelody-collector-server.war file is published in Maven Central ([issue 467](../issues/467))
-  * note: there is an unfortunate incompatibility of this release v1.57.0 with servlet api 2.5. This is now fixed and the fix is available in [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/).
+  * note: there is an unfortunate incompatibility of this release v1.57.0 (isAsyncStarted) with servlet api 2.5. This is now fixed and the fix is available in [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/).
 
 ### JavaMelody migration to Github ###
 
