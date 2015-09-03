@@ -1,5 +1,7 @@
 If you have a webapp monitored by JavaMelody, this pages documents how to get monitoring data using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this. (_Version 1.57 or later is needed._)
 
+Note that if you need scripts and alerts about Jenkins master or slaves instead of a monitored webapp, see [this page](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts).
+
 ## Jenkins ##
 
 To run scripts and send alerts, you will need Jenkins:
