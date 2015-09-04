@@ -18,21 +18,23 @@ or<br>
 If you have never used PayPal before, then the site will ask you about your credit card details, your country, address and your home phone number. This information is required by PayPal to do the money transaction and is not required by or visible to the JavaMelody project.</blockquote>
 
 ### Donators ###
-| Artur Wala | €10 EUR |
+
+| Igor Stepanov | $10 USD |
 |:-----------|:----------|
-| Tex Albuja | $10 USD   |
-| Niklas Konstenius | $20 USD   |
+| Artur Wala | €10 EUR |
+| Tex Albuja | $10 USD |
+| Niklas Konstenius | $20 USD |
 | Jochen Schneider Kartographie & Software | €20 EUR |
-| Anonymous  | $5 USD    |
-| Anonymous  | $25 USD   |
-| David Wubshet | $10 USD   |
+| Anonymous  | $5 USD |
+| Anonymous  | $25 USD |
+| David Wubshet | $10 USD |
 | Anders Båtstrand | €50 EUR |
-| MSI Corporation ([msicorp.ca](http://msicorp.ca/)) | $200 USD  |
-| Anonymous  | €5 EUR  |
-| Anonymous  | $1 USD    |
+| MSI Corporation ([msicorp.ca](http://msicorp.ca/)) | $200 USD |
+| Anonymous  | €5 EUR |
+| Anonymous  | $1 USD |
 | Anonymous  | €20 EUR |
-| Hitendra Verma | $5 USD    |
-| Anonymous  | $10 USD   |
-| Anonymous  | $2 USD    |
+| Hitendra Verma | $5 USD |
+| Anonymous  | $10 USD |
+| Anonymous  | $2 USD |
 
 <font size='1'>(If you have made a donation and have forgotten to confirm being listed by name, you can send an email to evernat at free.fr and be proud of your donation)</font>
