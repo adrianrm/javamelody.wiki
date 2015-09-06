@@ -9,16 +9,16 @@
   * fix [issue 338](../issues/338): JavaMelody swallows response when some Spring WebAsyncTask/Callable is used (fix thanks to _Violeta Georgieva_). The [web.xml example](UserGuide#2-webxml-file) in the User's guide is also changed for those Async requests with Servlet API 3.0.
   * fix: used/max file descriptor counts are not displayed in oracle java 8 ([c04ef79](../commit/c04ef7925977f17566581b81909bb62780b947e9) thanks to _Colin Ingarfield_)
   * fix [issue 488](../issues/488): IllegalStateException if a filter calls getWriter() before the MonitoringFilter
-  * fix: in latest JIRA versions, the monitoring report outputs garbage (because gzip compression is now enabled by default in JIRA ; the fix disables the gzip compression of the monitoring report)
-  * fix the monitoring of JNDI DataSources in Tomcat 8, for example in Confluence 5.8 ([99767fb](../commit/99767fbe782805436a70543cd6adbdb2f26808a4)).
+  * fix: in latest **JIRA** versions, the monitoring report outputs garbage (because gzip compression is now enabled by default in JIRA ; the fix disables the gzip compression of the monitoring report)
+  * fix the monitoring of JNDI DataSources in Tomcat 8, for example in **Confluence 5.8** ([99767fb](../commit/99767fbe782805436a70543cd6adbdb2f26808a4)).
   * fix [issue 480](../issues/480): StackOverflowError when applying sql-transform-pattern
-  * improved: SQL keywords are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
-  * added: it's now easy to write scripts to get monitoring data from a monitored webapp and to send alerts based on thresholds using Jenkins. See the [documentation](ScriptsAndAlerts).
+  * improved: **SQL keywords** are highlighted in statistics ([d78734c](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
+  * added: it's now easy to write scripts to get monitoring data from a monitored webapp and to **send alerts** based on thresholds using Jenkins. See the [documentation](ScriptsAndAlerts).
   * improved: An [api page](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/help/api.html) is now available in the monitoring of your webapp with links to the [ExternalAPI](ExternalAPI). The path of the page in your webapp is "monitoring?resource=help/api.html".
   * [User's guide](UserGuide#6-optional-parameters) updated: better explain when to use http-transform-pattern or sql-transform-pattern (with help from _[Siegfried Goeschl](http://people.apache.org/~sgoeschl/blog/posts/javamelody/using-java-melody/)_)
   * [User's guide](UserGuide#6-optional-parameters) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context file of the webapp in Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
-  * [Advanced User's guide](UserGuideAdvanced#spring-boot-app) updated: JavaMelody install in Spring-boot is documented, with example app.
-  * [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): scripts examples updated to get data from slaves in [Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts), below the scripts for Jenkins master.
+  * [Advanced User's guide](UserGuideAdvanced#spring-boot-app) updated: JavaMelody install in **Spring-boot** is documented, with example app.
+  * **[Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring)**: scripts examples updated to get data from slaves in [Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts), below the scripts for Jenkins master.
   * added: javamelody-collector-server.war file is published in Maven Central ([issue 467](../issues/467))
   * note: there is an unfortunate incompatibility of this release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6). This is now fixed and the fix is available in [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/).
 
