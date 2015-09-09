@@ -19,7 +19,7 @@
   * [User's guide](UserGuide#6-optional-parameters) updated: When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context file of the webapp in Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
   * [Advanced User's guide](UserGuideAdvanced#spring-boot-app) updated: JavaMelody install in **Spring-boot** is documented, with example app.
   * [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): scripts examples updated to get data from slaves in **[Jenkins Monitoring Scripts](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts)**, below the scripts for Jenkins master.
-  * added: javamelody-collector-server.war file is published in Maven Central ([issue 467](../issues/467)), optional and not needed in most use cases
+  * added: javamelody-collector-server.war file is published in Maven Central ([issue 467](../issues/467)). This war file is optional and not needed in most use cases.
   * note: there is an unfortunate incompatibility of this release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6). This is now fixed and the fix is available in [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/).
 
 ### JavaMelody migration to Github ###
