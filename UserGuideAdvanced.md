@@ -115,7 +115,7 @@ Please note that the centralized collect server with javamelody.war only works i
 
 ### 1. War file of the webapp of monitoring ###
 
-Copy the javamelody.war file, located at the root of the supplied javamelody.zip file, to the centralized server.
+Copy the javamelody.war file from [releases](../releases) to the centralized server.
 The javamelody.war file should be in general of the same version of monitoring
 as the version of the javamelody.jar file in the monitored application.
 
