@@ -45,8 +45,7 @@ If you deploy your application with an ear file, probably because you use EJBs, 
 
 ### 1. Jar files ###
 
-Copy the files `javamelody.jar` and `jrobin-x.jar`, located at the root of the supplied javamelody.zip file,
-to the lib directory of the ear of the application to monitor (lib directory is "required" by the JavaEE 5 specification).
+Copy the files [javamelody.jar](../releases) and [jrobin-x.jar](../releases/download/javamelody-core-1.49.0/jrobin-1.5.9.jar), located at the root of the supplied [javamelody.zip](../releases) file, to the lib directory of the ear of the application to monitor (lib directory is "required" by the JavaEE 5 specification).
 If you want to have reports in PDF format or weekly reports by mail, copy also the `itext-x.jar` file to the same location.
 
 To declare the jar files in the ear, modify the `/META-INF/application.xml` file in your ear like this:
