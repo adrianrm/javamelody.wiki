@@ -1,7 +1,6 @@
 ### Next release (master) ###
 
-  * 
-
+  * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
 
 ### 1.57.0 ###
 
