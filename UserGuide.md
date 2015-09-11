@@ -29,6 +29,7 @@
     * [17. SecurityManager](#17-securitymanager)
     * [18. Full results](#18-full-results)
   * [Dependencies](#dependencies)
+  * [Scripts and alerts](#scripts-and-alerts)
   * [Advanced documentation (setup with an ear, centralized collect server ...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server-)
   * [Compilation and development](#compilation-and-development)
 
@@ -994,6 +995,10 @@ The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream
 	<version>1.5.9</version>
 </dependency>
 ```
+
+## Scripts and alerts ##
+
+To get monitoring data using scripts and to send alerts based on thresholds, see [Scripts and alerts](ScriptsAndAlerts).
 
 ## Advanced documentation (setup with an ear, centralized collect server ...) ##
 
