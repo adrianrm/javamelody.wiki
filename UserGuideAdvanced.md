@@ -312,7 +312,7 @@ public class Factory {
 
 ## Enable Hotspots detection ##
 
-When enabled, the Hotspots screen displays CPU hotspots in executed methods for all the JVM (_since v1.47_).
+When enabled, the Hotspots screen displays CPU hotspots in executed methods for all the JVM.
 
 The overhead of hotspots detection is low: it is based on sampling of stack-traces of threads, without instrumentation. And it is made to be always active if enabled. (It is currently not enabled by default. It may be enabled by default in the future.)
 
