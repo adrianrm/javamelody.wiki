@@ -44,7 +44,7 @@
   * added: MULTILINE & DOTALL flags for transform-patterns regexps ([issue 474](../issues/474), thanks to _Michal Bergmann_).
   * doc added: Example of [embedding JavaMelody in a standalone application](UserGuideAdvanced#embedding-javamelody-in-a-standalone-app) (non webapp), thanks to _Philip Zeyliger_ and _let4time_
   * doc updated: Examples of web.xml and of context-param updated in the [user's guide](UserGuide#2-webxml-file) to be sure that parameters are not ignored in some case of webapp v3.1 with JDK8 ([issue 459](../issues/459)).
-  * ~~Sources from [SVN](http://javamelody.googlecode.com/svn/trunk/javamelody-core/) are now mirrored in Github: https://github.com/evernat/javamelody. The Github mirror is synchronized once a day by this Jenkins [job](https://javamelody.ci.cloudbees.com/job/svn_to_git_mirroring/). (This mirror does not include [Jenkins](https://github.com/jenkinsci/monitoring-plugin), [Liferay](https://github.com/evernat/liferay-javamelody), [Grails](https://github.com/evernat/grails-melody-plugin) and [Sonar](https://github.com/evernat/sonar-javamelody) plugins.)~~
+  * ~~Sources from [SVN](http://javamelody.googlecode.com/svn/trunk/javamelody-core/) are now mirrored in Github: https://github.com/evernat/javamelody. The Github mirror is synchronized once a day by this Jenkins [job](https://javamelody.ci.cloudbees.com/job/svn_to_git_mirroring/). (This mirror does not include [Jenkins](https://github.com/jenkinsci/monitoring-plugin), [Liferay](https://github.com/javamelody/liferay-javamelody), [Grails](https://github.com/javamelody/grails-melody-plugin) and [Sonar](https://github.com/javamelody/sonar-javamelody) plugins.)~~
 
   * ~~Contributors to code can fork the github mirror [repository](https://github.com/evernat/javamelody) and submit [pull requests](https://github.com/evernat/javamelody/pulls): the diff of the PR will be merged into SVN. Or contributors can still checkout from [SVN](http://javamelody.googlecode.com/svn/trunk/) and submit patches in [issues](https://code.google.com/p/javamelody/issues/list) as before.~~
 
@@ -92,7 +92,7 @@ If you want BASIC auth but do no want to [use a realm and "security-constraint" 
   * fix [issue 406](../issues/406): Slow GUI with JBoss EAP 6.2 (only since 6.2)
   * fix [issue 415](../issues/415): Periodic stack trace in Tomcat 8 logs 'java.lang.IllegalStateException: The resources may not be accessed if they are not currently started'
   * fix [issue 423](../issues/423): Link to DataSource Reference Returns HTTP 404
-  * fix in the [Liferay plugin](https://github.com/evernat/liferay-javamelody), the monitoring page works after deploy, but is not found (404) after restart of Liferay ([commit 78618d3](https://github.com/evernat/liferay-javamelody/commit/78618d3269bbaa319672f686a0d57ba7b251029b)). This was caused by interaction between web-fragment.xml and Tomcat 7 inside Liferay.
+  * fix in the [Liferay plugin](https://github.com/javamelody/liferay-javamelody), the monitoring page works after deploy, but is not found (404) after restart of Liferay ([commit 78618d3](https://github.com/javamelody/liferay-javamelody/commit/78618d3269bbaa319672f686a0d57ba7b251029b)). This was caused by interaction between web-fragment.xml and Tomcat 7 inside Liferay.
   * fix [issue 377](../issues/377): in JIRA, Confluence: Incorrect Installation Instructions on Atlassian Marketplace
   * improved: reduce the number of RRD files created in some conditions, by not creating a RRD file of mean times if a request is called only once ([revision 3836](https://code.google.com/p/javamelody/source/detail?r=3836)). Otherwise, obsolete RRD files are automatically deleted after 3 months like before.
   * added: links "View in a new page" below the tables of threads and of current requests ([revision 3839](https://code.google.com/p/javamelody/source/detail?r=3839)). For example when the app is under load, the new pages make it easy to refresh at will the details of threads or of the current requests to see if states change or not, without refreshing all the main page.
@@ -122,8 +122,8 @@ If you want BASIC auth but do no want to [use a realm and "security-constraint" 
   * fix compatibility of jdbc datasource monitoring with **WildFly** ([revision 3686](https://code.google.com/p/javamelody/source/detail?r=3686))
   * fix [issue 386](../issues/386): IllegalArgumentException: No enum const class ..., in Turkish
   * fix: In the [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody), fix compatibility with some old Confluence versions, such as 3.5.13 ([revision 3640](https://code.google.com/p/javamelody/source/detail?r=3640))
-  * fix from [grails PR 17](https://github.com/evernat/grails-melody-plugin/pull/17): In the JavaMelody Grails plugin, verifying that property exists using hasProperty (thanks to _stiancor_)
-  * fix from [grails PR 16](https://github.com/evernat/grails-melody-plugin/pull/16): In the JavaMelody Grails plugin, getting the disabled property from the grails javamelody config when running test-app (thanks to _stiancor_)
+  * fix from [grails PR 17](https://github.com/javamelody/grails-melody-plugin/pull/17): In the JavaMelody Grails plugin, verifying that property exists using hasProperty (thanks to _stiancor_)
+  * fix from [grails PR 16](https://github.com/javamelody/grails-melody-plugin/pull/16): In the JavaMelody Grails plugin, getting the disabled property from the grails javamelody config when running test-app (thanks to _stiancor_)
   * fix: the optional collector server may stop collecting in case of errors in notifications ([revision 3703](https://code.google.com/p/javamelody/source/detail?r=3703))
   * improved: In the US, depending on the browser's language or on the javamelody parameter "locale", the paper size is now Letter in the US, instead of A4 like in the other countries. ([revision 3679](https://code.google.com/p/javamelody/source/detail?r=3679), thanks to _Dennis_)
   * improved css styles: font finally fixed to Arial/Helvetica ([revision 3718](https://code.google.com/p/javamelody/source/detail?r=3718)). Note: You can [customize styles and other resources](UserGuideAdvanced#customizing-styles-icons-and-other-resources-in-the-html-reports).
@@ -193,7 +193,7 @@ But if that's not the case of if you want to force the implementation set the pr
 ### 1.49.0 ###
 
   * fix [issue 367](../issues/367): soap error, in java 1.5
-  * fix ~~[liferay issue 2](https://github.com/evernat/liferay-javamelody/issues/2)~~: The [Liferay plugin](UserGuide#liferay-plugin) v1.48.0 does not work with Liferay 6.2.0 GA1 CE
+  * fix ~~[liferay issue 2](https://github.com/javamelody/liferay-javamelody/issues/2)~~: The [Liferay plugin](UserGuide#liferay-plugin) v1.48.0 does not work with Liferay 6.2.0 GA1 CE
   * fix [issue 361](../issues/361): InvocationTargetException when Accessing Monitoring URL on JIRA, with v1.48.0
   * improved: In the [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody), display the usernames in the list of http sessions ([revision 3590](https://code.google.com/p/javamelody/source/detail?r=3590))
   * improved: When I call the "Invalidate http sessions" action, invalidate all sessions except mine (I can still invalidate my session individually after that, [revision 3591](https://code.google.com/p/javamelody/source/detail?r=3591))
@@ -213,7 +213,7 @@ But if that's not the case of if you want to force the implementation set the pr
   * fix [issue 355](../issues/355): ClassNotFoundException when serializing session breaks the sessions view
   * fix [issue 350](../issues/350): Hotspots are not being gathered when using centralized monitoring (with help from _kalnas2_)
   * fix: In the [Liferay plugin](UserGuide#liferay-plugin), to secure the access to the monitoring page, authentication and portal "Administrator" role is now required.
-  * [Source](https://github.com/evernat/liferay-javamelody), [downloads](https://github.com/evernat/liferay-javamelody/releases) and [issues](https://github.com/evernat/liferay-javamelody/issues?page=1&state=open) of the [Liferay plugin](UserGuide#liferay-plugin) are moved to GitHub. You can submit [pull requests](https://github.com/evernat/liferay-javamelody/pulls) to fix issues.
+  * [Source](https://github.com/javamelody/liferay-javamelody), [downloads](https://github.com/javamelody/liferay-javamelody/releases) and [issues](https://github.com/javamelody/liferay-javamelody/issues?page=1&state=open) of the [Liferay plugin](UserGuide#liferay-plugin) are moved to GitHub. You can submit [pull requests](https://github.com/javamelody/liferay-javamelody/pulls) to fix issues.
   * Optimize jdbc overhead, when there are more than 100000 sql hits per minute ([issue 353](../issues/353), with help from _kalnas2_)
   * New parameter to optimize opened jdbc connections, when there are more than 100000 sql hits per minute ([issue 352](../issues/352))
   * display incoming **web-services SOAP** methods in the http statistics ([issue 228](../issues/228), thanks to _roy.paterson_)
@@ -225,10 +225,10 @@ But if that's not the case of if you want to force the implementation set the pr
   * fix [issue 328](../issues/328): NoSuchFieldError: readOnly when using v1.46 with jrobin 1.5.14 (instead of jrobin 1.5.9 as documented)
   * fix [issue 335](../issues/335): centralized server not compatible with ehcache 2.7.2
   * fix [issue 232](../issues/232): Use the path of -XX:HeapDumpPath=/tmp if defined, for the directory of heap dump files (otherwise use the temp directory of the server as before)
-  * fix ~~[grails issue 3](https://github.com/evernat/grails-melody-plugin/issues/3)~~: In the [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody), JDBC DataSource is not wrapped, SQL requests are not monitored (fixed in version 1.47.2 of the plugin, thanks to _sergiomichels_)
-  * fix ~~[grails issue 11](https://github.com/evernat/grails-melody-plugin/issues/11)~~: In the JavaMelody Grails plugin, private def closure causes MissingMethodException (thanks to _Yunpeng Bai_)
-  * fix ~~[grails issue 13](https://github.com/evernat/grails-melody-plugin/issues/13)~~: In the JavaMelody Grails plugin, even if the plugin is disabled via config option, Service Proxys are still attached (thanks to _Yunpeng Bai_)
-  * fix ~~[grails issue 9](https://github.com/evernat/grails-melody-plugin/issues/9)~~: In the JavaMelody Grails plugin, Overloaded service method does not work (thanks to _macrosak_)
+  * fix ~~[grails issue 3](https://github.com/javamelody/grails-melody-plugin/issues/3)~~: In the [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody), JDBC DataSource is not wrapped, SQL requests are not monitored (fixed in version 1.47.2 of the plugin, thanks to _sergiomichels_)
+  * fix ~~[grails issue 11](https://github.com/javamelody/grails-melody-plugin/issues/11)~~: In the JavaMelody Grails plugin, private def closure causes MissingMethodException (thanks to _Yunpeng Bai_)
+  * fix ~~[grails issue 13](https://github.com/javamelody/grails-melody-plugin/issues/13)~~: In the JavaMelody Grails plugin, even if the plugin is disabled via config option, Service Proxys are still attached (thanks to _Yunpeng Bai_)
+  * fix ~~[grails issue 9](https://github.com/javamelody/grails-melody-plugin/issues/9)~~: In the JavaMelody Grails plugin, Overloaded service method does not work (thanks to _macrosak_)
   * added: In the optional collect server, send an email when an application becomes unavailable. For this, it will be needed to configure a mail session and 2 javamelody parameters like for [the reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) (for example, in the Tomcat context of the collector webapp. [Issue 333](../issues/333))
   * added: [MonitoringTargetInterceptor](https://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/MonitoringTargetInterceptor.java) as an alternative to [MonitoringInterceptor](https://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/MonitoringInterceptor.java) for EJB monitoring
   * added: **detect cpu hotspots** ([issue 149](../issues/149), with some ideas from _Cédric Lime_).
@@ -246,7 +246,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
   * fix: used jdbc connections count is sometimes incorrect ([revision 3437](https://code.google.com/p/javamelody/source/detail?r=3437))
   * In Jenkins, use a timeout for the monitoring of slaves, when a slave is online but does not respond
   * In Jenkins, fix NPE when manually purging the obsolete monitoring files of slaves
-  * New [javamelody plugin](https://github.com/evernat/sonar-javamelody) to monitor a [Sonar](http://www.sonarqube.org/) server. Documentation is [here](UserGuide#sonar-plugin)
+  * New [javamelody plugin](https://github.com/javamelody/sonar-javamelody) to monitor a [Sonar](http://www.sonarqube.org/) server. Documentation is [here](UserGuide#sonar-plugin)
 
 ### 1.45.2 (JIRA / Confluence / Bamboo plugin) ###
 
@@ -262,7 +262,7 @@ In the monitoring reports, the new **Hotspots** screen displays CPU hotspots in 
 
 > `grails install-plugin grails-melody`
 
-  * [Source](https://github.com/evernat/grails-melody-plugin) and [issues](https://github.com/evernat/grails-melody-plugin/issues?page=1&state=open) of the [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody) are moved to GitHub. You can submit [pull requests](https://github.com/evernat/grails-melody-plugin/pulls) to fix issues.
+  * [Source](https://github.com/javamelody/grails-melody-plugin) and [issues](https://github.com/javamelody/grails-melody-plugin/issues?page=1&state=open) of the [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody) are moved to GitHub. You can submit [pull requests](https://github.com/javamelody/grails-melody-plugin/pulls) to fix issues.
   * known incompatibility of the JIRA plugin with JIRA 6.0, [issue 314](../issues/314)
   * fix: In the Liferay plugin, fix SAXReader "Connection timed out" exception, when http.proxyHost is not specified ([revision 3347](https://code.google.com/p/javamelody/source/detail?r=3347))
   * fix [issue 298](../issues/298): for the database reports, spclocation was removed in postgresql 9.2 and datconfig was removed in postgresql 9.0
