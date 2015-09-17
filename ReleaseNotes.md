@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
+  * fix from [grails PR 27](https://github.com/javamelody/grails-melody-plugin/pull/27): In the JavaMelody Grails plugin, fix uppercase environment names to lowercase (thanks to _timic_)
   * improved: limit the different child requests per request in statistics to a raisonnable number (10000), [issue 496](../issues/496).
 
 ### 1.57.0 ###
