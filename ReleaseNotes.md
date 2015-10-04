@@ -3,6 +3,7 @@
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
   * fix the datasource monitoring in WildFly 9.0.1 ([45203cf](../commit/45203cfe67eaeaf5984423532cfe4b7d5ce6746c) thanks to _jayblanc_)
   * fix from [grails PR 27](https://github.com/javamelody/grails-melody-plugin/pull/27): In the JavaMelody Grails plugin, fix uppercase environment names to lowercase (thanks to _timic_)
+  * fix from [grails PR 28](https://github.com/javamelody/grails-melody-plugin/pull/28): In the JavaMelody Grails plugin, fix cannot disable spring counter (thanks to _timic_)
   * improved: limit the different child requests per request in statistics to a raisonnable number (10000), [issue 496](../issues/496).
 
 ### 1.57.0 ###
