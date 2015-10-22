@@ -3,9 +3,9 @@
 **Attention**: The plugin managers may say that the latest javamelody versions are incompatible, but in fact they are certainly compatible as displayed on the [plugin history page](https://marketplace.atlassian.com/plugins/net.bull.javamelody/versions).
 
 If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, [download](https://github.com/javamelody/javamelody/releases) the **jira-javamelody.jar** file of the plugin and copy the file:
-    * in the "`JIRA x.x.x/atlassian-jira/WEB-INF/lib`" directory for JIRA,
-    * in "`Bamboo/atlassian-bamboo/WEB-INF/lib`" for Bamboo (or in "`Bamboo/webapp/WEB-INF/lib`" for older Bamboo)
-    * or upload the file with the "Plugin manager" in the "Administration" menu for Confluence.
+* in the "`JIRA x.x.x/atlassian-jira/WEB-INF/lib`" directory for JIRA,
+* in "`Bamboo/atlassian-bamboo/WEB-INF/lib`" for Bamboo (or in "`Bamboo/webapp/WEB-INF/lib`" for older Bamboo)
+* or upload the file with the "Plugin manager" in the "Administration" menu for Confluence.
 
 Restart the server.
 
