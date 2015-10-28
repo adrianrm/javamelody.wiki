@@ -3,7 +3,7 @@
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
   * fix the datasource monitoring in WildFly 9.0.1 ([45203cf](../commit/45203cfe67eaeaf5984423532cfe4b7d5ce6746c) thanks to _jayblanc_)
   * fix [issue 503](../issues/503): incompatibility with JIRA 7
-  * fix from [PR 505](../pull/505): German translations (thanks to _mawulf_)
+  * fix from [PR 505](../pull/505) and [PR 507](../pull/507): German translations (thanks to _mawulf_)
   * fix from [grails PR 27](https://github.com/javamelody/grails-melody-plugin/pull/27): In the JavaMelody Grails plugin, fix uppercase environment names to lowercase (thanks to _timic_)
   * fix from [grails PR 28](https://github.com/javamelody/grails-melody-plugin/pull/28): In the JavaMelody Grails plugin, fix cannot disable spring counter (thanks to _timic_)
   * added: if Java 7 or later, 2 new graphs are displayed in "Other charts", below the main charts: "% System CPU" and "Used buffered memory" ([5029404](../commit/5029404eeb24e7b5c657453d06e9fc603fa5eb0d)).
