@@ -8,7 +8,7 @@
   * fix from [grails PR 28](https://github.com/javamelody/grails-melody-plugin/pull/28): In the JavaMelody Grails plugin, fix cannot disable spring counter (thanks to _timic_)
   * added: if Java 7 or later, 2 new graphs are displayed in "Other charts", below the main charts: "% System CPU" and "Used buffered memory" ([5029404](../commit/5029404eeb24e7b5c657453d06e9fc603fa5eb0d)).
     * **% System CPU** is the CPU usage for the whole system (not just the JVM), between 0 and 100%.
-    * **Used buffered memory** is the memory used by NIO buffers, which are either _direct buffers_ allocated outside of the garbage-collected heap, using [ByteBuffer.allocateDirect](http://docs.oracle.com/javase/7/docs/api/java/nio/ByteBuffer.html#allocateDirect%28int%29), or _mapped buffers_ created by mapping a region of a file into memory, using [FileChannel.map](http://docs.oracle.com/javase/7/docs/api/java/nio/channels/FileChannel.html#map%28java.nio.channels.FileChannel.MapMode,%20long,%20long%29).
+    * **Used buffered memory** is the memory used, either by _direct buffers_ allocated outside of the garbage-collected heap, using [ByteBuffer.allocateDirect](http://docs.oracle.com/javase/7/docs/api/java/nio/ByteBuffer.html#allocateDirect%28int%29), or by _mapped buffers_ created by mapping a region of a file into memory, using [FileChannel.map](http://docs.oracle.com/javase/7/docs/api/java/nio/channels/FileChannel.html#map%28java.nio.channels.FileChannel.MapMode,%20long,%20long%29).
   * improved: limit the different child requests per request in statistics to a raisonnable number (10000), [issue 496](../issues/496).
 
 ### 1.57.0 ###
