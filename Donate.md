@@ -19,8 +19,9 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### Donators ###
 
-| Igor Stepanov | $10 USD |
+| Antoni Baranski | $25 USD |
 |:-----------|:----------|
+| Igor Stepanov | $10 USD |
 | Artur Wala | €10 EUR |
 | Tex Albuja | $10 USD |
 | Niklas Konstenius | $20 USD |
