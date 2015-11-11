@@ -2,6 +2,7 @@
 
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
   * fix the datasource monitoring in WildFly 9.0.1 ([45203cf](../commit/45203cfe67eaeaf5984423532cfe4b7d5ce6746c) thanks to _jayblanc_)
+  * fix [JENKINS-23442|https://issues.jenkins-ci.org/browse/JENKINS-23442], ClassCircularityError: java/util/logging/LogRecord ([0ad60da|https://github.com/jenkinsci/monitoring-plugin/commit/0ad60da0038048ca69672022e54434cb3c5c87a3])
   * fix [issue 503](../issues/503): incompatibility with JIRA 7
   * fix from [PR 505](../pull/505) and [PR 507](../pull/507): German translations (thanks to _mawulf_)
   * fix from [grails PR 27](https://github.com/javamelody/grails-melody-plugin/pull/27): In the JavaMelody Grails plugin, fix uppercase environment names to lowercase (thanks to _timic_)
