@@ -4,6 +4,7 @@
   * fix the datasource monitoring in WildFly 9.0.1 ([45203cf](../commit/45203cfe67eaeaf5984423532cfe4b7d5ce6746c) thanks to _jayblanc_)
   * fix [JENKINS-23442](https://issues.jenkins-ci.org/browse/JENKINS-23442), ClassCircularityError: java/util/logging/LogRecord ([0ad60da](https://github.com/jenkinsci/monitoring-plugin/commit/0ad60da0038048ca69672022e54434cb3c5c87a3))
   * fix [issue 503](../issues/503): incompatibility with JIRA 7
+  * fix [issue 511](../issues/511): rename VERSION.properties to remove conflict with jgroups
   * fix from [PR 505](../pull/505) and [PR 507](../pull/507): German translations (thanks to _mawulf_)
   * fix from [grails PR 27](https://github.com/javamelody/grails-melody-plugin/pull/27): In the JavaMelody Grails plugin, fix uppercase environment names to lowercase (thanks to _timic_)
   * fix from [grails PR 28](https://github.com/javamelody/grails-melody-plugin/pull/28): In the JavaMelody Grails plugin, fix cannot disable spring counter (thanks to _timic_)
