@@ -3,6 +3,7 @@
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
   * fix the datasource monitoring in WildFly 9.0.1 ([45203cf](../commit/45203cfe67eaeaf5984423532cfe4b7d5ce6746c) thanks to _jayblanc_)
   * fix [JENKINS-23442](https://issues.jenkins-ci.org/browse/JENKINS-23442), In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), ClassCircularityError: java/util/logging/LogRecord ([0ad60da](https://github.com/jenkinsci/monitoring-plugin/commit/0ad60da0038048ca69672022e54434cb3c5c87a3))
+  * improved: In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), upgrade the minimum Jenkins version to 1.580.1 and replace use of deprecated Jenkins api
   * fix [issue 503](../issues/503): incompatibility with JIRA 7
   * fix [issue 511](../issues/511): rename VERSION.properties to remove conflict with jgroups
   * fix from [PR 505](../pull/505) and [PR 507](../pull/507): German translations (thanks to _mawulf_)
