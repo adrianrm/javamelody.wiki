@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+### 1.58.0 ###
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
   * fix the datasource monitoring in WildFly 9.0.1 ([45203cf](../commit/45203cfe67eaeaf5984423532cfe4b7d5ce6746c) thanks to _jayblanc_)
   * fix [JENKINS-23442](https://issues.jenkins-ci.org/browse/JENKINS-23442), In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), ClassCircularityError: java/util/logging/LogRecord ([0ad60da](https://github.com/jenkinsci/monitoring-plugin/commit/0ad60da0038048ca69672022e54434cb3c5c87a3))
