@@ -102,7 +102,7 @@ This is an internal reminder of the steps of the release process.
     * edit release notes for version: https://wiki.jenkins-ci.org/display/JENKINS/Monitoring
   * **jira / confluence / bamboo plugin**
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
-    * add version with jira-javamelody-version.jar
+    * add version
   * **sonar plugin**
     * increment javamelody-core version and project's version in https://github.com/javamelody/sonar-javamelody/blob/master/pom.xml
     * mvn clean package to package the jar file in the target directory
