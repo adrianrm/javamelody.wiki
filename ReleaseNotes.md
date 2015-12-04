@@ -1,4 +1,5 @@
 ### Next release (master) ###
+  * Change the visibility of JpaWrapper.createEntityManagerFactoryProxy to public ([PR 521](../pull/521), thanks to domtoupin)
 
 ### 1.58.0 ###
   * fix [issue 492](../issues/492): incompatibility of the release v1.57.0 (isAsyncStarted) with servlet api 2.5 (Tomcat 6).
