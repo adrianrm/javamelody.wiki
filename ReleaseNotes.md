@@ -1,4 +1,5 @@
 ### Next release (master) ###
+  * added: Show used memory in dialog after manual GC ([issue 522](../issues/522))
   * Change the visibility of JpaWrapper.createEntityManagerFactoryProxy to public ([PR 521](../pull/521), thanks to domtoupin)
 
 ### 1.58.0 ###
