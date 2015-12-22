@@ -3,11 +3,11 @@
   * [Best server performance monitoring tool for java servers](http://stackoverflow.com/questions/130067/best-server-performance-monitoring-tool-for-java-servers) ("I've evaluated New Relic and App Dynamics and I've chosen Javamelody. It has more features is easier. We're using it on production servers and can't imagine work without it. You can find each particular method or SQL query which is a bottleneck." – peperg)
 
 **SILL in the French ministries**:
-  * The French DISIC (Direction interministérielle des systèmes d'information et de communication) recommends the use of JavaMelody for the monitoring of JavaEE applications, in the French ministries (departments) and in the administrations. In fact, JavaMelody is in the 2014 list of FOSS (free and open-source software) recommended in the French ministries.
+  * The French DISIC (Direction interministérielle des systèmes d'information et de communication) recommends the use of JavaMelody for the monitoring of JavaEE applications, in the French ministries (departments) and in the administrations. In fact, JavaMelody is in the 2016 list of FOSS (free and open-source software) recommended in the French ministries.
 
-  * La DISIC (Direction interministérielle des systèmes d'information et de communication) et les DSI ministérielles recommandent l'utilisation de JavaMelody pour le monitoring des applications JavaEE, dans les ministères français et dans les administrations. En effet, JavaMelody fait partie de la liste 2014, du Socle Interministériel de Logiciels Libres (SILL) recommandé aux ministères.
+  * La DISIC (Direction interministérielle des systèmes d'information et de communication) et les DSI ministérielles recommandent l'utilisation de JavaMelody pour le monitoring des applications JavaEE, dans les ministères français et dans les administrations. En effet, JavaMelody fait partie de la liste 2016, du Socle Interministériel de Logiciels Libres (SILL) recommandé aux ministères.
 
-  * **Référence**: http://references.modernisation.gouv.fr/socle-logiciels-libres & page 3: http://references.modernisation.gouv.fr/sites/default/files/SILL-2014-socle-interminist%C3%A9riel-logiciels-libres.pdf
+  * **Référence**: http://references.modernisation.gouv.fr/socle-logiciels-libres & page 5: http://references.modernisation.gouv.fr/sites/default/files/SILL-2016-socle-interministeriel-logiciels-libres.pdf
 
 **Grepcode**
 
