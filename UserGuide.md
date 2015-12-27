@@ -347,7 +347,7 @@ neither the war file of the monitored webapp.
 
 If a DataSource, which JNDI name is like "jdbc/MyDataSource", is configured in the application server
 (xml context of the webapp in Tomcat for example), the sql requests will be automatically monitored
-without requiring any parameters (tested on Tomcat 5.5, 6 and 7, glassfish 3, jboss 5, weblogic 11g, jetty 6). Note that if JndiObjectFactoryBean is used for the DataSource in Spring, then SessionListener should be before ContextLoaderListener in the web.xml file or [monitoring-spring.xml](../../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) should be used as said below.
+without requiring any parameters (tested on Tomcat 5.5, 6 and 7, glassfish 3, jboss 5, weblogic 11g, jetty 6). Note that if JndiObjectFactoryBean is used for the DataSource in Spring, then SessionListener should be before ContextLoaderListener in the web.xml file or [monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) should be used as said below.
 
 If a jdbc driver is used directly without DataSource, "net.bull.javamelody.JdbcDriver" should be defined
 as class of driver and the jdbc property "driver" should be added with the class of the real driver for value.
@@ -375,7 +375,7 @@ For example, for a system property in server launch command:
 If a DataSource is defined in a xml file of a Spring context,
 like for example ` <bean class="org.apache.commons.dbcp.BasicDataSource">...</bean> ` or ` <bean class="org.springframework.jndi.JndiObjectFactoryBean">...</bean> `,
 the DataSource can also be monitored, with a Spring post-processor.
-Make sure the Spring configuration file ([net/bull/javamelody/monitoring-spring.xml](../../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml),
+Make sure the Spring configuration file ([net/bull/javamelody/monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml),
 included in the provided jar) is loaded as one of the first configuration files.
 For example, if you use the `org.springframework.web.context.ContextLoaderListener` in your
 `web.xml`, the `contextConfigLocation` context parameter will look something like this:
@@ -393,7 +393,7 @@ For example, if you use the `org.springframework.web.context.ContextLoaderListen
 ```
 
 If ever there is a conflict in your application between the all-in-one monitoring-spring.xml and AOP or @Autowired,
-then you can use the [monitoring-spring-datasource.xml](../../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-datasource.xml) file, instead of [monitoring-spring.xml](../../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml).
+then you can use the [monitoring-spring-datasource.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-datasource.xml) file, instead of [monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml).
 This file contains only the datasource post-processor and an example of SpringDataSourceFactoryBean.
 
 ### 8. Business facades (ejb-jar.xml file if EJB3) ###
