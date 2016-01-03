@@ -1,6 +1,6 @@
 ### Next release (master) ###
+  * added: Support **Log4J 2** since v2.4.1 like Log4J ([068139d](../commit/068139d70dd65ff7574c5ec3cb15045af2f33d9f))
   * added: Show used memory in dialog after manual GC ([issue 522](../issues/522))
-  * added: Support Log4J 2 since v2.4.1 like Log4J ([068139d](../commit/068139d70dd65ff7574c5ec3cb15045af2f33d9f))
   * Change the visibility of JpaWrapper.createEntityManagerFactoryProxy to public ([PR 521](../pull/521), thanks to domtoupin)
 
 ### 1.58.0 ###
