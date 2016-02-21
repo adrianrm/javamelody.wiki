@@ -1,4 +1,5 @@
 ### Next release (master) ###
+  * fix [issue 532](../issues/532): do not flush a closed output stream.
   * improved: wrap very long http and sql queries without whitespace, in order to fit into the screen and to avoid horizontal scrollbar ([3a88a75](../commit/3a88a75a9554b6496ff6b224716c6ed840bd88b1))
   * added: Support **Log4J 2** since v2.4.1 like Log4J ([068139d](../commit/068139d70dd65ff7574c5ec3cb15045af2f33d9f))
   * added: Support Informix in database reports ([319cdbe](../commit/319cdbe9ce711c9e13f3971edc83971c22b2f8fb), thanks to Maciej)
