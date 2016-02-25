@@ -1,4 +1,9 @@
 ### Next release (master) ###
+
+  *
+
+### 1.59.0 ###
+
   * fix [issue 532](../issues/532): do not flush a closed output stream.
   * fix [issue 533](../issues/533): IllegalArgumentException during metrics update ([JENKINS-33050](https://issues.jenkins-ci.org/browse/JENKINS-33050))
   * In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), fix username in the list of http sessions ([d111126](https://github.com/jenkinsci/monitoring-plugin/commit/d1111261b03f7762e903724599fbf84eaa3a2d48))
