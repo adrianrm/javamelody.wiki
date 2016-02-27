@@ -82,9 +82,9 @@ If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/),
 ### Liferay Plugin ###
 
 To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can install a [Liferay javamelody plugin](https://github.com/javamelody/liferay-javamelody):
-    * Download the latest Liferay plugin file from [releases](https://github.com/javamelody/liferay-javamelody/releases)
-    * Copy the file into the "deploy" directory of your Liferay server and wait a few seconds
-    * Liferay automatically deploys the file and removes it from "deploy"
+  * Download the latest Liferay plugin file from [releases](https://github.com/javamelody/liferay-javamelody/releases)
+  * Copy the file into the "deploy" directory of your Liferay server and wait a few seconds
+  * Liferay automatically deploys the file and removes it from "deploy"
 That's it!
 
 You can browse the monitoring page at `http://<host>:<port>/monitoring`
@@ -98,9 +98,9 @@ Known [issues](https://github.com/javamelody/liferay-javamelody/issues): The SQL
 ### Sonar Plugin ###
 
 To monitor a [Sonar](http://www.sonarqube.org/) server v3.1 or later, you can install a [Sonar javamelody plugin](https://github.com/javamelody/sonar-javamelody):
-    * Download the latest Sonar plugin jar file from [releases](https://github.com/javamelody/sonar-javamelody/releases)
-    * Copy the file into the "extensions/plugins" directory of your Sonar server
-    * Restart Sonar
+  * Download the latest Sonar plugin jar file from [releases](https://github.com/javamelody/sonar-javamelody/releases)
+  * Copy the file into the "extensions/plugins" directory of your Sonar server
+  * Restart Sonar
 
 You can browse the monitoring page at `http://<host>:<port>/monitoring`
 
