@@ -52,10 +52,10 @@ The data files will be stored by default in <installation directory>/temp/javame
 	... -Djavamelody.storage-directory=/my/path
 ```
 
-You can configure other parameters, see [Optional parameters](UserGuide.md#6-optional-parameters).
+You can configure other parameters, see [Optional parameters](UserGuide#6-optional-parameters).
 
 In JIRA, Confluence and Bamboo, you can also send **weekly, daily or monthly reports** in pdf format by mail to one or several people.
-This is explained in the chapter [Weekly, daily or monthly reports by mail](UserGuide.md#14-weekly-daily-or-monthly-reports-by-mail).
+This is explained in the chapter [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail).
 
 For example, for JIRA:
 
@@ -79,4 +79,4 @@ And add the following Resource and Parameter lines inside the Context element of
 	...
 ```
 
-Read [Weekly, daily or monthly reports by mail](UserGuide.md#14-weekly-daily-or-monthly-reports-by-mail) for more parameters if needed.
+Read [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) for more parameters if needed.
