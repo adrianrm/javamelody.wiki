@@ -10,11 +10,11 @@ Authentication and portal "Administrator" role are required to access this monit
 
 
 Then, if you want to monitor the **SQL requests** executed by Liferay and the jdbc connections used:
-  1. Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```${TOMCAT_HOME}/webapps/ROOT/WEB-INF/classes``` with the following line :
+  * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```${TOMCAT_HOME}/webapps/ROOT/WEB-INF/classes``` with the following line :
 ```
 jdbc.default.jndi.name=jdbc/LiferayPool
 ```
-  2. Add a resource link with a name starting with "jdbc/" in the ```${TOMCAT_HOME}/conf/context.xml``` file:
+  * Add a resource link with a name starting with "jdbc/" in the ```${TOMCAT_HOME}/conf/context.xml``` file:
 ```xml
 <Context>
 	...
@@ -22,7 +22,7 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 	...
 </Context>
 ```
-  3. Add a datasource inside ```GlobalNamingResources``` of the ```${TOMCAT_HOME}/conf/server.xml``` file:
+  * Add a datasource inside ```GlobalNamingResources``` of the ```${TOMCAT_HOME}/conf/server.xml``` file:
 
 ```xml
 ...
@@ -48,9 +48,9 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 You can look at more [parameters for DBCP v1](https://commons.apache.org/proper/commons-dbcp/api-1.4/org/apache/commons/dbcp/BasicDataSource.html) to configure the datasource when using Tomcat 7.
 
 And if you have developed a portlet using a database, you can do the same to monitor your SQL requests:
-  1. Add a resource link with a name starting with "jdbc/" in the ```${TOMCAT_HOME}/conf/context.xml``` file.
-  2. Add a datasource inside the ```GlobalNamingResources``` of the ```${TOMCAT_HOME}/conf/server.xml``` file.
-  3. Use the JNDI datasource in your portlet. For example, in your hibernate.cfg.xml file if you use Hibernate with MySQL :
+  * Add a resource link with a name starting with "jdbc/" in the ```${TOMCAT_HOME}/conf/context.xml``` file.
+  * Add a datasource inside the ```GlobalNamingResources``` of the ```${TOMCAT_HOME}/conf/server.xml``` file.
+  * Use the JNDI datasource in your portlet. For example, in your hibernate.cfg.xml file if you use Hibernate with MySQL :
 ```xml
 <property name="hibernate.connection.datasource">java:comp/env/jdbc/MyDataSource</property>
 <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
