@@ -9,7 +9,7 @@ You can browse the monitoring page at `http://<host>:<port>/monitoring`. For exa
 Authentication and portal "Administrator" role are required to access this monitoring page.
 
 
-Then, if you want to monitor the **SQL requests** executed by Liferay and the jdbc connections used:
+Then, if you want to monitor the **SQL requests** executed by Liferay and the jdbc connections used (_since v1.59.1_):
   * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```${TOMCAT_HOME}/webapps/ROOT/WEB-INF/classes``` with the following line :
 ```
 jdbc.default.jndi.name=jdbc/LiferayPool
