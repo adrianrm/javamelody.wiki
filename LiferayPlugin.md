@@ -4,14 +4,12 @@ To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can ins
   * Liferay automatically deploys the file and removes it from "deploy"
 That's it!
 
-You can browse the monitoring page at `http://<host>:<port>/monitoring`
-
-For example, if the server is local: `http://localhost:8080/monitoring`
+You can browse the monitoring page at `http://<host>:<port>/monitoring`. For example, if the server is local: `http://localhost:8080/monitoring`
 
 Authentication and portal "Administrator" role are required to access this monitoring page.
 
 
-If you want to monitor the **SQL requests** executed by Liferay and the jdbc connections used:
+Then, if you want to monitor the **SQL requests** executed by Liferay and the jdbc connections used:
   * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```${TOMCAT_HOME}/webapps/ROOT/WEB-INF/classes``` with the following line :
 ```
 jdbc.default.jndi.name=jdbc/LiferayPool
