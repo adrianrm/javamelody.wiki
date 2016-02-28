@@ -81,19 +81,7 @@ If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/),
 
 ### Liferay Plugin ###
 
-To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can install a [Liferay javamelody plugin](https://github.com/javamelody/liferay-javamelody):
-  * Download the latest Liferay plugin file from [releases](https://github.com/javamelody/liferay-javamelody/releases)
-  * Copy the file into the "deploy" directory of your Liferay server and wait a few seconds
-  * Liferay automatically deploys the file and removes it from "deploy"
-That's it!
-
-You can browse the monitoring page at `http://<host>:<port>/monitoring`
-
-For example, if the server is local: `http://localhost:8080/monitoring`
-
-Authentication and portal "Administrator" role are required to access this monitoring page.
-
-Known [issues](https://github.com/javamelody/liferay-javamelody/issues): The SQL requests are not monitored. And pull requests are welcome.
+To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, including SQL requests, you can install a [Liferay plugin](LiferayPlugin) in just a minute.
 
 ### Sonar Plugin ###
 
