@@ -1,3 +1,5 @@
+### Installation ###
+
 To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, you can install a [Liferay javamelody plugin](https://github.com/javamelody/liferay-javamelody):
   * Download the latest Liferay plugin file from [releases](https://github.com/javamelody/liferay-javamelody/releases)
   * Copy the file into the "deploy" directory of your Liferay server and wait a few seconds
@@ -8,8 +10,9 @@ You can browse the monitoring page at `http://<host>:<port>/monitoring`. For exa
 
 Authentication and portal "Administrator" role are required to access this monitoring page.
 
+### SQL monitoring ###
 
-Then, if you want to monitor the **SQL requests** executed by Liferay and the jdbc connections used (_since v1.59.1_):
+Then, if you want to monitor the SQL requests executed by Liferay and the jdbc connections used (_since v1.59.1_):
   * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```${TOMCAT_HOME}/webapps/ROOT/WEB-INF/classes``` with the following line :
 ```
 jdbc.default.jndi.name=jdbc/LiferayPool
@@ -56,11 +59,17 @@ And if you have developed a portlet using a database, you can do the same to mon
 <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
 ```
 
+### Storage directory ###
+
 The data files will be stored by default in ```${TOMCAT_HOME}/temp/javamelody/```. If you want to use another **storage directory**, add a "javamelody.storage-directory" system property (in ```${TOMCAT_HOME}/bin/setenv.sh``` or in ```${TOMCAT_HOME}/conf/catalina.properties```). For example:
 
 ```
 	... -Djavamelody.storage-directory=/my/path
 ```
+
+You can configure other parameters, see [Optional parameters](UserGuide.md#6-optional-parameters).
+
+### Weekly, daily or monthly reports by mail ###
 
 In Liferay, you can also send **weekly, daily or monthly reports** in pdf format by mail to one or several people.
 This is explained in the chapter [Weekly, daily or monthly reports by mail](UserGuide.md#14-weekly-daily-or-monthly-reports-by-mail).
