@@ -13,11 +13,11 @@ Authentication and portal "Administrator" role are required to access this monit
 ### SQL monitoring ###
 
 Then, if you want to monitor the SQL requests executed by Liferay and the jdbc connections used (_since v1.59.1_):
-  * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```${TOMCAT_HOME}/webapps/ROOT/WEB-INF/classes``` with the following line :
+  * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```$TOMCAT_HOME/webapps/ROOT/WEB-INF/classes``` with the following line :
 ```
 jdbc.default.jndi.name=jdbc/LiferayPool
 ```
-  * Add a resource link with a name starting with "jdbc/" in the ```${TOMCAT_HOME}/conf/context.xml``` file:
+  * Add a resource link with a name starting with "jdbc/" in the ```$TOMCAT_HOME/conf/context.xml``` file:
 ```xml
 <Context>
 	...
@@ -25,7 +25,7 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 	...
 </Context>
 ```
-  * Add a datasource inside ```GlobalNamingResources``` of the ```${TOMCAT_HOME}/conf/server.xml``` file:
+  * Add a datasource inside ```GlobalNamingResources``` of the ```$TOMCAT_HOME/conf/server.xml``` file:
 
 ```xml
 ...
@@ -51,8 +51,8 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 You can look at more [parameters for DBCP v1](https://commons.apache.org/proper/commons-dbcp/api-1.4/org/apache/commons/dbcp/BasicDataSource.html) to configure the datasource when using Tomcat 7.
 
 And if you have developed a portlet using a database, you can do the same to monitor your SQL requests:
-  * Add a resource link with a name starting with "jdbc/" in the ```${TOMCAT_HOME}/conf/context.xml``` file.
-  * Add a datasource inside the ```GlobalNamingResources``` of the ```${TOMCAT_HOME}/conf/server.xml``` file.
+  * Add a resource link with a name starting with "jdbc/" in the ```$TOMCAT_HOME/conf/context.xml``` file.
+  * Add a datasource inside the ```GlobalNamingResources``` of the ```$TOMCAT_HOME/conf/server.xml``` file.
   * Use the JNDI datasource in your portlet. For example, in your hibernate.cfg.xml file if you use Hibernate with MySQL :
 ```xml
 <property name="hibernate.connection.datasource">java:comp/env/jdbc/MyDataSource</property>
@@ -61,7 +61,7 @@ And if you have developed a portlet using a database, you can do the same to mon
 
 ### Storage directory ###
 
-The data files will be stored by default in ```${TOMCAT_HOME}/temp/javamelody/```. If you want to use another **storage directory**, add a "javamelody.storage-directory" system property (in ```${TOMCAT_HOME}/bin/setenv.sh``` or in ```${TOMCAT_HOME}/conf/catalina.properties```). For example:
+The data files will be stored by default in ```$TOMCAT_HOME/temp/javamelody/```. If you want to use another **storage directory**, add a "javamelody.storage-directory" system property (in ```$TOMCAT_HOME/bin/setenv.sh``` or in ```$TOMCAT_HOME/conf/catalina.properties```). For example:
 
 ```
 	... -Djavamelody.storage-directory=/my/path
@@ -74,7 +74,7 @@ You can configure other parameters, see [Optional parameters](UserGuide#6-option
 In Liferay, you can also send **weekly, daily or monthly reports** in pdf format by mail to one or several people.
 This is explained in the chapter [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail).
 
-For Liferay, add the following Resource and Parameter lines in the ```${TOMCAT_HOME}/conf/context.xml``` file:
+For Liferay, add the following Resource and Parameter lines in the ```$TOMCAT_HOME/conf/context.xml``` file:
 
 ```
 	...
