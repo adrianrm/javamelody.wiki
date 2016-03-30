@@ -55,6 +55,7 @@ println "\nsessions count:\n    " + java.sessionCount;
 println "\nactive HTTP threads count:\n    " + java.activeThreadCount;
 println "\nthreads count:\n    " + java.threadCount;
 println "\nsystem load average:\n    " + java.systemLoadAverage;
+println "\nsystem cpu load:\n    " + java.systemCpuLoad; // since 1.59
 println "\navailable processors:\n    " + java.availableProcessors;
 println "\nhost:\n    " + java.host;
 println "\nos:\n    " + java.os;
