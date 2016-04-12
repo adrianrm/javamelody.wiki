@@ -19,8 +19,9 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### Donators ###
 
-| Effectiva Solutions, s.r.o. | $40 USD |
+| Olivia Rae Foundation | $50 USD |
 |:-----------|:----------|
+| Effectiva Solutions, s.r.o. | $40 USD |
 | Antoni Baranski | $25 USD |
 | Igor Stepanov | $10 USD |
 | Artur Wala | €10 EUR |
