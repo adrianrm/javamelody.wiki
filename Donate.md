@@ -19,8 +19,9 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### Donators ###
 
-| Olivia Rae Foundation | $50 USD |
+| Michael Eberhart | $10 USD |
 |:-----------|:----------|
+| Olivia Rae Foundation | $50 USD |
 | Effectiva Solutions, s.r.o. | $40 USD |
 | Antoni Baranski | $25 USD |
 | Igor Stepanov | $10 USD |
