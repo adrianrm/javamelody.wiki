@@ -52,8 +52,8 @@ Informations
   * Java version required for execution: 1.6 or later (JDK or JRE or JRockit from Oracle or J9 from IBM)
   * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
 like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jonas 4+, Jetty 6+, WebLogic 9+
-  * Required dependency: JRobin (LGPL) for evolution charts
-  * Optional dependencies: iText v2.1.7 (MPL or LGPL) for reports in pdf format in addition to html.
+  * Required dependency: [JRobin v1.5.9](http://search.maven.org/remotecontent?filepath=org/jrobin/jrobin/1.5.9/jrobin-1.5.9.jar) (LGPL) for evolution charts
+  * Optional dependencies: [iText v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.jar) ([MPL or LGPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom)) for reports in pdf format in addition to html.
   * Languages: English, French, German, Portuguese and Chinese
   * [Online help](../master/javamelody-core/src/site/resources/Online_help_of_the_monitoring.pdf)
   * [Roots conference slides by David Karlsen](http://www.slideshare.net/djkarlsen/significance-of-metrics)
@@ -168,7 +168,7 @@ Then you can complete the settings as below according to your needs. And before 
 
 ### 4. PDF report generation ###
 
-To generate PDF reports as well as html reports, adding the library iText [v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom) is required
+To generate PDF reports as well as html reports, adding the library [iText v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.jar) is required
 (licence [MPL or LGPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom), the iText jar file alone is enough, without the other dependencies like iText-rtf).
 
 Copy the file `itext-2.1.7.jar`, located in the directory `src/test/test-webapp/WEB-INF/lib/` of the supplied javamelody.zip file,
@@ -722,7 +722,7 @@ monitored nor displayed in report.
 ### 14. Weekly, daily or monthly reports by mail ###
 
 A weekly, daily or monthly report in pdf format can be sent by mail to one or several people.
-This functionality needs the library iText in your webapp (licence LGPL or MPL, the iText jar file
+This functionality needs the library [iText v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.jar) in your webapp (licence [LGPL or MPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom), the iText jar file
 alone is enough, without the other dependencies like iText-rtf). And this needs to have JavaMail and Activation
 from Sun in the libraries of the server for the mail session.
 
