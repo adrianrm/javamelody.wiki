@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * In the [Liferay plugin](LiferayPlugin), fix compatibility [issue 5](https://github.com/javamelody/liferay-javamelody/issues/5): Javamelody breaks web content edition, since Liferay 6.2 CE GA5 and EE sp13 (fixed in plugin [v1.59.2](https://github.com/javamelody/liferay-javamelody/releases/download/1.59.2/liferay-javamelody-hook-1.59.2.war))
+  * Avoid high memory consumption when log messages are very long ([PR #550](../pull/550), thanks to _Zdenek Henek_)
 
 ### 1.59.0 ###
 
