@@ -14,7 +14,7 @@ That's it in general.
 
 Note: The jdbc connections and the SQL requests are monitored in JIRA, Confluence and Bamboo if a jdbc datasource from jndi is used, instead of the default direct jdbc connection.
 
-To configure Confluence with a datasource, see [this](http://confluence.atlassian.com/display/DOC/Database+Configuration) or [this](http://confluence.atlassian.com/display/DOC/Configuring+a+PostgreSQL+Datasource+in+Apache+Tomcat).
+To configure Confluence with a datasource, see [this](http://confluence.atlassian.com/display/DOC/Database+Configuration) or [this](http://confluence.atlassian.com/display/DOC/Configuring+a+PostgreSQL+Datasource+in+Apache+Tomcat). (Beware: If you're using Confluence 5.8 or later, use maxTotal instead of maxActive.)
 
 To configure Bamboo with a datasource, see [this](http://confluence.atlassian.com/display/BAMBOO/Connecting+Bamboo+to+an+external+database).
 Alternatively for Bamboo, it is possible to replace the default hsqldb driver by the following in `bamboo-home/bamboo.cfg.xml`:
@@ -29,12 +29,13 @@ To configure JIRA with a datasource, replace in the `jira-home/dbconfig.xml` fil
 	...
 	<Context ... > 
 		...
+		<!-- If you're using JIRA 6.4 or below; change maxTotal to maxActive -->
 		<Resource name="jdbc/JiraDS" auth="Container" type="javax.sql.DataSource"
 			username="[enter db username]"
 			password="[enter db password]"
 			driverClassName="com.mysql.jdbc.Driver"
 			url="jdbc:mysql://localhost/jiradb?useUnicode=true&amp;characterEncoding=UTF8"
-			maxActive="20"
+			maxTotal="20"
 			maxIdle="10"
 			validationQuery="select 1"
 		/>
