@@ -2,7 +2,7 @@
 
   * In the [Liferay plugin](LiferayPlugin), fix compatibility [issue 5](https://github.com/javamelody/liferay-javamelody/issues/5): Javamelody breaks web content edition, since Liferay 6.2 CE GA5 and EE sp13 (fixed in plugin [v1.59.2](https://github.com/javamelody/liferay-javamelody/releases/download/1.59.2/liferay-javamelody-hook-1.59.2.war))
   * Limit error messages to 1000 characters and error stack-traces to 50000 characters, to avoid high memory consumption when log messages are very long ([PR 550](../pull/550), thanks to _Zdenek Henek_)
-  * [Doc for JIRA/Confluence/Bamboo plugin](AtlassianPlugin) updated: In the datasource configuration, use maxTotal instead of maxActive since JIRA 7.0 or Confluence 5.9 (that is when using Tomcat 8).
+  * [Doc for JIRA / Confluence / Bamboo plugin](AtlassianPlugin) updated: In the datasource configuration, use maxTotal instead of maxActive since JIRA 7.0 or Confluence 5.9 (that is when using Tomcat 8).
 
 ### 1.59.0 ###
 
