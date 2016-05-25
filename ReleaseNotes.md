@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * In the JavaMelody Grails plugin, migrate the plugin to Grails 3.x and upload it to Bintray ([grails PR 33](https://github.com/javamelody/grails-melody-plugin/pull/33), thanks to _Sergio Michels_). The plugin is available in Bintray [here](https://bintray.com/grails/plugins?filterByPkgName=grails-melody-plugin).
+  * [Sergio Michels](https://github.com/sergiomichels) is now committer in the [JavaMelody Grails plugin](https://github.com/javamelody/grails-melody-plugin).
   * In the [Liferay plugin](LiferayPlugin), fix compatibility [issue 5](https://github.com/javamelody/liferay-javamelody/issues/5): Javamelody breaks web content edition, since Liferay 6.2 CE GA5 and EE sp13 (fixed in plugin [v1.59.2](https://github.com/javamelody/liferay-javamelody/releases/download/1.59.2/liferay-javamelody-hook-1.59.2.war))
   * In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), fix [JENKINS-34794](https://issues.jenkins-ci.org/browse/JENKINS-34794), Jenkins sometimes doesn't start because of transient NPE (thanks to _fbelzunc_)
   * Limit error messages to 1000 characters and error stack-traces to 50000 characters, to avoid high memory consumption when log messages are very long ([PR 550](../pull/550), thanks to _Zdenek Henek_)
