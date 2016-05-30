@@ -98,10 +98,13 @@ Known [issues](https://github.com/javamelody/sonar-javamelody/issues): There is 
 
 ### Grails Plugin ###
 
-If you want to monitor an application developed with [Grails](http://www.grails.org), you can install JavaMelody in just one command with a Grails plugin: [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody).
+If you want to monitor an application developed with [Grails](http://www.grails.org), you can install JavaMelody with just a dependency: [JavaMelody Grails plugin](http://www.grails.org/plugin/grails-melody).
 
-`grails install-plugin grails-melody`
-
+```
+dependencies {
+    compile 'org.grails.plugins:grails-melody-plugin:1.59.0'
+}
+```
 
 ## JavaMelody Setup ##
 
