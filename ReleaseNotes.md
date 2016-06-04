@@ -1,6 +1,12 @@
 ### Next release (master) ###
 
   * In the JavaMelody Grails plugin, migrate the plugin to Grails 3.x and upload it to Bintray ([grails PR 33](https://github.com/javamelody/grails-melody-plugin/pull/33), thanks to _Sergio Michels_). The plugin is available in Bintray [here](https://bintray.com/grails/plugins?filterByPkgName=grails-melody-plugin).
+  * Documentation for the JavaMelody Grails plugin is updated and moved at http://www.grails.org/plugins.html#plugin/grails-melody-plugin. For v1.59, you can install the plugin in Grails 3, with just a dependency:
+```groovy
+dependencies {
+    runtime 'org.grails.plugins:grails-melody-plugin:1.59.0'
+}
+```
   * [Sergio Michels](https://github.com/sergiomichels) is now committer in the [JavaMelody Grails plugin](https://github.com/javamelody/grails-melody-plugin).
   * In the [Liferay plugin](LiferayPlugin), fix compatibility [issue 5](https://github.com/javamelody/liferay-javamelody/issues/5): Javamelody breaks web content edition, since Liferay 6.2 CE GA5 and EE sp13 (fixed in plugin [v1.59.2](https://github.com/javamelody/liferay-javamelody/releases/download/1.59.2/liferay-javamelody-hook-1.59.2.war))
   * In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), fix [JENKINS-34794](https://issues.jenkins-ci.org/browse/JENKINS-34794), Jenkins sometimes doesn't start because of transient NPE (thanks to _fbelzunc_)
