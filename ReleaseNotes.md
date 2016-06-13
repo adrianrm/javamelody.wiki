@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+  * 
+
+### 1.60.0 ###
+
   * Fix XSS in graph page ([PR 555](../pull/555), thanks to _Tim Helmstedt_)
   * In the JavaMelody Grails plugin, migrate the plugin to Grails 3.x and upload it to Bintray ([grails PR 33](https://github.com/javamelody/grails-melody-plugin/pull/33), thanks to _Sergio Michels_). The plugin is available in Bintray [here](https://bintray.com/grails/plugins?filterByPkgName=grails-melody-plugin).
   * Documentation for the JavaMelody Grails plugin is updated and moved at http://www.grails.org/plugins.html#plugin/grails-melody-plugin. For v1.59, you can install the plugin in Grails 3, with just a dependency:
