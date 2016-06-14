@@ -114,7 +114,7 @@ This is an internal reminder of the steps of the release process.
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies)
   * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
-    * increment javamelody-core version in grails-app/conf/BuildConfig.groovy
+    * increment javamelody-core version in grails-app/conf/application.yml
     * increment plugin version in GrailsMelodyGrailsPlugin.groovy
     * edit user / password in .grails\settings.groovy
     * grails clean && grails compile && grails publish-plugin
