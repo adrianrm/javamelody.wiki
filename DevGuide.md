@@ -93,12 +93,12 @@ This is an internal reminder of the steps of the release process.
     * https://oss.sonatype.org/ : log in, close and release
   * **jenkins plugin** (https://github.com/jenkinsci/monitoring-plugin)
     * increment javamelody-core version in pom.xml
-    * ~~mvn release:prepare release:perform~~
     * ~~mvn versions:set -DnewVersion=1.xx.0 -DgenerateBackupPoms=false~~
     * ~~mvn clean deploy~~
     * ~~mvn versions:set -DnewVersion=1.xy.0-SNAPSHOT -DgenerateBackupPoms=false~~
-    * mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare
-    * mvn org.apache.maven.plugins:maven-release-plugin:2.5:perform
+    * ~~mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare~~
+    * ~~mvn org.apache.maven.plugins:maven-release-plugin:2.5:perform~~
+    * mvn release:prepare release:perform
     * edit release notes for version: https://wiki.jenkins-ci.org/display/JENKINS/Monitoring
   * **jira / confluence / bamboo plugin**
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
