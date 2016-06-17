@@ -9,7 +9,7 @@
   * Documentation for the JavaMelody Grails plugin is updated and moved at http://www.grails.org/plugins.html#plugin/grails-melody-plugin. For v1.59, you can install the plugin in Grails 3, with just a dependency:
 ```groovy
 dependencies {
-    runtime 'org.grails.plugins:grails-melody-plugin:1.59.0'
+    runtime 'org.grails.plugins:grails-melody-plugin:1.60.0'
 }
 ```
   * [Sergio Michels](https://github.com/sergiomichels) is now committer in the [JavaMelody Grails plugin](https://github.com/javamelody/grails-melody-plugin).
