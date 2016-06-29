@@ -20,8 +20,9 @@ If you have never used PayPal before, then the site will ask you about your cred
 ### Donators ###
 
 
-| Khodyrev Ivan | $10 USD |
+| Karen Gharibyan | $10 USD |
 |:-----------|:----------|
+| Khodyrev Ivan | $10 USD |
 | Michael Eberhart | $10 USD |
 | Olivia Rae Foundation | $50 USD |
 | Effectiva Solutions, s.r.o. | $40 USD |
