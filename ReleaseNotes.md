@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  * In the JavaMelody Grails plugin, fix to remove views that cause collision with other plugins/app. ([grails PR 36](https://github.com/javamelody/grails-melody-plugin/pull/36), thanks to _Christian Oestreich_)
+  * In the JavaMelody Grails plugin, fix to remove views that cause collision with other plugins/app. ([grails PR 36](https://github.com/javamelody/grails-melody-plugin/pull/36), thanks to _Christian Oestreich_, fixed in v1.60.1)
 
 ### 1.60.0 ###
 
