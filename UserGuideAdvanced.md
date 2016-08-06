@@ -504,7 +504,7 @@ If you want to monitor a spring-boot application:
 
   * Add [JavaMelody dependency](UserGuide#dependencies) in you application.
   * Then, copy this example of [JavaMelodyConfiguration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
-  * Spring Services and Controllers are automatically monitored according that configuration. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
+  * Spring Services and Controllers are automatically monitored according to that configuration. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
   * If you want, configure other settings from User's guide such as adding [PDF reports](UserGuide#4-pdf-report-generation) with [iText 2.1.7 dependency](UserGuide#dependencies).
   * That's it!
 
