@@ -18,6 +18,7 @@ For standard documentation, see the [User's guide](UserGuide)
     * [6. If reverse proxy](#6-if-reverse-proxy)
   * [Business facades (without EJB3 and without Spring and without Guice)](#business-facades-without-ejb3-and-without-spring-and-without-guice)
   * [Enable Hotspots detection](#enable-hotspots-detection)
+  * [MongoDB monitoring](#mongodb-monitoring)
   * [JPA monitoring](#jpa-monitoring)
   * [Alternative for monitoring of sql requests](#alternative-for-monitoring-of-sql-requests)
   * [Monitoring of sql requests and of jdbc connections in GlassFish v3+](#monitoring-of-sql-requests-and-of-jdbc-connections-in-glassfish-v3)
@@ -321,6 +322,19 @@ Three parameters can be defined in web.xml, in context or in system properties l
   * "sampling-seconds" to enable the hotspots sampling and to define its period. A period of 10 seconds can be recommended to have the lowest overhead, but then a few hours may be needed to have significant results for a webapp under real use. If you don't mind having a bit more overhead or want a result faster in test, you can use a value of 1 or 0.1 in second for this parameter.
   * "sampling-excluded-packages" to change the list of the excluded packages ("java,sun,com.sun,javax,org.apache,org.hibernate,oracle,org.postgresql,org.eclipse" by default)
   * or "sampling-included-packages" for a white list of included package
+
+## MongoDB monitoring ##
+If you use MongoDB V3, you can monitor calls to MongoDB collections (_since v1.61_).
+
+To enable the MongoDB monitoring, after getting your database in your code
+
+``` Database database = mongoClient.getDatabase("test") ```
+
+add the following code:
+
+```database = net.bull.javamelody.MongoWrapper.createDatabaseProxy(database)```
+
+Then calls to MongoDB will be displayed in the "Services statistics", like "mycollection.find" for example.
 
 ## JPA monitoring ##
 Inspired by [Apache Sirona](http://sirona.incubator.apache.org/)
