@@ -94,7 +94,9 @@ You can browse the monitoring page at `http://<host>:<port>/monitoring`
 
 For example, if the server is local: `http://localhost:9000/monitoring`
 
-Known [issues](https://github.com/javamelody/sonar-javamelody/issues): There is currently no authentication to secure the access to the monitoring page. The SQL requests are not monitored. And pull requests are welcome.
+If you want to add authentication on this page, you can add a system property `-Djavamelody.authorized-users=user1:pwd1` and restart Sonar.
+
+Known [issues](https://github.com/javamelody/sonar-javamelody/issues): The authentication is currently not linked to Sonar authentication. The SQL requests are not monitored. And pull requests are welcome.
 
 ### Grails Plugin ###
 
