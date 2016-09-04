@@ -1,5 +1,6 @@
 ### Next release (master) ###
   * fix [XSS](http://en.wikipedia.org/wiki/Cross-site_scripting) (reported by _Dallas Kaman, Praetorian Group_)
+  * fix the JavaMelodyConfiguration example for spring-boot ([bdd8353](../commit/bdd8353d779b6f167b165eb6c025fd74c933b7ad))
   * In the JavaMelody Grails plugin, fix to remove views that cause collision with other plugins/app. ([grails PR 36](https://github.com/javamelody/grails-melody-plugin/pull/36), thanks to _Christian Oestreich_, fixed in v1.60.1)
   * added: monitoring **MongoDB** queries. See the [documentation](UserGuideAdvanced#mongodb-monitoring).
   * added: in the [Spring Boot configuration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) example, automatic monitoring of Spring services and controllers, without having to use the ```@MonitoredWithSpring``` annotation.
