@@ -1,9 +1,10 @@
 ### Next release (master) ###
   * fix [XSS](http://en.wikipedia.org/wiki/Cross-site_scripting) (reported by _Dallas Kaman, Praetorian Group_)
-  * fix the JavaMelodyConfiguration example for spring-boot ([getDefaultAdvisorAutoProxyCreator](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java#L58))
   * In the JavaMelody Grails plugin, fix to remove views that cause collision with other plugins/app. ([grails PR 36](https://github.com/javamelody/grails-melody-plugin/pull/36), thanks to _Christian Oestreich_, fixed in v1.60.1)
   * added: monitoring **MongoDB** queries. See the [documentation](UserGuideAdvanced#mongodb-monitoring).
   * added: in the [Spring Boot configuration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) example, automatic monitoring of Spring services and controllers, without having to use the ```@MonitoredWithSpring``` annotation.
+  * added jpa-naming-strategy parameter to allow customization of request names displayed in JPA statistics. (based on [PR 567](../pull/567), thanks to _Christoph Linder_). But still waiting Hibernate to [implement CriteriaQueryImpl.toString()](https://hibernate.atlassian.net/browse/HHH-10980).
+  * upgraded jpa api to 2.1.
 
 ### 1.60.0 ###
 
