@@ -1,7 +1,7 @@
 ### Installation ###
 
 To monitor a [Alfresco](https://www.alfresco.com/) server v5.1 or later, you can install a [Alfresco javamelody add-on](https://github.com/javamelody/alfresco-javamelody):
-  * Download the latest Alfresco amp file from [releases](https://github.com/javamelody/alfresco-javamelody/releases). The amp file needs to be installed into the Alfresco Repository webapp using the Alfresco Module Management Tool:
+  * Download the latest Alfresco amp file from [releases](https://github.com/javamelody/alfresco-javamelody/releases). The amp file needs to be installed into the Alfresco Repository webapp using the Alfresco Module Management Tool (MMT):
   * Shut down your Alfresco server.
   * Move or copy the amp file to the `amps` directory in your Alfresco installation.
 
@@ -15,7 +15,7 @@ To monitor a [Alfresco](https://www.alfresco.com/) server v5.1 or later, you can
 
     For Linux, enter the command: `bin/apply_amps.sh`
 
-  * Alternatively, to install individual AMP files, use MMT:
+  * Alternatively, to install individual AMP files, use MMT directly:
 
     For Windows:
         `java -jar alfresco-mmt.jar install c:\Alfresco\bin\amps\alfresco-javamelody-addon.amp c:\Alfresco\tomcat\webapps\alfresco.war`
@@ -27,9 +27,9 @@ To monitor a [Alfresco](https://www.alfresco.com/) server v5.1 or later, you can
 
     Remove your existing expanded Alfresco web application directory to allow updates to be picked up when the server restarts.
 
-        (Windows) `c:\Alfresco\tomcat\webapps\alfresco`
+    (Windows) `c:\Alfresco\tomcat\webapps\alfresco`
 
-        (Linux) `/opt/alfresco/tomcat/webapps/alfresco`
+    (Linux) `/opt/alfresco/tomcat/webapps/alfresco`
 
   * Restart your Alfresco server.
 
