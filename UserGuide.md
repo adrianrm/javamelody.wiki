@@ -7,6 +7,7 @@
     * [Jenkins Plugin](#jenkins-plugin)
     * [Atlassian JIRA, Confluence and Bamboo Plugin](#atlassian-jira-confluence-and-bamboo-plugin)
     * [Liferay Plugin](#liferay-plugin)
+    * [Alfresco Plugin](#alfresco-plugin)
     * [Sonar Plugin](#sonar-plugin)
     * [Grails Plugin](#grails-plugin)
   * [JavaMelody Setup](#javamelody-setup)
@@ -64,7 +65,7 @@ Some discussions on the monitoring [overhead in production](Overhead) were archi
 
 ## JavaMelody Plugins ##
 
-To monitor a Jenkins, JIRA, Confluence, Bamboo or Liferay server or a Grails application, all you need to do is install a plugin specifically made for that.
+To monitor a Jenkins, JIRA, Confluence, Bamboo, Liferay, Alfresco or Sonar server or a Grails application, all you need to do is install a plugin specifically made for that.
 
 ### Jenkins Plugin ###
 
@@ -82,6 +83,10 @@ If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/),
 ### Liferay Plugin ###
 
 To monitor a [Liferay](http://www.liferay.com) server v6.1 or later, including SQL requests, you can install a [Liferay plugin](LiferayPlugin) in just a minute.
+
+### Alfresco Plugin ###
+
+To monitor a [Alfresco](http://www.alfresco.com) server v5.1 or later, including SQL requests, you can install a [Alfresco plugin](AlfrescoPlugin).
 
 ### Sonar Plugin ###
 
