@@ -63,6 +63,7 @@ The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan
 * [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) : The manager of sources for the Jenkins Monitoring plugin is git at https://github.com/jenkinsci/monitoring-plugin. Use maven commands "mvn hpi:run" or "mvn package" like for all [Jenkins plugins](http://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial).
 * [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/javamelody/grails-melody-plugin (previously Subversion at http://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/)
 * [Liferay plugin](UserGuide#liferay-plugin) : The manager of sources for the JavaMelody plugin for Liferay is git at https://github.com/javamelody/liferay-javamelody
+* [Alfresco plugin](UserGuide#alfresco-plugin) : The manager of sources for the JavaMelody plugin for Alfresco is git at https://github.com/javamelody/alfresco-javamelody
 * [Sonar plugin](UserGuide#sonar-plugin) : The manager of sources for the JavaMelody plugin for Sonar is git at https://github.com/javamelody/sonar-javamelody
 * [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/javamelody/grails-melody-plugin
 
@@ -111,6 +112,10 @@ This is an internal reminder of the steps of the release process.
     * increment javamelody-core version and project's version in https://github.com/javamelody/liferay-javamelody/blob/master/pom.xml
     * mvn clean package to package the jar file in the target directory
     * create [release](https://github.com/javamelody/liferay-javamelody/releases) and attach the jar file
+  * **alfresco plugin**
+    * increment javamelody-core version and project's version in https://github.com/javamelody/alfresco-javamelody/blob/master/pom.xml
+    * mvn clean package to package the amp file in the target directory
+    * create [release](https://github.com/javamelody/alfresco-javamelody/releases) and attach the amp file
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies)
   * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
