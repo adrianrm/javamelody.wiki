@@ -9,7 +9,7 @@
   * added: in the [Spring Boot configuration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) example, automatic monitoring of Spring services and controllers, without having to use the ```@MonitoredWithSpring``` annotation.
   * added jpa-naming-strategy parameter to allow customization of request names displayed in JPA statistics. (based on [PR 567](../pull/567), thanks to _Christoph Linder_). But still waiting Hibernate to [implement CriteriaQueryImpl.toString()](https://hibernate.atlassian.net/browse/HHH-10980).
   * upgraded jpa api to 2.1.
-  * New [javamelody plugin](https://github.com/javamelody/alfresco-javamelody) to monitor a [Alfresco](http://www.alfresco.com/) server. Documentation is [here](UserGuide#alfresco-plugin)
+  * New [javamelody plugin](https://github.com/javamelody/alfresco-javamelody) to monitor a [Alfresco](http://www.alfresco.com/) server. Documentation is [here](AlfrescoPlugin)
 
 ### 1.60.0 ###
 
