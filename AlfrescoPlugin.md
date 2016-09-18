@@ -35,7 +35,7 @@ To monitor a [Alfresco](https://www.alfresco.com/) server v5.1 or later, you can
 
 That's it!
 
-You can browse the monitoring page at `http://<host>:<port>/monitoring`. For example, if the server is local: `http://localhost:8080/alfresco/monitoring`
+You can browse the monitoring page at `http://<host>:<port>/alfresco/monitoring`. For example, if the server is local: `http://localhost:8080/alfresco/monitoring`
 
 ### Security ###
 
