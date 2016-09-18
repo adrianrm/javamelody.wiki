@@ -39,7 +39,7 @@ You can browse the monitoring page at `http://<host>:<port>/alfresco/monitoring`
 
 ### Security ###
 
-If you want to add *authentication* on the monitoring page, you can add "javamelody.authorized-users" system property (in ```$TOMCAT_HOME/bin/setenv.sh``` or in ```$TOMCAT_HOME/conf/catalina.properties```) and restart Alfresco. For example:
+If you want to add **authentication** on the monitoring page, you can add "javamelody.authorized-users" system property (in ```$TOMCAT_HOME/bin/setenv.sh``` or in ```$TOMCAT_HOME/conf/catalina.properties```) and restart Alfresco. For example:
 
 ```
 	... -Djavamelody.authorized-users=user1:pwd1
