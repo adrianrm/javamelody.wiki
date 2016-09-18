@@ -1,7 +1,7 @@
 ### Installation ###
 
 To monitor a [Alfresco](https://www.alfresco.com/) server v5.1 or later, you can install a [Alfresco javamelody add-on](https://github.com/javamelody/alfresco-javamelody):
-  * Download the latest Alfresco add-on file from [releases](https://github.com/javamelody/alfresco-javamelody/releases). The amp file needs to be installed into the Alfresco Repository webapp using the Alfresco Module Management Tool:
+  * Download the latest Alfresco amp file from [releases](https://github.com/javamelody/alfresco-javamelody/releases). The amp file needs to be installed into the Alfresco Repository webapp using the Alfresco Module Management Tool:
   * Shut down your Alfresco server.
   * Move or copy the amp file to the `amps` directory in your Alfresco installation.
         (Windows) `c:\Alfresco\amps`
