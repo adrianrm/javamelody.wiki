@@ -47,7 +47,7 @@ If you want to add **authentication** on the monitoring page, you can add "javam
 
 ### Storage directory ###
 
-The data files will be stored by default in ```$TOMCAT_HOME/temp/javamelody/```. If you want to use another **storage directory**, add a "javamelody.storage-directory" system property (in ```$TOMCAT_HOME/bin/setenv.sh``` or in ```$TOMCAT_HOME/conf/catalina.properties```). For example:
+The data files will be stored by default in ```$ALFRESCO_HOME/alf_data/javamelody```. If you want to use another **storage directory**, add a "javamelody.storage-directory" system property (in ```$TOMCAT_HOME/bin/setenv.sh``` or in ```$TOMCAT_HOME/conf/catalina.properties```). For example:
 
 ```
 	... -Djavamelody.storage-directory=/my/path
