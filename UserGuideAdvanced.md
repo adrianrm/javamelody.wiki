@@ -687,7 +687,7 @@ For example, add the following, before the monitoring filter, in the web.xml fil
 </filter-mapping>
 ```
 
-Then add files "customMonitoring.css" and "static/bullets/red.png" at the root of the web content in your webapp.
+Then add your files "customMonitoring.css" and "static/bullets/red.png" at the root of the web content in your webapp.
 You can replace every web resource in this directory and its sub-directories: "[src/main/resources/net/bull/javamelody/resource](../tree/master/javamelody-core/src/main/resources/net/bull/javamelody/resource)".
 
 This configuration is for a monitored webapp. For the optional collector server, see [issue 414](../issues/414) instead.
