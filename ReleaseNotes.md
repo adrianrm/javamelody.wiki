@@ -1,5 +1,8 @@
 ### Next release (master) ###
-  *
+
+### 1.62.0 ###
+
+  * fix [XSS](http://en.wikipedia.org/wiki/Cross-site_scripting) (reported by _Omar El Mandour_)
 
 ### 1.61.0 ###
 
