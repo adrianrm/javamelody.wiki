@@ -4,6 +4,7 @@
 ### 1.62.0 ###
 
   * fix [XSS](http://en.wikipedia.org/wiki/Cross-site_scripting) (reported by _Omar El Mandour_)
+  * In the JavaMelody Grails plugin, fix interception when method is a closure ([grails PR 37](https://github.com/javamelody/grails-melody-plugin/pull/37), thanks to _Alessandro Gastaldi_ and _Sébastien Martin_)
 
 ### 1.61.0 ###
 
