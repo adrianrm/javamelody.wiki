@@ -1,5 +1,6 @@
 ### Next release (master) ###
-  *
+
+  * Sonar 6.1 is known to be incompatible with the [Sonar plugin](UserGuide#sonar-plugin). There is [PR 1305](https://github.com/SonarSource/sonarqube/pull/1305) in Sonar to fix this issue.
 
 ### 1.62.0 ###
 
