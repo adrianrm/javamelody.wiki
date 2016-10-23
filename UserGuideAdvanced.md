@@ -341,7 +341,7 @@ Inspired by [Apache Sirona](http://sirona.incubator.apache.org/)
 
 If you use JPA with a persistence.xml file, you can monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) (_since v1.50_).
 
-To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file. For example:
+To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.0"
