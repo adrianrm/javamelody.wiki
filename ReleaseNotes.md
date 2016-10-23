@@ -1,6 +1,8 @@
 ### Next release (master) ###
 
   * Sonar v6.1 released on October 13, 2016 is known to be incompatible with the [Sonar plugin](UserGuide#sonar-plugin). There is [PR 1305](https://github.com/SonarSource/sonarqube/pull/1305) (merged) in Sonar to fix this issue.
+  * When using JPA Criteria API with Hibernate or EclipseLink, fix JPA requests names like `CriteriaQueryImpl@3b0cc2d` ([e60df91](../commit/e60df915229ca0d8d24fe16b1eb81a379f840e4e), with help from _Christoph Linder_ who is at the origin of this change and [this page](https://antoniogoncalves.org/2012/05/24/how-to-get-the-jpqlsql-string-from-a-criteriaquery-in-jpa/) from _Antonio Goncalves_). For example, when using Hibernate, it will display JPQL instead, but still waiting Hibernate to [implement CriteriaQueryImpl.toString()](https://hibernate.atlassian.net/browse/HHH-10980).
+  * Refactored JPA code to make it more clear (thanks to _Christoph Linder_)
 
 ### 1.62.0 ###
 
@@ -13,7 +15,7 @@
   * In the JavaMelody Grails plugin, fix to remove views that cause collision with other plugins/app. ([grails PR 36](https://github.com/javamelody/grails-melody-plugin/pull/36), thanks to _Christian Oestreich_, fixed in v1.60.1)
   * added: monitoring **MongoDB** queries. See the [documentation](UserGuideAdvanced#mongodb-monitoring).
   * added: in the [Spring Boot configuration](../blob/master/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) example, automatic monitoring of Spring services and controllers, without having to use the ```@MonitoredWithSpring``` annotation.
-  * added jpa-naming-strategy parameter to allow customization of request names displayed in JPA statistics. (based on [PR 567](../pull/567), thanks to _Christoph Linder_). But still waiting Hibernate to [implement CriteriaQueryImpl.toString()](https://hibernate.atlassian.net/browse/HHH-10980).
+  * ~~added jpa-naming-strategy parameter to allow customization of request names displayed in JPA statistics. (based on [PR 567](../pull/567), thanks to _Christoph Linder_). But still waiting Hibernate to [implement CriteriaQueryImpl.toString()](https://hibernate.atlassian.net/browse/HHH-10980).~~
   * upgraded jpa api to 2.1.
   * New [javamelody plugin](https://github.com/javamelody/alfresco-javamelody) to monitor a [Alfresco](http://www.alfresco.com/) server. Documentation is [here](AlfrescoPlugin)
 
