@@ -510,6 +510,14 @@ If you want to monitor a spring-boot application:
 
 When running you spring-boot application, open http://localhost:8080/monitoring to browse the monitoring reports.
 
+If your application can't start because of auto-proxy issues, add the following dependency in your pom.xml:
+```xml
+<dependency>
+  <groupId>org.aspectj</groupId>
+  <artifactId>aspectjweaver</artifactId>
+</dependency> 
+```
+
 ## Debugging logs ##
 
 The debugging logs, such as javamelody initialization, are displayed at the bottom of the html report.
