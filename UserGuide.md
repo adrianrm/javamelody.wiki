@@ -56,7 +56,7 @@ like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jonas 4+, Jetty 6+, WebLogic 9+
   * Required dependency: [JRobin v1.5.9](http://search.maven.org/remotecontent?filepath=org/jrobin/jrobin/1.5.9/jrobin-1.5.9.jar) (LGPL) for evolution charts
   * Optional dependencies: [iText v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.jar) ([MPL or LGPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom)) for reports in pdf format in addition to html.
   * Languages: English, French, German, Portuguese and Chinese
-  * [Online help](../master/javamelody-core/src/site/resources/Online_help_of_the_monitoring.pdf)
+  * [Online help](../blob/master/javamelody-core/src/site/resources/Online_help_of_the_monitoring.pdf)
   * [Roots conference slides by David Karlsen](http://www.slideshare.net/djkarlsen/significance-of-metrics)
 
 ## Overhead ##
@@ -459,7 +459,7 @@ to monitor execution of all methods of Spring beans, for example the methods of 
 **Step 1:** Add the jar dependency spring-aop to your project (in pom.xml if maven).
 
 **Step 2:** Make sure the Spring configuration file (`net/bull/javamelody/monitoring-spring.xml`,
-[included](../master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) in the provided jar) is loaded as one of the first configuration files.
+[included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) in the provided jar) is loaded as one of the first configuration files.
 
 For example, if you use the `org.springframework.web.context.ContextLoaderListener` in your
 `web.xml` the `contextConfigLocation` context parameter will look something like this:
@@ -570,7 +570,7 @@ of Spring AOP advises to use JDK dynamic proxies and not CGLIB, which should pos
 
 Sometimes proxies can't work is some circumstances, for example if you don't use interfaces.
 In this case, it is possible to use AspectJ with the following context file:
-`net/bull/javamelody/monitoring-spring-aspectj.xml`, [included](../master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
+`net/bull/javamelody/monitoring-spring-aspectj.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
 `net/bull/javamelody/monitoring-spring.xml`.
 
 You can then use the @MonitoredWithSpring annotation as said above,
