@@ -4,6 +4,7 @@
   * Sonar v6.1 released on October 13, 2016 is known to be incompatible with the [Sonar plugin](UserGuide#sonar-plugin). There is [PR 1305](https://github.com/SonarSource/sonarqube/pull/1305) (merged) in Sonar to fix this issue.
   * When using JPA Criteria API with Hibernate or EclipseLink, fix JPA requests names like `CriteriaQueryImpl@3b0cc2d` ([e60df91](../commit/e60df915229ca0d8d24fe16b1eb81a379f840e4e), with help from _Christoph Linder_ who is at the origin of this change and [this page](https://antoniogoncalves.org/2012/05/24/how-to-get-the-jpqlsql-string-from-a-criteriaquery-in-jpa/) from _Antonio Goncalves_). For example, when using Hibernate, it will display JPQL instead, but still waiting Hibernate to [implement CriteriaQueryImpl.toString()](https://hibernate.atlassian.net/browse/HHH-10980).
   * Refactored JPA code to make it more clear (thanks to _Christoph Linder_).
+  * fix [issue 592](../issues/592): some file handles may be left open when having frequent undeploy / redeploy.
   * fix [issue 594](../issues/594): StringIndexOutOfBoundsException in the reports when using Paraya server.
 
 ### 1.62.0 ###
