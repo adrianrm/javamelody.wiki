@@ -6,6 +6,7 @@
   * Refactored JPA code to make it more clear (thanks to _Christoph Linder_).
   * fix [issue 592](../issues/592): some file handles may be left open when having frequent undeploy / redeploy.
   * fix [issue 594](../issues/594) and [issue 596](../issues/596): StringIndexOutOfBoundsException in the reports and jdbc datasource not monitored, when using Paraya server (thanks to _Thomas Kernstock_).
+  * added: configuration to be able to use forward instead of include in CustomResourceFilter ([PR 599](../pull/599) thanks to _James Pether Sörling_ for [issue 597](../issues/597) using Vaadin).
 
 ### 1.62.0 ###
 
