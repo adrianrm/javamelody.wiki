@@ -19,8 +19,10 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### Donators ###
 
-| Ken Uemura | $10 USD |
+
+| Pablo Pisano | €2 EUR |
 |:-----------|:----------|
+| Ken Uemura | $10 USD |
 | Karen Gharibyan | $10 USD |
 | Khodyrev Ivan | $10 USD |
 | Michael Eberhart | $10 USD |
