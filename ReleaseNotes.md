@@ -8,6 +8,9 @@
   * fix [issue 594](../issues/594) and [issue 596](../issues/596): StringIndexOutOfBoundsException in the reports and jdbc datasource not monitored, when using Paraya server (thanks to _Thomas Kernstock_).
   * added: `/* BATCH */` prefix in batch sql requests to discern that in this case 1 hit is for a whole batch ([44bc752](../commit/44bc7527355f737fb2da55a102eef6e589fab43a)). 
   * added: configuration to be able to use forward instead of include in CustomResourceFilter ([PR 599](../pull/599) thanks to _James Pether Sörling_ for [issue 597](../issues/597) using Vaadin).
+  * added: check for updated version of javamelody. If a new version is available, a message is now displayed at the top of the report to notify about the new version. For that javamelody pings the server javamelody.org. And to better understand javamelody users, anonymous data such as java version and OS is sent to that server at the same time. An example of the data sent is: `{uniqueId="3d117c04b914c78ddbaf14818c404c8e88c6e56f", serverInfo="Apache Tomcat/8.5.9", javamelodyVersion="1.63.0", applicationType="Classic", javaVersion="Java(TM) SE Runtime Environment, 1.8.0_111-b14", jvmVersion="Java HotSpot(TM) 64-Bit Server VM, 25.111-b14, mixed mode", maxMemory="1024", availableProcessors="4", os="Windows 7, Service Pack 1, amd64/64", databases="", countersUsed="http|sql|error|log", parametersUsed="log", featuresUsed="pdf", locale="fr_FR", usersMean=1, collectorApplications=-1}`.
+  * Usage stats based on the anonymous data will be publicly available at http://javamelody.org/usage/stats for applications using JavaMelody v1.63 or later and able to contact the server.
+  * You may disable that update check with the javamelody parameter `update-check-disabled=true` in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters).
 
 ### 1.62.0 ###
 
