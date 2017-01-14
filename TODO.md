@@ -70,10 +70,11 @@ And
   1. ~~In JIRA/Confluence/Jenkins/Liferay for example, the user of the monitoring reports is often authenticated and has some http session: so a "Logout" action could be added in the menu on the right of the main report.~~ (done for 1.52)
   1. ~~In Jenkins, add the possibility to call "System actions" for each slave individually [JENKINS-20935](https://issues.jenkins-ci.org/browse/JENKINS-20935)~~ (done for 1.49)
   1. Heap and PermGen objects explorer using JDI. See links [1](https://github.com/puneetlakhina/javautils/blob/master/src/com/blogspot/sahyog/PrintStringTable.java) and [2](http://stackoverflow.com/questions/2842982/how-to-analyze-permgen-contents) for example (D. Hartford)
-  1. In the monitored servers, report anonymous data to a central server. This would need to show openly that only anonymous data is collected (java version, os, #cores, heap size...) and that it can be disabled. This would enable several interesting things:
-    * Know after all how many active installs there are
-    * Report anonymous open-data about users (% of melody versions, % of java versions...)
+  1. ~~In the monitored servers, report anonymous data to a central server. This would need to show openly that only anonymous data is collected (java version, os, #cores, heap size...) and that it can be disabled. This would enable several interesting things:~~
+    * ~~Know after all how many active installs there are~~
+    * ~~Report anonymous open-data about users (% of melody versions, % of java versions...)~~
     * Social gaming between willing users, with experience gained over time, fan badges and heroes sets of powerful weapons and shields to share their experiences, bonus points when more than 1000 sql hits per http request, etc
+    * (done for 1.63, except social gaming)
   1. Maven:
     1. ~~Why **maven** waits forever to build in Eclipse when I have forgotten to change the proxy in my settings.xml between my work day and my work night ? and why can't I cancel the waiting build ?~~ (I don't have to use a proxy at the moment)
     1. ~~And why some maven plugins are sometimes years late?~~ (obsolete, olamy took care of this)
