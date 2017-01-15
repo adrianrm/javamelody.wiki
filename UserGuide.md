@@ -58,6 +58,7 @@ like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jonas 4+, Jetty 6+, WebLogic 9+
   * Languages: English, French, German, Portuguese and Chinese
   * [Online help](../blob/master/javamelody-core/src/site/resources/Online_help_of_the_monitoring.pdf)
   * [Roots conference slides by David Karlsen](http://www.slideshare.net/djkarlsen/significance-of-metrics)
+  * See the [online demo](Demo)
 
 ## Overhead ##
 
