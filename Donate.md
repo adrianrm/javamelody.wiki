@@ -20,28 +20,33 @@ If you have never used PayPal before, then the site will ask you about your cred
 ### Donators ###
 
 
-| Pablo Pisano | €2 EUR |
+| **2016**| |
 |:-----------|:----------|
+| Pablo Pisano | €2 EUR |
 | Ken Uemura | $10 USD |
 | Karen Gharibyan | $10 USD |
 | Khodyrev Ivan | $10 USD |
 | Michael Eberhart | $10 USD |
 | Olivia Rae Foundation | $50 USD |
+| **2015**|
 | Effectiva Solutions, s.r.o. | $40 USD |
 | Antoni Baranski | $25 USD |
 | Igor Stepanov | $10 USD |
 | Artur Wala | €10 EUR |
 | Tex Albuja | $10 USD |
+| **2014**|
 | Niklas Konstenius | $20 USD |
 | Jochen Schneider Kartographie & Software | €20 EUR |
 | Anonymous  | $5 USD |
 | Anonymous  | $25 USD |
 | David Wubshet | $10 USD |
+| **2013**|
 | Anders Båtstrand | €50 EUR |
 | MSI Corporation ([msicorp.ca](http://msicorp.ca/)) | $200 USD |
 | Anonymous  | €5 EUR |
 | Anonymous  | $1 USD |
 | Anonymous  | €20 EUR |
+| **2012**|
 | Hitendra Verma | $5 USD |
 | Anonymous  | $10 USD |
 | Anonymous  | $2 USD |
