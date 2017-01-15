@@ -38,6 +38,8 @@ It also includes statistics on http errors, on warnings and errors in logs, on d
 
 An optional and independent collect server may be used if necessary to unload the application of storage management, and of report generation and to centralize the data of clustered applications or of several applications.
 
+See the [online demo](Demo).
+
 Read the [User's guide](UserGuide) to install JavaMelody.
 
 JavaMelody users' group is at http://groups.google.com/group/javamelody (email: javamelody@googlegroups.com).
