@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  * &nbsp;
+  * added: new javamelody parameter `application-name` to override the default one based on the context path of the webapp and on the hostname. Using this parameter will change the default storage directory path. ([PR 604](../pull/604) thanks to _kai-modrzok_)
 
 ### 1.63.0 ###
 
