@@ -398,7 +398,7 @@ If you use a JDBC DataSource from JNDI with GlassFish v3 or more, the SQL reques
 To monitor them, it is needed to do the following, for each JDBC DataSource:
   * It is supposed that the DataSource is for example currently named "jdbc/MyDataSource" in GlassFish
   * Download [javamelody-objectfactory.jar](../releases/download/javamelody-core-1.49.0/javamelody-objectfactory.jar) and copy this file in the lib directory of your GlassFish server
-  * In the GlassFish admin console, rename your JDBC Resource (DataSource) from "jdbc/MyDataSource" to "jdbc/MyDataSource\_uncached" for example
+  * In the GlassFish admin console, rename your JDBC Resource (DataSource) from "jdbc/MyDataSource" to "jdbc/MyDataSource\_uncached" for example, by creating a new identical JDBC Resource then deleting the old one
   * Also in the GlassFish admin console, create a JNDI custom resource like this, without forgetting then "jndi-ref" property:
 
 <a href='resources/images/GlassFish_create-custom-resource.png'><img src='resources/images/GlassFish_create-custom-resource.png' alt='New Custom Resource' width='80%' />
