@@ -23,7 +23,7 @@ And
   1. ~~In the collector server, do not display all the applications at the top if there are more than 10 of them, and display them with a show and collapse link~~. (done)
   1. Cannot remove in the GUI an application from the collector server when the application is no longer using javamelody. When trying to select it, the collector server is showing an error 500 with the message "Data unavailable for the application". (Meanwhile, it is possible to remove the application directly from the applications.properties file in the temp directory.)
   1. Inline drill-down in child requests, for example in the detail of a request
-  1. Add a pdf report of the detail of a request
+  1. ~~Add a pdf report of the detail of a request~~ ([done](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497)) 
   1. Add the 90th or 95th percentile in zoomed graphics, besides the mean (org.jrobin.data.DataProcessor.getPercentile)
   1. ~~Stack-traces: Link to open a popup with the stack-trace (in addition to the tooltip)~~ (canceled, there is an action "Dump threads as text" now)
   1. Monitor ~~incoming or~~ outgoing web-services when using Apache CXF or JavaEE7-JAX-RS2. See [Interceptors](http://cxf.apache.org/docs/interceptors.html) or [this one](http://code.google.com/p/xebia-france/wiki/CxfMonitoring#Spring_configuration) for CXF and [this one](http://www.oracle.com/technetwork/articles/java/jaxrs20-1929352.html) for JAX-RS2 (incoming web-services done with [issue 228](../issues/228))
