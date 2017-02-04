@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-<img src='resources/images/javamelody mbeans.png' alt='mbeans' width='20%' />
+<img src='resources/images/javamelody%20%mbeans.png' alt='mbeans' width='20%' />
 
   * added: pdf report in the detail page of a request. ([28e2474](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497))
   * added: new javamelody parameter `application-name` to override the default one based on the context path of the webapp and on the hostname. Using this parameter will change the default storage directory path. ([PR 604](../pull/604) thanks to _kai-modrzok_)
