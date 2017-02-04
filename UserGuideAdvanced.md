@@ -32,6 +32,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Customizing styles, icons and other resources in the html reports](#customizing-styles-icons-and-other-resources-in-the-html-reports)
   * [Using a servlet to display the monitoring reports](#using-a-servlet-to-display-the-monitoring-reports)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
+  * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
   * [Format of RRD files](#format-of-rrd-files)
   * [Compilation and development](#compilation-and-development)
 
@@ -719,6 +720,20 @@ If for some reason, you want to use a servlet to display the reports, then such 
 ```
 
 You can change the url-pattern above to anything you want, provided that you use the same path in your browser to access the reports.
+
+## Exposing data as JMX MBeans ##
+
+When the javamelody parameter `jmx-expose-enabled` is set to true, then javamelody mbeans are available with aggregated statistics data about requests.
+
+<a href='resources/images/javamelody-mbeans.png'><img src='resources/images/javamelody-mbeans.png' alt='mbeans' width='100%' /></a>
+
+The javamelody mbeans can be read with the [MBeans screen](resources/images/javamelody-mbeans.png) in 'System actions' of the monitoring report (http://localhost:8080/yourwebapp/monitoring?part=mbeans) or using JMX with the JConsole of the JDK. A mbean value can also be read as text using http, for example: 
+
+```
+http://localhost:8080/yourwebapp/monitoring?jmxValue=net.bull.javamelody:type=CounterRequest,context=yourwebapp,name=http.CounterRequestAggregation
+```
+
+You can also get other data, such as last values in the charts, using the [External API](ExternalAPI). For example: `http://localhost:8080/yourwebapp/monitoring?part=lastValue&graph=usedMemory`
 
 ## Report written before last shutdown ##
 
