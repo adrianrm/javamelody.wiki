@@ -4,6 +4,8 @@
   * added: new javamelody parameter `application-name` to override the default one based on the context path of the webapp and on the hostname. Using this parameter will change the default storage directory path. ([PR 604](../pull/604) thanks to _kai-modrzok_)
   * added: if the javamelody parameter `jmx-expose-enabled` is set to true, then **javamelody mbeans** are available with aggregated statistics data about requests. See [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans). ([PR 591](../pull/591) thanks to _Alexey Pushkin_)
 
+<a href='resources/images/javamelody-mbeans.png'><img src='resources/images/javamelody-mbeans.png' alt='mbeans' width='100%' /></a>
+
 ### 1.63.0 ###
 
   * Fix **Liferay plugin compatibility** [issue 5](https://github.com/javamelody/liferay-javamelody/issues/5): Javamelody breaks web content edition, since Liferay 6.2 CE GA5 and EE SP13 and [issue 6](https://github.com/javamelody/liferay-javamelody/issues/6): since Liferay 6.2 EE SP15, error "Please select a valid change frequency" when editing a web content. (Fixed in 1.62.1)
