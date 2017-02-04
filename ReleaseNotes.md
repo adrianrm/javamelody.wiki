@@ -2,7 +2,11 @@
 
   * added: pdf report in the detail page of a request. ([28e2474](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497))
   * added: new javamelody parameter `application-name` to override the default one based on the context path of the webapp and on the hostname. Using this parameter will change the default storage directory path. ([PR 604](../pull/604) thanks to _kai-modrzok_)
-  * added: if the javamelody parameter `jmx-expose-enabled` is set to true, then javamelody mbeans are available with aggregated statistics data about requests. <img src='resources/images/javamelody mbeans.png' alt='mbeans' width='20%' /> The javamelody mbeans can be read with the 'MBeans' screen in 'System actions' (http://localhost:8080/yourwebapp/monitoring?part=mbeans) or with the JConsole of the JDK. A mbean value can also be read as text using http, for example: http://localhost:8080/yourwebapp/monitoring?jmxValue=net.bull.javamelody:type=CounterRequest,context=yourwebapp,name=http.CounterRequestAggregation
+  * added: if the javamelody parameter `jmx-expose-enabled` is set to true, then javamelody mbeans are available with aggregated statistics data about requests. 
+
+<img src='resources/images/javamelody mbeans.png' alt='mbeans' width='20%' /> 
+
+  * The javamelody mbeans can be read with the 'MBeans' screen in 'System actions' (http://localhost:8080/yourwebapp/monitoring?part=mbeans) or with the JConsole of the JDK. A mbean value can also be read as text using http, for example: http://localhost:8080/yourwebapp/monitoring?jmxValue=net.bull.javamelody:type=CounterRequest,context=yourwebapp,name=http.CounterRequestAggregation
 You can also get other data, such as last values in the charts, using the [ExternalAPI]. For example: http://localhost:8080/yourwebapp/monitoring?part=lastValue&graph=usedMemory ([PR 591](../pull/591) thanks to _Alexey Pushkin_)
 
 ### 1.63.0 ###
