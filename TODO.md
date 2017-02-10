@@ -32,7 +32,7 @@ And
   1. Test the monitoring of sql requests with a datasource from jndi in **Resin**
   1. ~~Test the jndi report in **Websphere**~~ (done)
   1. Option in the UI to change from cumulative times (http times include sql) to **non-cumulative times**, via a link and a persistent http cookie or at least a parameter (from user group)
-  1. **demo** of JavaMelody in [java pet store](http://java.sun.com/developer/releases/petstore/) with step by step instruction to install in glassfish or [Spring pet clinic](http://static.springsource.org/docs/petclinic.html) in tomcat for example (~~done~~, there is no more online demo at the moment.)
+  1. ~~**demo** of JavaMelody in [java pet store](http://java.sun.com/developer/releases/petstore/) with step by step instruction to install in glassfish or [Spring pet clinic](http://static.springsource.org/docs/petclinic.html) in tomcat for example~~ (done, [online demo is back](Demo).)
   1. Basic server monitoring: in [downloads](https://github.com/javamelody/javamelody/releases), provide a simple war file to monitor only an application server (cpu, memory, system informations, mbeans, threads) without monitoring any application (http requests, http sessions, etc)
   1. Cloud Watch metrics for an application in Amazon EC2, possibly by using Beans Talk.
   1. ~~Statistics of JSF actions like for Struts actions~~ (done)
