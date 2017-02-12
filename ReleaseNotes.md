@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+  * fix compatibility with Java 9. (PR #609 for issue #556, thanks to _James Pether Sörling_)
   * added: **pdf report in the detail page of a request**. ([28e2474](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497))
   * added: new javamelody parameter `application-name` to override the default one based on the context path of the webapp and on the hostname. Using this parameter will change the default storage directory path. ([PR 604](../pull/604) thanks to _kai-modrzok_)
   * added: if the javamelody parameter `jmx-expose-enabled` is set to true, then **javamelody mbeans** are available with aggregated statistics data about requests. See [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans). ([PR 591](../pull/591) thanks to _Alexey Pushkin_)
