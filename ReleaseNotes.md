@@ -8,6 +8,8 @@
 
 <a href='resources/images/javamelody-mbeans.png'><img src='resources/images/javamelody-mbeans.png' alt='mbeans' width='100%' /></a>
 
+  * removed: specific support of Jonas for datasource monitoring ([dab4131](../commit/dab4131c3d7d3d594779027d365224df324bc8f6)
+
 ### 1.63.0 ###
 
   * Fix **Liferay plugin compatibility** [issue 5](https://github.com/javamelody/liferay-javamelody/issues/5): Javamelody breaks web content edition, since Liferay 6.2 CE GA5 and EE SP13 and [issue 6](https://github.com/javamelody/liferay-javamelody/issues/6): since Liferay 6.2 EE SP15, error "Please select a valid change frequency" when editing a web content. (Fixed in 1.62.1)
