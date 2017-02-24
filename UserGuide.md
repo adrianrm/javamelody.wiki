@@ -52,7 +52,7 @@ Informations
   * URL: https://github.com/javamelody/javamelody/wiki
   * Java version required for execution: 1.6 or later (JDK or JRE or JRockit from Oracle or J9 from IBM)
   * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
-like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jonas 4+, Jetty 6+, WebLogic 9+
+like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jetty 6+, WebLogic 9+
   * Required dependency: [JRobin v1.5.9](http://search.maven.org/remotecontent?filepath=org/jrobin/jrobin/1.5.9/jrobin-1.5.9.jar) (LGPL) for evolution charts
   * Optional dependencies: [iText v2.1.7](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.jar) ([MPL or LGPL](http://search.maven.org/remotecontent?filepath=com/lowagie/itext/2.1.7/itext-2.1.7.pom)) for reports in pdf format in addition to html.
   * Languages: English, French, German, Portuguese and Chinese
@@ -358,8 +358,7 @@ If a DataSource is used but its JNDI name is not like "jdbc/MyDataSource" or if 
 is not in one of the usual JNDI contexts "java:comp/env/" or "java:/", then you can add the optional parameter
 `datasources` (with a system property, a parameter of the context or of the filter) to define the JNDI name
 of the datasource used by the application. If there are several datasources, this parameter can contain
-the JNDI name of the datasources separated by commas. If a jonas v5 server is used, datasources can be monitored
-but it appears that the parameter `datasources` must be used to declare them.
+the JNDI name of the datasources separated by commas.
 
 For example, for a system property in server launch command:
 
