@@ -35,7 +35,7 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 	<Resource name="jdbc/LiferayPool" auth="Container" type="javax.sql.DataSource" defaultAutoCommit="false"
 		url="jdbc:hsqldb:/opt/liferay/data/hsql/lportal" driverClassName="org.hsqldb.jdbc.JDBCDriver"
 		username="SA"
-		maxTotal="20" maxIdle="30" maxWait="10000"
+		maxTotal="20" maxIdle="10" maxWait="10000"
 	/>
 
 	<!-- Example using the MySQL database -->
@@ -43,7 +43,7 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 		url="jdbc:mysql://localhost:3306/lportal?useUnicode=true&amp;characterEncoding=UTF-8"
 		driverClassName="com.mysql.jdbc.Driver"
 		username="root" password=""
-		maxTotal="20" maxIdle="30" maxWait="10000"
+		maxTotal="20" maxIdle="10" maxWait="10000"
 	/>
 </GlobalNamingResources>
 ...
