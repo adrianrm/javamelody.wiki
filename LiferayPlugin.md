@@ -29,12 +29,13 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 
 ```xml
 ...
+<!-- If you're using Liferay 6.2 and Tomcat 7 or below ; change maxTotal to maxActive -->
 <GlobalNamingResources>
 	<!-- Example using the HSQL database -->
 	<Resource name="jdbc/LiferayPool" auth="Container" type="javax.sql.DataSource" defaultAutoCommit="false"
 		url="jdbc:hsqldb:/opt/liferay/data/hsql/lportal" driverClassName="org.hsqldb.jdbc.JDBCDriver"
 		username="SA"
-		maxActive="20" maxIdle="30" maxWait="10000"
+		maxTotal="20" maxIdle="30" maxWait="10000"
 	/>
 
 	<!-- Example using the MySQL database -->
@@ -42,13 +43,13 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 		url="jdbc:mysql://localhost:3306/lportal?useUnicode=true&amp;characterEncoding=UTF-8"
 		driverClassName="com.mysql.jdbc.Driver"
 		username="root" password=""
-		maxActive="20" maxIdle="30" maxWait="10000"
+		maxTotal="20" maxIdle="30" maxWait="10000"
 	/>
 </GlobalNamingResources>
 ...
 ```
 
-You can look at more [parameters for DBCP v1](https://commons.apache.org/proper/commons-dbcp/api-1.4/org/apache/commons/dbcp/BasicDataSource.html) to configure the datasource when using Tomcat 7.
+You can look at more [parameters for DBCP v2](http://commons.apache.org/proper/commons-dbcp/configuration.html) to configure the datasource when using Tomcat 8 or [parameters for DBCP v1](https://commons.apache.org/proper/commons-dbcp/api-1.4/org/apache/commons/dbcp/BasicDataSource.html) when using Tomcat 7.
 
 And if you have developed a portlet using a database, you can do the same to monitor your SQL requests:
   * Add a resource link with a name starting with "jdbc/" in the ```$TOMCAT_HOME/conf/context.xml``` file.
