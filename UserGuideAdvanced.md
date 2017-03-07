@@ -34,6 +34,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
   * [Format of RRD files](#format-of-rrd-files)
+  * [Summary of parameters](#summary-of-parameters)
   * [Compilation and development](#compilation-and-development)
 
 
@@ -747,6 +748,10 @@ But don't worry, when the application is undeployed, JavaMelody writes a file ca
 Values of charts are stored in RRD (Round Robin Database) format.
 Many tools exist for this format like [RRDtool](http://oss.oetiker.ch/rrdtool/),
 close relative of [MRTG](http://oss.oetiker.ch/mrtg/), or [JRobin](http://www.jrobin.org/) in Java.
+
+## Summary of parameters ##
+
+See [Parameters](Parameters).
 
 ## Compilation and development ##
 
