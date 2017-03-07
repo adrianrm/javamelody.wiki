@@ -34,6 +34,7 @@ For features needing JavaMelody parameters, here is a summary.
 | ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
 | spring-transform-pattern | Idem for spring methods || [doc](UserGuide#6-optional-parameters) |
 | guice-transform-pattern | Idem for guice methods || [doc](UserGuide#6-optional-parameters) |
+| services-transform-pattern | Idem for java services methods || [doc](UserGuide#6-optional-parameters) |
 | error-transform-pattern | Idem http system error || [doc](UserGuide#6-optional-parameters) |
 | log-transform-pattern | Idem for system error logs || [doc](UserGuide#6-optional-parameters) |
 | job-transform-pattern | Idem for jobs || [doc](UserGuide#6-optional-parameters) |
@@ -52,5 +53,14 @@ For features needing JavaMelody parameters, here is a summary.
 | Parameter | Description | Default value in classic app |
 |:-----------|:----------|:----------|
 | no-database | Disables the jdbc and sql monitoring and the database reports | false  |
-| | | | 
-| | | |
+| obsolete-graphs-days | Retention of obsolete graph files (rrd) in days | 90 | 
+| obsolete-stats-days | Retention of stats files (ser.gz) in days | 365 |
+| csrf-protection-enabled | Enables protection against [CSRF](https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)) on actions such as run GC, invalidate sessions, kill thread by id ... <font size=-5>(Not enabled by default since an attacker would need to know about javamelody in an application and about its URLs and would need to force an administrator to access the monitoring and even in this case, the attacker certainly can't make the application unvailable and can't steal data or anything.)</font> | false |
+| update-check-disabled | Disables the updated javamelody version check | false |
+| rewrap-datasources | In Tomcat or Jetty, use rewrap strategy instead of rebind of JNDI datasources for jdbc monitoring | false |
+| locale | Fix the locale of the reports for example to `en_US`, whatever the language in the browser. | |
+| dns-lookups-disabled | Disables dns lookups using InetAddress.getLocalHost() to prevent long hangs on startup/shutdown in some particular environments | false |
+| connections-stack-traces-disabled | Disables collecting the stack-traces of jdbc connections openings when having very high sql hits frequency | false |
+| javamelody-swing-url | url of the javamelody desktop jar file | [this url](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.49.0/javamelody-swing-1.56.0.jar) |
+| logger-class | Full name of a class implementing net.bull.javamelody.JavaMelodyLogger and to be used by javamelody logs | automcatic based on loggers available |
+| application-name | Explicit name of the application | automatic based on context path and hostname |
