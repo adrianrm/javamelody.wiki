@@ -7,15 +7,6 @@ For features needing JavaMelody parameters, here is a summary.
 | url-exclude-pattern | Regexp to exclude some urls such as /static/.* || [doc](UserGuide#5-supplements-in-webxml) |
 | http-transform-pattern | Regexp to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example), in order to aggregate the statistics || [doc](UserGuide#6-optional-parameters) |
 | sql-transform-pattern | Regexp to transform descriptions of sql requests (not binded identifiers for a "in" clause for example) || [doc](UserGuide#6-optional-parameters) |
-| jsp-transform-pattern | Idem for jsp pages || [doc](UserGuide#6-optional-parameters) |
-| ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
-| spring-transform-pattern | Idem for spring methods || [doc](UserGuide#6-optional-parameters) |
-| guice-transform-pattern | Idem for guice methods || [doc](UserGuide#6-optional-parameters) |
-| error-transform-pattern | Idem http system error || [doc](UserGuide#6-optional-parameters) |
-| log-transform-pattern | Idem for system error logs || [doc](UserGuide#6-optional-parameters) |
-| job-transform-pattern | Idem for jobs || [doc](UserGuide#6-optional-parameters) |
-| jsf-transform-pattern | Idem for jsf actions || [doc](UserGuide#6-optional-parameters) |
-| struts-transform-pattern | Idem for struts actions || [doc](UserGuide#6-optional-parameters) |
 | log | Log of http requests at the INFO level | false | [doc](UserGuide#6-optional-parameters) |
 | storage-directory | Absolute or relative path of the storage directory | javamelody | [doc](UserGuide#6-optional-parameters) |
 | resolution-seconds | Resolution of the charts in seconds | 60 | [doc](UserGuide#6-optional-parameters) |
@@ -39,6 +30,15 @@ For features needing JavaMelody parameters, here is a summary.
 
 | Parameter | Description | Default value in classic app ||
 |:-----------|:----------|:----------|:----------|
+| jsp-transform-pattern | Idem for jsp pages || [doc](UserGuide#6-optional-parameters) |
+| ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
+| spring-transform-pattern | Idem for spring methods || [doc](UserGuide#6-optional-parameters) |
+| guice-transform-pattern | Idem for guice methods || [doc](UserGuide#6-optional-parameters) |
+| error-transform-pattern | Idem http system error || [doc](UserGuide#6-optional-parameters) |
+| log-transform-pattern | Idem for system error logs || [doc](UserGuide#6-optional-parameters) |
+| job-transform-pattern | Idem for jobs || [doc](UserGuide#6-optional-parameters) |
+| jsf-transform-pattern | Idem for jsf actions || [doc](UserGuide#6-optional-parameters) |
+| struts-transform-pattern | Idem for struts actions || [doc](UserGuide#6-optional-parameters) |
 | transport-format | In the collect server, `xml` to have xml serialization using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
 | plugin-authentication-disabled | In Jenkins, JIRA, Confluence or Bamboo, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
