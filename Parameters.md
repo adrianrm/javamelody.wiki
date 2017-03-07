@@ -58,7 +58,7 @@ For features needing JavaMelody parameters, here is a summary.
 | csrf-protection-enabled | Enables protection against [CSRF](https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)) on actions such as run GC, invalidate sessions, kill thread by id ... <font size=-5>(Not enabled by default since an attacker would need to know about javamelody in an application and about its URLs and would need to force an administrator to access the monitoring and even in this case, the attacker certainly can't make the application unvailable and can't steal data or anything.)</font> | false |
 | update-check-disabled | Disables the updated javamelody version check | false |
 | rewrap-datasources | In Tomcat or Jetty, use rewrap strategy instead of rebind of JNDI datasources for jdbc monitoring | false |
-| locale | Fix the locale of the reports for example to `en_US`, whatever the language in the browser | |
+| locale | Fix the locale of the reports for example to `en_US`, whatever the language in the browser | browser's language |
 | dns-lookups-disabled | Disables dns lookups using InetAddress.getLocalHost() to prevent long hangs on startup/shutdown in some particular environments | false |
 | connections-stack-traces-disabled | Disables collecting the stack-traces of jdbc connections openings when having very high sql hits frequency | false |
 | javamelody-swing-url | url of the javamelody desktop jar file | [this url](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.49.0/javamelody-swing-1.56.0.jar) |
