@@ -10,6 +10,7 @@
 
 <a href='resources/images/javamelody-mbeans.png'><img src='resources/images/javamelody-mbeans.png' alt='mbeans' width='100%' /></a>
 
+  * doc added: [Summary of javamelody parameters](Parameters] to extend the [user's guide](UserGuide) 
   * removed: specific support of Jonas application server for datasource monitoring ([dab4131](../commit/dab4131c3d7d3d594779027d365224df324bc8f6))
 
 ### 1.63.0 ###
