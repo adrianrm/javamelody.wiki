@@ -30,7 +30,7 @@ For features needing JavaMelody parameters, here is a summary.
 
 | Parameter | Description | Default value in classic app ||
 |:-----------|:----------|:----------|:----------|
-| jsp-transform-pattern | Idem for jsp pages || [doc](UserGuide#6-optional-parameters) |
+| jsp-transform-pattern | Regexp to transform descriptions of jsp pages || [doc](UserGuide#6-optional-parameters) |
 | ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
 | spring-transform-pattern | Idem for spring methods || [doc](UserGuide#6-optional-parameters) |
 | guice-transform-pattern | Idem for guice methods || [doc](UserGuide#6-optional-parameters) |
