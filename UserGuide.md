@@ -328,9 +328,6 @@ The parameter `gzip-compression-disabled` disables the compression of the monito
 for example if there is another mechanism which would compress a second time
 (`false` by default, the reports are compressed by default if the browser supports it).
 
-The parameter `no-database` just disables the monitoring of jdbc connections, the monitoring of sql requests and the reports on the database in system information.
-Set it to true to disable all that.
-
 The parameter `disabled` (`false` by default) just disables the monitoring.
 This allows for example to disable the monitoring temporarily or only on some servers,
 from the tomcat context or from system properties without modifying the `web.xml` file
