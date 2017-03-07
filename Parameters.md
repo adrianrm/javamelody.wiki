@@ -42,7 +42,7 @@ For features needing JavaMelody parameters, here is a summary.
 | transport-format | In the collect server, `xml` to have xml serialization using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
 | plugin-authentication-disabled | In Jenkins, JIRA, Confluence or Bamboo, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
-| sampling-excluded-packages | Packages to exclude from sampling | java,sun,com.sun,javax,org.apache,org.hibernate,oracle,org.postgresql,org.eclipse | [doc](UserGuideAdvanced#enable-hotspots-detection) |
+| sampling-excluded-packages | Packages to exclude from sampling | java, sun, com.sun, javax, org.apache, org.hibernate, oracle, org.postgresql, org.eclipse | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-included-packages | White list of package to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | custom-reports | Add links to custom reports in the floating menu | | [doc](UserGuideAdvanced#custom-reports) |
 | jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
