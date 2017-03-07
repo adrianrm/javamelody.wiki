@@ -17,7 +17,7 @@ For features needing JavaMelody parameters, here is a summary.
 | system-actions-enabled | Enables or disables the system actions: GC, heap dump, http sessions, database ... | true | [doc](UserGuide#6-optional-parameters) |
 | gzip-compression-disabled | Disables the compression of the reports | false | [doc](UserGuide#6-optional-parameters) |
 | disabled | Disables the monitoring| false | [doc](UserGuide#6-optional-parameters) |
-| datasources | List of jndi names of jdbc datasources | | [doc](UserGuide#7-jdbc) |
+| datasources | List of jndi names of jdbc datasources | automatic for JNDI names starting with `jdbc/` | [doc](UserGuide#7-jdbc) |
 | quartz-default-listener-disabled | For Spring scheduling | false | [doc](UserGuide#13-batch-jobs-if-quartz) |
 | admin-mails | List of mails to send periodic reports | | [doc](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) |
 | mail-session | JNDI name of the mail session | | [doc](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) |
