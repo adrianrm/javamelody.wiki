@@ -1,4 +1,4 @@
-Most features of JavaMelody are enabled based on automatic detection and some features needs configurations documented in the [user's guide](UserGuide).
+Most features of JavaMelody are enabled based on automatic detection and some features need configurations documented in the [user's guide](UserGuide).
 
 For features needing JavaMelody parameters, here is a summary.
 
