@@ -27,11 +27,11 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Embedding JavaMelody in a standalone app](#embedding-javamelody-in-a-standalone-app)
   * [Spring-boot app](#spring-boot-app)
   * [Debugging logs](#debugging-logs)
-  * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Custom reports](#custom-reports)
   * [Customizing styles, icons and other resources in the html reports](#customizing-styles-icons-and-other-resources-in-the-html-reports)
   * [Using a servlet to display the monitoring reports](#using-a-servlet-to-display-the-monitoring-reports)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
+  * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
   * [Format of RRD files](#format-of-rrd-files)
   * [Compilation and development](#compilation-and-development)
@@ -629,23 +629,6 @@ Here is an example of debugging logs:
 11:11:00.792 [main] DEBUG net.bull.javamelody - JavaMelody filter init done
 ```
 
-## Clearing all statistics and all graphs ##
-
-The storage files of statistics and of graphs are stored in the temporary directory of the server, unless if you have defined the "storage-directory" parameter. And there is a sub directory for each application.
-
-For example, with tomcat it is the directory `<TOMCAT_HOME>/temp/javamelody/`.
-With some other servers on linux, it is the directory `/tmp/javamelody/`.
-And for the Jenkins plugin, it is the directory `<JENKINS_HOME>/javamelody/`.
-
-To clear all statistics and all graphs:
-
-  * Stop the server
-  * Delete the storage directory : javamelody in the temporary directory of the server
-  * Restart the server. You can then open the report of the monitoring which is now empty.
-
-But if you want to clear only the statistics, delete the `*.gz` files in the subdirectories of the storage directory.
-And if you want to clear only the graphs, delete the `*.rrd` files in the subdirectories of the storage directory.
-
 ## Custom reports ##
 
 You can include links to your custom reports in the floating menu on the right of the report (_since v1.50_).
@@ -734,6 +717,23 @@ http://localhost:8080/yourwebapp/monitoring?jmxValue=net.bull.javamelody:type=Co
 ```
 
 You can also get other data, such as last values in the charts, using the [External API](ExternalAPI). For example: `http://localhost:8080/yourwebapp/monitoring?part=lastValue&graph=usedMemory`
+
+## Clearing all statistics and all graphs ##
+
+The storage files of statistics and of graphs are stored in the temporary directory of the server, unless if you have defined the "storage-directory" parameter. And there is a sub directory for each application.
+
+For example, with tomcat it is the directory `<TOMCAT_HOME>/temp/javamelody/`.
+With some other servers on linux, it is the directory `/tmp/javamelody/`.
+And for the Jenkins plugin, it is the directory `<JENKINS_HOME>/javamelody/`.
+
+To clear all statistics and all graphs:
+
+  * Stop the server
+  * Delete the storage directory : javamelody in the temporary directory of the server
+  * Restart the server. You can then open the report of the monitoring which is now empty.
+
+But if you want to clear only the statistics, delete the `*.gz` files in the subdirectories of the storage directory.
+And if you want to clear only the graphs, delete the `*.rrd` files in the subdirectories of the storage directory.
 
 ## Report written before last shutdown ##
 
