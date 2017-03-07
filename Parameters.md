@@ -41,7 +41,7 @@ For features needing JavaMelody parameters, here is a summary.
 | jsf-transform-pattern | Idem for jsf actions || [doc](UserGuide#6-optional-parameters) |
 | struts-transform-pattern | Idem for struts actions || [doc](UserGuide#6-optional-parameters) |
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
-| sampling-excluded-packages | Packages to exclude from sampling | java, sun, com.sun, javax, org.apache, org.hibernate, oracle, org.postgresql, org.eclipse | [doc](UserGuideAdvanced#enable-hotspots-detection) |
+| sampling-excluded-packages | Packages to exclude from sampling | see doc | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-included-packages | White list of package to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | custom-reports | Add links to custom reports in the floating menu | | [doc](UserGuideAdvanced#custom-reports) |
 | jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
