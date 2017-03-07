@@ -46,7 +46,7 @@ For features needing JavaMelody parameters, here is a summary.
 | custom-reports | Add links to custom reports in the floating menu | | [doc](UserGuideAdvanced#custom-reports) |
 | jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
 | plugin-authentication-disabled | In Jenkins, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
-| transport-format | In the collect server, `xml` value to have xml serialization using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
+| transport-format | In the collect server, `xml` value to have xml transport between app and collect server using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
 
 ### Undocumented JavaMelody parameters
 
