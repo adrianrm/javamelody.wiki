@@ -40,7 +40,7 @@ For features needing JavaMelody parameters, here is a summary.
 | jsf-transform-pattern | Idem for jsf actions || [doc](UserGuide#6-optional-parameters) |
 | struts-transform-pattern | Idem for struts actions || [doc](UserGuide#6-optional-parameters) |
 | transport-format | In the collect server, `xml` value to have xml serialization using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
-| plugin-authentication-disabled | In Jenkins, JIRA, Confluence or Bamboo, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
+| plugin-authentication-disabled | In Jenkins, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-excluded-packages | Packages to exclude from sampling | java, sun, com.sun, javax, org.apache, org.hibernate, oracle, org.postgresql, org.eclipse | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-included-packages | White list of package to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
