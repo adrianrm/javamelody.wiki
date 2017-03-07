@@ -7,7 +7,7 @@ For features needing JavaMelody parameters, here is a summary.
 | url-exclude-pattern | Regexp to exclude some urls such as /static/.* || [doc](UserGuide#5-supplements-in-webxml) |
 | http-transform-pattern | Regexp to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example), in order to aggregate the statistics || [doc](UserGuide#6-optional-parameters) |
 | sql-transform-pattern | Regexp to transform descriptions of sql requests (not binded identifiers for a "in" clause for example) || [doc](UserGuide#6-optional-parameters) |
-| log | Log of http requests at the INFO level | false | [doc](UserGuide#6-optional-parameters) |
+| log | Enables log of http requests at the INFO level | false | [doc](UserGuide#6-optional-parameters) |
 | storage-directory | Absolute or relative path of the storage directory | javamelody | [doc](UserGuide#6-optional-parameters) |
 | resolution-seconds | Resolution of the charts in seconds | 60 | [doc](UserGuide#6-optional-parameters) |
 | warning-threshold-millis | Threshold for unusual (orange) times in the statistics | global mean + 1 standard deviation | [doc](UserGuide#6-optional-parameters) |
