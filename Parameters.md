@@ -49,8 +49,8 @@ For features needing JavaMelody parameters, here is a summary.
 
 ### Undocumented JavaMelody parameters
 
-| Parameter | Description | Default value in classic app ||
-|:-----------|:----------|:----------|:----------|
-| no-database | Disables the jdbc and sql monitoring and the database reports | false | [doc](UserGuide#6-optional-parameters) |
-| | | | |
-| | | | |
+| Parameter | Description | Default value in classic app |
+|:-----------|:----------|:----------|
+| no-database | Disables the jdbc and sql monitoring and the database reports | false  |
+| | | | 
+| | | |
