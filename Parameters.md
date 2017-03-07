@@ -60,7 +60,7 @@ For features needing JavaMelody parameters, here is a summary.
 | rewrap-datasources | In Tomcat or Jetty, use rewrap strategy instead of rebind of JNDI datasources for jdbc monitoring | false |
 | locale | Fix the locale of the reports for example to `en_US`, whatever the language in the browser | browser's language |
 | dns-lookups-disabled | Disables dns lookups using InetAddress.getLocalHost() to prevent long hangs on startup/shutdown in some particular environments | false |
-| connections-stack-traces-disabled | Disables collecting the stack-traces of jdbc connections openings when having very high sql hits frequency | false |
+| connections-stack-traces-disabled | Disables collecting the stack-traces of jdbc connections openings, when having very high sql hits frequency | false |
 | javamelody-swing-url | url of the javamelody desktop jar file | [this url](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.49.0/javamelody-swing-1.56.0.jar) |
 | logger-class | Full name of a class implementing net.bull.javamelody.JavaMelodyLogger and to be used by javamelody logs | automcatic based on loggers available |
 | application-name | Explicit name of the application | automatic based on context path and hostname |
