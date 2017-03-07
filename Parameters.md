@@ -28,7 +28,7 @@ For features needing JavaMelody parameters, here is a summary.
 
 ### Advanced JavaMelody parameters
 
-| Parameter | Description | Default value in classic app ||
+| Parameter | Description | Default value ||
 |:-----------|:----------|:----------|:----------|
 | jsp-transform-pattern | Regexp to transform descriptions of jsp pages || [doc](UserGuide#6-optional-parameters) |
 | ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
@@ -50,7 +50,7 @@ For features needing JavaMelody parameters, here is a summary.
 
 ### Undocumented JavaMelody parameters
 
-| Parameter | Description | Default value in classic app |
+| Parameter | Description | Default value |
 |:-----------|:----------|:----------|
 | no-database | Disables the jdbc and sql monitoring and the database reports | false  |
 | obsolete-graphs-days | Retention of obsolete graph files (rrd) in days | 90 | 
