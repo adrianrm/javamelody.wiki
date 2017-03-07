@@ -33,7 +33,7 @@ For features needing JavaMelody parameters, here is a summary.
 | mail-periods | List of periods to send periods reports | week | [doc](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) |
 | allowed-addr-pattern | Regexp of ip addresses allowed to access the reports | | [doc](UserGuide#16-security) |
 | authorized-users | List of username:password allowed to access the reports | | [doc](UserGuide#16-security) |
-| -Djava.awt.headless=true | System property needed when having a "window server" error (on Mac OS X) | [doc](UserGide#3-first-results) |
+| -Djava.awt.headless=true | System property needed when having a "window server" error (on Mac OS X) | | [doc](UserGide#3-first-results) |
 
 ### Advanced JavaMelody parameters
 
