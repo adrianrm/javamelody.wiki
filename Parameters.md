@@ -25,7 +25,7 @@ For features needing JavaMelody parameters, here is a summary.
 | monitoring-path | URL path to open the monitoring report | /monitoring | [doc](UserGuide#6-optional-parameters) |
 | system-actions-enabled | Enables or disables the system actions: GC, heap dump, http sessions, database ... | true | [doc](UserGuide#6-optional-parameters) |
 | gzip-compression-disabled | Disables the compression of the reports | false | [doc](UserGuide#6-optional-parameters) |
-| no-database | Disables the jdbc and sql monitoring | false | [doc](UserGuide#6-optional-parameters) |
+| no-database | Disables the jdbc and sql monitoring and the database reports | false | [doc](UserGuide#6-optional-parameters) |
 | disabled | Disables the monitoring| false | [doc](UserGuide#6-optional-parameters) |
 | datasources | List of jndi names of jdbc datasources | | [doc](UserGuide#7-jdbc) |
 | quartz-default-listener-disabled | For Spring scheduling | false | [doc](UserGuide#13-batch-jobs-if-quartz) |
