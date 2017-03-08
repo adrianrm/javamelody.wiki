@@ -883,7 +883,7 @@ For example, if tomcat is used with the default realm, modify the content of the
 </tomcat-users>
 ```
 
-Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](#6-optional-parameters) (since v1.53). For example in your WEB-INF/web.xml file:
+Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](#6-optional-parameters). For example in your WEB-INF/web.xml file:
 
 ```
 <filter>
