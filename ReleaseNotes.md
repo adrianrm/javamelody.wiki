@@ -5,6 +5,23 @@
   * In the [Liferay plugin](LiferayPlugin), fix compatibility with **Liferay 7** ([649fd35](../commit/649fd357c28d35d561c5f62d6909a05720634a69) and PR [#7](https://github.com/javamelody/liferay-javamelody/pull/7) with help from _Inácio Nery_ from Liferay, fixed in [1.63.1](https://github.com/javamelody/liferay-javamelody/releases))
   * improved: make easier the selection of the stack-trace text in the tooltips of the threads list ([736cf0e](../commit/736cf0ed88f81e8e4c0ef92b6151cfe62119bc17))
   * added: **pdf report in the detail page of a request**. ([28e2474](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497))
+  * added: links to view **java source from errors and threads stack-traces**. ([e5263bf](../commit/e5263bf08e36ab7be35c639ba7e2899d4c0ced5d))
+  * Source from the JDK and source from artifacts built by Maven and available in [Maven central](https://search.maven.org/) can be viewed. So if your server uses a JRE and not a JDK, source from the JDK are not available. And note that many artifacts available in Maven central were not built by Maven, for example Tomcat libraries, so sources of those artifacts can't be located.
+  * The javamelody parameter `maven-repositories` can be used like the other [javamelody parameters](UserGuide#6-optional-parameters), to search for sources of Maven artifacts in other repositories than Maven central, such as your own repository. The parameter value must be a comma separated list of Maven repositories URLs (`~/.m2/repository,https://repo1.maven.org/maven2/` by default and recommended as last repo). And if your repository needs basic authentication, you can insert "username:password" in the URL. For example in the web.xml :
+
+```xml
+ <filter>
+        <filter-name>javamelody</filter-name>
+        <filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
+        <init-param>
+            <param-name>maven-repositories</param-name>
+            <param-value>~/.m2/repository,https://myusername:secret@repo.mycorp.com,https://repo1.maven.org/maven2/</param-value>
+        </init-param>
+    </filter>
+    ...
+```
+<a href='resources/images/java-source.png'><img src='resources/images/java-source.png' alt='source' width='100%' /></a>
+
   * added: new javamelody parameter `application-name`, to override the default one based on the context path of the webapp and on the hostname. Using this parameter will change the default storage directory path. (PR [#604](../pull/604) thanks to _kai-modrzok_)
   * added: if the javamelody parameter `jmx-expose-enabled` is set to true, then **javamelody mbeans** are available with aggregated statistics data about requests. See [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans). (PR [#591](../pull/591) thanks to _Alexey Pushkin_)
 
