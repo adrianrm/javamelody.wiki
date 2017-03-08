@@ -321,6 +321,8 @@ So the parameter `displayed-counters` can hide some counters with for example th
 The parameter `monitoring-path` (`/monitoring` by default) is used to change the path in the URL to open
 the report of the monitoring. For example, `http://.../admin/performance` in place of `http://.../monitoring`
 
+The parameter `maven-repositories` is the list of Maven repositories to search java sources and can be used if you want to be able to view the source of your own app, for example https://user:pwd@repo.com,... (~/.m2/repository,https://repo1.maven.org/maven2/ by default and recommended as last value). The source from the JDK are automatically found (except if a JRE only is used instead of a JDK).
+
 The parameter `system-actions-enabled` (`true` by default) enables or disables the system actions garbage collector, http sessions, heap dump, memory histogram, process list, jndi tree, opened jdbc connections, database (near the bottom of reports).
 These actions have confirmations when necessary.
 
