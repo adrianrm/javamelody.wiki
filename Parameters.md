@@ -14,7 +14,8 @@ For features needing JavaMelody parameters, here is a summary.
 | severe-threshold-millis  | Threshold in ms for severe (red) times in the statistics | global mean + 2 x standard deviation | [doc](UserGuide#6-optional-parameters) |
 | displayed-counters | List of not hidden statistics | http,sql,error,log or dynamic based on detection | [doc](UserGuide#6-optional-parameters) |
 | monitoring-path | URL path to open the monitoring report | /monitoring | [doc](UserGuide#6-optional-parameters) |
-| maven-repositories | List of Maven repositories to search java sources, for example https://myuser:secret@repo.com,... | ~/.m2/repository,https://repo1.maven.org/maven2/ | [doc](UserGuide#6-optional-parameters) |
+| maven-repositories | List of Maven repositories to search java sources, for example https://myuser:secret@repo.com,... | ~/.m2/repository,
+https://repo1.maven.org/maven2/ | [doc](UserGuide#6-optional-parameters) |
 | system-actions-enabled | Enables or disables the system actions: GC, heap dump, http sessions, database ... | true | [doc](UserGuide#6-optional-parameters) |
 | gzip-compression-disabled | Disables the compression of the reports | false | [doc](UserGuide#6-optional-parameters) |
 | disabled | Disables the monitoring| false | [doc](UserGuide#6-optional-parameters) |
