@@ -7,7 +7,6 @@
   * added: **pdf report in the detail page of a request**. ([28e2474](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497))
   * added: links to view **java source from errors and threads stack-traces**. ([e5263bf](../commit/e5263bf08e36ab7be35c639ba7e2899d4c0ced5d))
 <a href='resources/images/java_source.png'><img src='resources/images/java_source.png' alt='source' width='75%' /></a>
-
   * Source from the JDK and source from artifacts built by Maven and available in [Maven central](https://search.maven.org/) can be viewed. So if your server uses a JRE and not a JDK, source from the JDK are not available. And note that many artifacts available in Maven central were not built by Maven, for example Tomcat libraries, so sources of those artifacts can't be located.
   * The javamelody parameter `maven-repositories` can be used like the other [javamelody parameters](UserGuide#6-optional-parameters), to search for sources of Maven artifacts in other repositories than your local repository and than Maven central, such as your own company repository. The parameter value must be a comma separated list of Maven repositories URLs (`~/.m2/repository,https://repo1.maven.org/maven2/` by default and recommended as last repositories). And if your repository needs basic authentication, you can insert "username:password" in the URL. For example in the web.xml :
 
