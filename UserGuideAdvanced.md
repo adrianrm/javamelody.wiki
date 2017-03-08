@@ -252,12 +252,12 @@ The realm and the user used by the collect server must be defined in the monitor
 </tomcat-users>
 ```
 
-Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example with a system property -Djavamelody.authorized-users=user1:pwd1,user2:pwd2 (_since v1.53_)
+Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example with a system property -Djavamelody.authorized-users=user1:pwd1,user2:pwd2
 
 Then, when you add the monitored application in the collector server, define the username and the password in the URL. For example, the URL of the monitored application, as given to the collect server, could be:
 http://myusername:mypassword@myhost:8080/mywebapp
 
-To restrict access to the reports in the collector server, you can also set the -Djavamelody.authorized-users=user1:pwd1,user2:pwd2 system property on the collector server (_since v1.53_).
+To restrict access to the reports in the collector server, you can also set the -Djavamelody.authorized-users=user1:pwd1,user2:pwd2 system property on the collector server.
 
 Furthermore, if you do not want the people having access to the collect server to be able to add or remove applications to monitor, you can forbid the writing to the file "applications.properties" which contains the list of the applications to monitor. This file is located in the storage directory, "temp/javamelody/applications.properties" for example. The user of the OS running the java process of the collect server must be allowed to read the file but without being allowed to write it. Only you, by using "root" for example, will be able by editing the file to add or to remove applications as the collect server would do. And in this case, the links "add an application" and "remove an application" will not be displayed in the collect server.
 
@@ -341,7 +341,7 @@ Then calls to MongoDB will be displayed in the "Services statistics", like "myco
 ## JPA monitoring ##
 Inspired by [Apache Sirona](http://sirona.incubator.apache.org/)
 
-If you use JPA with a persistence.xml file, you can monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) (_since v1.50_).
+If you use JPA with a persistence.xml file, you can monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html).
 
 To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
 ```
@@ -632,7 +632,7 @@ Here is an example of debugging logs:
 
 ## Custom reports ##
 
-You can include links to your custom reports in the floating menu on the right of the report (_since v1.50_).
+You can include links to your custom reports in the floating menu on the right of the report.
 
 For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide#6-optional-parameters). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
 
