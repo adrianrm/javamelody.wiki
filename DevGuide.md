@@ -85,6 +85,7 @@ This is an internal reminder of the steps of the release process.
   * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
   * **draft a new release** with the [tag](../releases) and **upload** jar, war, zip and jira-javamelody.jar files
   * **update [Release notes](ReleaseNotes)** with version
+  * **package collector server**: put release version in javamelody-collector-server/pom.xml and clean install
   * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone, javamelody-for-spring-boot
   * **publish artefacts in Maven central**
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version.jar
