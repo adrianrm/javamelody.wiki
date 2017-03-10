@@ -4,7 +4,7 @@
   * In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), fix [JENKINS-42112](https://issues.jenkins-ci.org/browse/JENKINS-42112) : HTTP user session is reported as "anonymous" when using anything but AbstractPasswordBasedSecurityRealm (like Google login plugin or Cloudbees Operations Center).
   * In the [Liferay plugin](LiferayPlugin), fix compatibility with **Liferay 7** ([649fd35](../commit/649fd357c28d35d561c5f62d6909a05720634a69) and PR [#7](https://github.com/javamelody/liferay-javamelody/pull/7) with help from _Inácio Nery_ from Liferay, fixed in [1.63.1](https://github.com/javamelody/liferay-javamelody/releases))
   * improved: make easier the selection of the stack-trace text in the tooltips of the threads list ([736cf0e](../commit/736cf0ed88f81e8e4c0ef92b6151cfe62119bc17))
-  * added: **[javamelody sprint boot starter](../tree/master/javamelody-spring-boot-starter)** to simplify configuration of javamelody when using Spring Boot (PR [#615](../pull/615) thanks to _Georg Wittberger_).
+  * added: **[javamelody sprint boot starter](../tree/master/javamelody-spring-boot-starter#javamelody-spring-boot-starter)** to simplify configuration of javamelody when using Spring Boot (PR [#615](../pull/615) thanks to _Georg Wittberger_).
   * added: **pdf report in the detail page of a request**. ([28e2474](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497))
   * added: links to view **java source from errors and threads stack-traces**. ([e5263bf](../commit/e5263bf08e36ab7be35c639ba7e2899d4c0ced5d))
 
