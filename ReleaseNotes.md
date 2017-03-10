@@ -13,7 +13,7 @@
   * The javamelody parameter `maven-repositories` can be used like the other [javamelody parameters](UserGuide#6-optional-parameters), to search for sources of Maven artifacts in other repositories than your local repository and than Maven central, and such as your own company repository containing the sources of your own app. The parameter value must be a comma separated list of Maven repositories URLs (`~/.m2/repository,https://repo1.maven.org/maven2/` by default and recommended as last repositories). And if your repository needs basic authentication, you can insert "username:password" in the URL. For example in the web.xml :
 
 ```xml
- <filter>
+    <filter>
         <filter-name>javamelody</filter-name>
         <filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
         <init-param>
