@@ -367,7 +367,7 @@ If a DataSource is defined in a xml file of a Spring context,
 like for example ` <bean class="org.apache.commons.dbcp.BasicDataSource">...</bean> ` or ` <bean class="org.springframework.jndi.JndiObjectFactoryBean">...</bean> `,
 the DataSource can also be monitored, with a Spring post-processor.
 Make sure the Spring configuration file ([net/bull/javamelody/monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml),
-included in the provided jar) is loaded as one of the first configuration files.
+included in the provided jar, so no need to copy it) is loaded as one of the first configuration files.
 For example, if you use the `org.springframework.web.context.ContextLoaderListener` in your
 `web.xml`, the `contextConfigLocation` context parameter will look something like this:
 
