@@ -947,7 +947,7 @@ If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is i
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-core</artifactId>
-	<version>1.63.0</version>
+	<version>1.64.0</version>
 </dependency>
 <!-- itext, option to add PDF export -->
 <dependency>
