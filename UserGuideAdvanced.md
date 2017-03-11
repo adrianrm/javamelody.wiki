@@ -330,11 +330,11 @@ If you use MongoDB V3, you can monitor calls to MongoDB collections (_since v1.6
 
 To enable the MongoDB monitoring, after getting your database in your code
 
-```java Database database = mongoClient.getDatabase("test") ```
+``` Database database = mongoClient.getDatabase("test") ```
 
 add the following code:
 
-```java database = net.bull.javamelody.MongoWrapper.createDatabaseProxy(database)```
+``` database = net.bull.javamelody.MongoWrapper.createDatabaseProxy(database)```
 
 Then calls to MongoDB will be displayed in the "Services statistics", like "mycollection.find" for example.
 
