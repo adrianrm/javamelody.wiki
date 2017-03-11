@@ -1,5 +1,7 @@
 ### Next release (master) ###
 
+  *
+
 ### 1.64.0 ###
 
   * fix compatibility with **Java 9**. (PR [#609](../pull/609) for issue [#556](../issues/556) , thanks to _James Pether Sörling_)
