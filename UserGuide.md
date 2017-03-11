@@ -138,7 +138,7 @@ except if you use a web.xml file without version="3.0".
 Otherwise add the following lines in the file `WEB-INF/web.xml` of the war of the webapp,
 before the description of your servlet :
 
-```
+```xml
 <filter>
 	<filter-name>javamelody</filter-name>
 	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -184,7 +184,7 @@ to the WEB-INF/lib directory of the war of the webapp to monitor. Or if you use 
 
 For example, use the following `filter-mapping`s and `url-pattern`s to monitor only urls like `/servlet1/*` and `/servlet2/*` but not the others like `/static/*` :
 
-```
+```xml
 <filter>
 	<filter-name>javamelody</filter-name>
 	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -210,7 +210,7 @@ Note that the `url-pattern`s must "contain" the url `/monitoring` in order to ha
 
 As an alternative, you can use a single `/*` `url-pattern` and a filter parameter with a [regular expression](http://java.sun.com/javase/8/docs/api/java/util/regex/Pattern.html) can be added before ` </filter> ` in order to exclude some urls, for example:
 
-```
+```xml
 <filter>
 	<filter-name>javamelody</filter-name>
 	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -236,7 +236,7 @@ It is possible to configure some settings. These parameters can be defined in as
   * in initialisation parameters of the filter
 (`web.xml` file in the webapp), for example:
 
-```
+```xml
 <filter>
 	<filter-name>javamelody</filter-name>
 	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -253,7 +253,7 @@ It is possible to configure some settings. These parameters can be defined in as
 
 In the `web.xml` file in the webapp, for example:
 
-```
+```xml
 <context-param>
  	<param-name>javamelody.log</param-name>
  	<param-value>true</param-value>
@@ -263,7 +263,7 @@ In the `web.xml` file in the webapp, for example:
 
 Or in the context xml file of Tomcat conf or in Glassfish, for example:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <Context docBase="path_to/mywebapp.war" path="mywebapp" reloadable="false" >
 	<Parameter name='javamelody.log' value='true' override='false'/>
@@ -344,7 +344,7 @@ If a jdbc driver is used directly without DataSource, "net.bull.javamelody.JdbcD
 as class of driver and the jdbc property "driver" should be added with the class of the real driver for value.
 For example, if you use a hibernate.cfg.xml file and mysql (without hibernate.connection.datasource):
 
-```
+```xml
 <property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 <property name="hibernate.connection.driver">com.mysql.jdbc.Driver</property>
 <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/myschema</property>
@@ -370,7 +370,7 @@ included in the provided jar, so no need to copy it) is loaded as one of the fir
 For example, if you use the `org.springframework.web.context.ContextLoaderListener` in your
 `web.xml`, the `contextConfigLocation` context parameter will look something like this:
 
-```
+```xml
 <context-param>
 	<param-name>contextConfigLocation</param-name>
 	<param-value>
@@ -395,7 +395,7 @@ for example the methods of low granularity as getters of entities.
 
 To configure this, declare in your `ejb-jar.xml` file the ejb3 interceptor as in the following example:
 
-```
+```xml
 <ejb-jar
 	xmlns = "http://java.sun.com/xml/ns/javaee"
 	version = "3.0"
@@ -418,7 +418,7 @@ To configure this, declare in your `ejb-jar.xml` file the ejb3 interceptor as in
 
 or
 
-```
+```xml
 <ejb-jar
 	xmlns = "http://java.sun.com/xml/ns/javaee"
 	version = "3.0"
@@ -462,7 +462,7 @@ to monitor execution of all methods of Spring beans, for example the methods of 
 For example, if you use the `org.springframework.web.context.ContextLoaderListener` in your
 `web.xml` the `contextConfigLocation` context parameter will look something like this:
 
-```
+```xml
 <context-param>
 	<param-name>contextConfigLocation</param-name>
 	<param-value>
@@ -478,7 +478,7 @@ For example, if you use the `org.springframework.web.context.ContextLoaderListen
 `com.xyz.someapp.service.Facade` and that you want to monitor all methods of those façades,
 add the following lines in your applicationContext.xml file:
 
-```
+```xml
 <bean id="facadeMonitoringAdvisor" class="net.bull.javamelody.MonitoringSpringAdvisor">
 	<property name="pointcut">
 		<bean class="net.bull.javamelody.MonitoredWithInterfacePointcut">
@@ -504,7 +504,7 @@ These alternatives are not exclusive: you can use one and complete it with anoth
 
 Just add the annotation `@net.bull.javamelody.MonitoredWithSpring` to all implementation classes and/or interfaces and/or methods of interfaces which you want to monitor, without modification of your applicationContext.xml file. For example:
 
-```
+```java
 @net.bull.javamelody.MonitoredWithSpring
 public interface Test {
 	void myMethod();
@@ -536,7 +536,7 @@ you can add (name="my business use case") in brackets after the annotation on yo
 Assuming that the business façades can be found with a regular expression,
 add the following lines in your applicationContext.xml file and adapt the value of the regular expression pattern:
 
-```
+```xml
 <bean id="facadeMonitoringAdvisor" class="net.bull.javamelody.MonitoringSpringAdvisor">
 	<property name="pointcut">
 		<bean class="org.springframework.aop.support.JdkRegexpMethodPointcut">
@@ -553,7 +553,7 @@ provided by Spring or you can write your own.
 For example, you can create a class `com.xyz.someapp.service.MonitoringPointcut`
 which implements org.springframework.aop.Pointcut and add the following lines in your applicationContext.xml file:
 
-```
+```xml
 <bean id="facadeMonitoringAdvisor" class="net.bull.javamelody.MonitoringSpringAdvisor">
 	<property name="pointcut">
 		<bean class="com.xyz.someapp.service.MonitoringPointcut" />
@@ -574,7 +574,7 @@ In this case, it is possible to use AspectJ with the following context file:
 You can then use the @MonitoredWithSpring annotation as said above,
 or you can use other pointcuts like the following with a common interface (or super-class):
 
-```
+```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:context="http://www.springframework.org/schema/context"
@@ -604,23 +604,22 @@ As pre-requisite for guice, the jar of javamelody must be available in the class
 
 **Step 2 (with annotations):** Add the MonitoringGuiceModule to your Guice module. For example:
 
-```
-	final Module testModule = new AbstractModule() {
-		/** {@inheritDoc} */
-		@Override
-		protected void configure() {
-			// configuration of the Guice monitoring with annotations
-			install(new net.bull.javamelody.MonitoringGuiceModule());
-			// facade
-			bind(TestFacade.class).to(TestFacadeImpl.class);
-		}
-	};
+```java
+final Module testModule = new AbstractModule() {
+	@Override
+	protected void configure() {
+		// configuration of the Guice monitoring with annotations
+		install(new net.bull.javamelody.MonitoringGuiceModule());
+		// facade
+		bind(TestFacade.class).to(TestFacadeImpl.class);
+	}
+};
 ```
 
 Then, just add the annotation `@net.bull.javamelody.MonitoredWithGuice` to all
 implementation classes (not to interfaces) and/or methods you want to monitor. For example:
 
-```
+```java
 @net.bull.javamelody.MonitoredWithGuice
 public class TestImpl implements Test {
 	public void myMethod() {
@@ -651,9 +650,8 @@ Assuming that the business facades have a common interface or super-class
 `com.xyz.someapp.service.Facade` and that you want to monitor all methods of those facades,
 add only the following bindInterceptor in your Guice module:
 
-```
+```java
 final Module testModule = new AbstractModule() {
-	/** {@inheritDoc} */
 	@Override
 	protected void configure() {
 		// configuration of the Guice monitoring with interface
@@ -685,7 +683,7 @@ For this, a Struts interceptor must be added.
 In your Struts xml file, add the following lines (or add the "monitoring" interceptor
 in your default stack) :
 
-```
+```xml
 <package name="default" extends="struts-default" >
 	<interceptors>
 		<interceptor name="monitoring" class="net.bull.javamelody.StrutsInterceptor"/>
@@ -711,7 +709,7 @@ you need to add the javamelody parameter "quartz-default-listener-disabled" with
 and you need to add the property "exposeSchedulerInRepository" with the value "true" for the bean
 "SchedulerFactoryBean" in your applicationContext.xml file.
 
-```
+```xml
 <bean id="quartzScheduler" class="org.springframework.scheduling.quartz.SchedulerFactoryBean">
 	<property name="exposeSchedulerInRepository" value="true" />
 	...
@@ -738,7 +736,7 @@ And add a mail session in the configuration of the application server with the n
 For example, add the following in the tomcat context of your webapp (xml file located in
 `<tomcat_home>/conf/Catalina/localhost/` or in `<tomcat_home>/conf/server.xml`):
 
-```
+```xml
 <Resource name="mail/MySession" auth="Container" type="javax.mail.Session"
 	mail.smtp.host="<smtp server>"
 	mail.smtp.user="<login>"
@@ -768,7 +766,7 @@ above.
 And the name of the mail session should also be added in the parameter `mail-session`.
 For example, for the tomcat context of your webapp:
 
-```
+```xml
 <Parameter name='javamelody.admin-emails' value='admin1@societe.fr,admin2@societe.fr' override='false'/>
 <Parameter name='javamelody.mail-session' value='mail/MySession' override='false'/>
 ```
@@ -781,19 +779,19 @@ monthly, or a combination of daily, weekly and monthly.
 For that, add the parameter `mail-periods` with the periods "day", "week" or "month" separated by commas.
 For example, for the tomcat context of your webapp with a daily period:
 
-```
+```xml
 <Parameter name='javamelody.mail-periods' value='day' override='false'/>
 ```
 
 Or for daily, weekly and monthly periods:
 
-```
+```xml
 <Parameter name='javamelody.mail-periods' value='day,week,month' override='false'/>
 ```
 
 Finally, the tomcat context of your webapp could look like this one:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" ?> 
 <Context docBase="/path_to_mywebapp/mywebapp.war" path="mywebapp" reloadable="false" > 
 	<Resource name="mail/MySession" auth="Container" type="javax.mail.Session"
@@ -848,7 +846,7 @@ for example.
 
 Example of content of the web.xml file for authentication by login and password:
 
-```
+```xml
 <login-config>
 	<auth-method>BASIC</auth-method>
 	<realm-name>Monitoring</realm-name>
@@ -876,7 +874,7 @@ The realm and the users must be defined in the application server,
 and the users must have the "monitoring" role to have access to the reports.
 For example, if tomcat is used with the default realm, modify the content of the conf/tomcat-users.xml file as follows:
 
-```
+```xml
 <?xml version='1.0' encoding='utf-8'?>
 <tomcat-users>
 	<role rolename="monitoring"/>
@@ -886,7 +884,7 @@ For example, if tomcat is used with the default realm, modify the content of the
 
 Or, if you want BASIC authentication with username and password, but do no want to use a realm and "security-constraint" in web.xml, you can add the parameter "authorized-users" in web.xml, in context or in system properties like the other [javamelody parameters](#6-optional-parameters). For example in your WEB-INF/web.xml file:
 
-```
+```xml
 <filter>
 	<filter-name>javamelody</filter-name>
 	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -942,7 +940,7 @@ If you don't have Maven, the jar files can be found in the zip file in "[Downloa
 
 If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is included transitively with javamelody-core), and optionally `itext` to add PDF export, in your `pom.xml` like this:
 
-```
+```xml
 <!-- javamelody-core -->
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
@@ -973,7 +971,7 @@ If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is i
 
 The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream` as an option for the xml and json export or for the remoting with the collector server are:
 
-```
+```xml
 <dependency>
 	<groupId>com.thoughtworks.xstream</groupId>
 	<artifactId>xstream</artifactId>
