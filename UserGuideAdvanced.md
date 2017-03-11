@@ -53,7 +53,7 @@ If you want to have reports in PDF format or weekly reports by mail, copy also t
 
 To declare the jar files in the ear, modify the `/META-INF/application.xml` file in your ear like this:
 
-```
+```xml
 <application version="5"
 	xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/application_5.xsd">
 	....
@@ -129,7 +129,7 @@ Deploy the javamelody.war file in the application server of the centralized serv
 If it is Tomcat, you can write an xml context file named 'javamelody.xml' in the directory
 conf/Catalina/localhost of Tomcat as in the following example:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <Context docBase="<pathto>/javamelody.war" path="javamelody" reloadable="false" >
 	<Parameter name='javamelody.resolution-seconds' value='120' override='false'/>
@@ -212,7 +212,7 @@ collect server by its ip address, forbidding access to the monitoring of the app
 For example, if the monitored application is on the same server as the collect server, the following parameter
 can be added in the `web.xml` file of the monitored application to restrict access and to allow only the local collect server:
 
-```
+```xml
 <init-param>
 	<param-name>allowed-addr-pattern</param-name>
 	<param-value>127\.0\.0\.1</param-value>
@@ -223,7 +223,7 @@ If the monitored application is a Jenkins, JIRA, Confluence or Bamboo server, th
 
 Instead of using `allowed-addr-pattern`, for example when you don't know upfront the ip address of the collect server, you may want to secure access with http basic authentication (username and password) in the monitored application. For that, add the following in the `web.xml` file of the monitored application:
 
-```
+```xml
 <login-config>
 	<auth-method>BASIC</auth-method>
 	<realm-name>Monitoring</realm-name>
@@ -244,7 +244,7 @@ Instead of using `allowed-addr-pattern`, for example when you don't know upfront
 
 The realm and the user used by the collect server must be defined in the monitored application server, and the user must have the "monitoring" role to have access. For example, if tomcat is used with the default realm in the monitored application server, modify the content of the conf/tomcat-users.xml file as follows:
 
-```
+```xml
 <?xml version='1.0' encoding='utf-8'?>
 <tomcat-users>
 	<role rolename="monitoring"/>
@@ -274,7 +274,7 @@ If the application to monitor contains some business façades with Java interfac
 
 First, if these façades are EJB3, Spring or Guice, then it is simpler to use the configuration described in the user guide. Otherwise let's say that a business façade has an interface with an implementation, which is instanciated in a factory for example as below:
 
-```
+```java
 public interface MyFacade { ... }
 
 public class MyFacadeImpl implements MyFacade { ... }
@@ -289,7 +289,7 @@ public class Factory {
 
 So it is a standard Java interface (ie POJI or Plain Old Java Interface). Then you just need to modify the code of the instanciation like this:
 
-```
+```java
 public class Factory {
 	public static MyFacade createMyFacade() {
 		final MyFacade myFacade = net.bull.javamelody.MonitoringProxy.createProxy(new MyFacadeImpl());
@@ -303,7 +303,7 @@ As pre-requisites for this, the jar of javamelody must be available in the class
 If the name displayed by the monitoring for the class does not please you,
 you can name the proxy like this:
 
-```
+```java
 public class Factory {
 	public static MyFacade createMyFacade() {
 		final MyFacade myFacade = net.bull.javamelody.MonitoringProxy.createProxy(new MyFacadeImpl(), "my business use case");
@@ -330,11 +330,11 @@ If you use MongoDB V3, you can monitor calls to MongoDB collections (_since v1.6
 
 To enable the MongoDB monitoring, after getting your database in your code
 
-``` Database database = mongoClient.getDatabase("test") ```
+```java Database database = mongoClient.getDatabase("test") ```
 
 add the following code:
 
-```database = net.bull.javamelody.MongoWrapper.createDatabaseProxy(database)```
+```java database = net.bull.javamelody.MongoWrapper.createDatabaseProxy(database)```
 
 Then calls to MongoDB will be displayed in the "Services statistics", like "mycollection.find" for example.
 
@@ -344,7 +344,7 @@ Inspired by [Apache Sirona](http://sirona.incubator.apache.org/)
 If you use JPA with a persistence.xml file, you can monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html).
 
 To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.0"
 			xmlns="http://java.sun.com/xml/ns/persistence"
@@ -360,7 +360,7 @@ To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.j
 
 If you have in your environment a single "real" JPA provider, it should be found automatically.
 But if that's not the case or if you want to force the implementation, set the property `net.bull.javamelody.jpa.provider` to the real implementation you want. For example:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.0"
 			xmlns="http://java.sun.com/xml/ns/persistence"
@@ -389,7 +389,7 @@ It will enable the display of statistics of sql requests and the display of acti
 For example, if you use an "hibernate.cfg.xml" file, add the following with the other Hibernate
 properties:
 
-```
+```xml
 <property name="hibernate.jdbc.factory_class">net.bull.javamelody.HibernateBatcherFactory</property>
 ```
 
@@ -447,7 +447,7 @@ For this, copy the files `javamelody.jar` and `jrobin-x.jar` and optionally `ite
 
 Then add the following lines in the web.xml file of the conf directory of Tomcat (and not in the WEB-INF/web.xml files of the webapps).
 
-```
+```xml
 <filter>
 	<filter-name>javamelody</filter-name>
 	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -483,7 +483,7 @@ In general, JavaMelody is installed in a webapp with a server such as Tomcat. Bu
   * Then, copy this example of [EmbeddedServer](../blob/master/javamelody-for-standalone/src/main/java/net/bull/javamelody/EmbeddedServer.java) class in your application.
   * And you can start the server [like this](../blob/master/javamelody-for-standalone/src/main/java/example/Main.java). For example, add the following in the main class of your application:
 
-```
+```java
 final Map<Parameter, String> parameters = new HashMap<>();
 // you can add basic auth:
 parameters.put(Parameter.AUTHORIZED_USERS, "admin:pwd");
@@ -534,7 +534,7 @@ java.util.logging, in the same category with the level "info" or "warn".
 If the logback library is available in your monitored webapp, you can display debugging logs
 by adding or modifying the "logback.xml" file in your "WEB-INF/classes" directory. For example:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <configuration>
 	<appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
@@ -563,7 +563,7 @@ by adding or modifying the "logback.xml" file in your "WEB-INF/classes" director
 Or if the log4j library is available in your monitored webapp, you can display debugging logs
 by adding or modifying the "log4j.xml" file in your "WEB-INF/classes" directory. For example:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
 <log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/" debug="false">
@@ -637,7 +637,7 @@ You can include links to your custom reports in the floating menu on the right o
 For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide#6-optional-parameters). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
 
 For example:
-```
+```xml
 <init-param>
 	<param-name>custom-reports</param-name>
 	<param-value>Send feedback,My custom report</param-value>
@@ -661,7 +661,7 @@ It can be helpful to customize styles, icons, effects and javascript or help fil
 The reports can be adapted to the styles of some enterprise applications with the CSS file.
 For example, add the following, before the monitoring filter, in the web.xml file of your webapp, in order to use your own css or icons:
 
-```
+```xml
 <filter>
 	<filter-name>customResourceFilter</filter-name>
 	<filter-class>net.bull.javamelody.CustomResourceFilter</filter-class>
@@ -692,7 +692,7 @@ The MonitoringFilter documented in the [user guide](UserGuide#2-webxml-file) is 
 
 If for some reason, you want to use a servlet to display the reports, then such a servlet already exists and you can use it by adding the following in the WEB-INF/web.xml file of your webapp:
 
-```
+```xml
 <servlet>
 	<servlet-name>monitoringServlet</servlet-name>
 	<servlet-class>net.bull.javamelody.ReportServlet</servlet-class>
