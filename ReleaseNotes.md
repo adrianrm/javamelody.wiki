@@ -183,7 +183,7 @@ dependencies {
   * added: new parameter "authorized-users" for **BASIC authentication** with username and password to access the reports in the monitored webapp or in the optional collect server ([revision 3890](https://code.google.com/p/javamelody/source/detail?r=3890), [revision 3914](https://code.google.com/p/javamelody/source/detail?r=3914), thanks to _Benjamin Durand_).
 
 If you want BASIC auth but do no want to [use a realm and "security-constraint" in web.xml](UserGuide#16-security), you can add the parameter "**authorized-users**" in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example in your WEB-INF/web.xml file:
-```
+```xml
 	<filter>
 		<filter-name>javamelody</filter-name>
 		<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
@@ -240,7 +240,7 @@ If you want BASIC auth but do no want to [use a realm and "security-constraint" 
   * added: **Custom reports**. You can now include links to your custom reports in the floating menu described above.
 For that, add a parameter named "custom-reports" like the other [javamelody parameters](UserGuide#6-optional-parameters). In the value of this parameter, put the list of names of your custom reports separated with commas. Then for each custom report, add a parameter with the same name and its path as value.
 For example:
-```
+```xml
 		<init-param>
 			<param-name>custom-reports</param-name>
 			<param-value>Send feedback,My custom report</param-value>
@@ -263,7 +263,7 @@ This [example can be seen in the demo](http://demo.javamelody.cloudbees.net/moni
 If you use JPA with a persistence.xml file, you can now monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) (_since v1.50_).
 
 To enable the JPA monitoring with JPA statistics in the report, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file. For example:
-```
+```xml
 	<?xml version="1.0" encoding="UTF-8"?>
 	<persistence version="2.0"
 				xmlns="http://java.sun.com/xml/ns/persistence"
@@ -279,7 +279,7 @@ To enable the JPA monitoring with JPA statistics in the report, set `net.bull.ja
 
 If you have in your environment a single "real" JPA provider it should be found automatically.
 But if that's not the case of if you want to force the implementation set the property `net.bull.javamelody.jpa.provider` to the real implementation you want. For example:
-```
+```xml
 	<?xml version="1.0" encoding="UTF-8"?>
 	<persistence version="2.0"
 				xmlns="http://java.sun.com/xml/ns/persistence"
