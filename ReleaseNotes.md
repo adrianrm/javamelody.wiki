@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  *
+  * 
 
 ### 1.64.0 ###
 
