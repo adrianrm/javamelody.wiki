@@ -87,12 +87,14 @@ This is an internal reminder of the steps of the release process.
   * **update [Release notes](ReleaseNotes)** with version
   * **package collector server**: put release version in javamelody-collector-server/pom.xml and clean install
   * **package spring boot starter**: put release version in javamelody-spring-boot-starter/pom.xml and clean install
+  * **package alfresco add-on**: put release version in alfresco-javamelody/pom.xml and clean install
   * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone, javamelody-spring-boot-starter, javamelody-for-spring-boot
   * **publish artefacts in Maven central**
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version.jar
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-sources.jar -Dclassifier=sources
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-javadoc.jar -Dclassifier=javadoc
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-collector-server-version.pom -Dfile=javamelody-collector-server-version.war
+    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-spring-boot-starter-version.pom -Dfile=javamelody-spring-boot-starter-version.war
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=alfresco-javamelody-addon-version.pom -Dfile=alfresco-javamelody-addon-version.amp
     * https://oss.sonatype.org/ : log in, close and release
   * **jenkins plugin** (https://github.com/jenkinsci/monitoring-plugin)
