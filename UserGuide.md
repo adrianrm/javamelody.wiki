@@ -126,8 +126,7 @@ Please note that the javamelody.war file is not used in installation here. And t
 
 ### 1. Jar files ###
 
-Copy the files [javamelody.jar](../releases) and [jrobin-x.jar](../releases/download/javamelody-core-1.49.0/jrobin-1.5.9.jar), located at the root of the supplied [javamelody.zip](../releases) file,
-to the WEB-INF/lib directory of the war of the webapp to monitor.
+Copy the files [javamelody.jar](../releases) and [jrobin-1.5.9.jar](../releases/download/javamelody-core-1.49.0/jrobin-1.5.9.jar) to the WEB-INF/lib directory of the war of the webapp to monitor.
 
 Or if you use Maven, add the javamelody-core [dependency](#dependencies) in the pom.xml file of your webapp.
 
