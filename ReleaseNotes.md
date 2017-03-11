@@ -31,7 +31,7 @@
 
   * doc added: [Summary of javamelody parameters](Parameters) to extend the [user's guide](UserGuide) 
   * removed: specific support of Jonas application server for datasource monitoring ([dab4131](../commit/dab4131c3d7d3d594779027d365224df324bc8f6))
-  * zip file of sources is not published anymore in [releases](../releases), since source code is easy to [browse](..) or to download for each [release](../releases).
+  * removed: zip file of sources is not published anymore in [releases](../releases), since source code is easy to [browse](..) or to download for each [release](../releases).
 
 ### 1.63.0 ###
 
