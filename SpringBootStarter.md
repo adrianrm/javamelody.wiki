@@ -30,7 +30,7 @@ If your application can't start because of auto-proxy issues, add the following 
 
 ## Configuration
 
-If you want, you can configure other settings be using configuration properties prefixed with `javamelody` in your `application.yml` or `application.properties`.
+If you want, you can configure other settings by using configuration properties prefixed with `javamelody` in your `application.yml` or `application.properties`.
 
 Example for `application.yml`:
 
