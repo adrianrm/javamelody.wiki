@@ -2,8 +2,9 @@
 
   * 
 
-### 1.64.0 ###
+### 1.65.0 ###
 
+  * fix NoSuchMethodError: net.sf.ehcache.Ehcache.getStatistics() in 1.64 (issue [#616](../issues/616))
   * fix compatibility with **Java 9**. (PR [#609](../pull/609) for issue [#556](../issues/556) , thanks to _James Pether Sörling_)
   * In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), fix [JENKINS-42112](https://issues.jenkins-ci.org/browse/JENKINS-42112) : HTTP user session is reported as "anonymous" when using anything but AbstractPasswordBasedSecurityRealm (like Google login plugin or Cloudbees Operations Center).
   * In the [Liferay plugin](LiferayPlugin), fix compatibility with **Liferay 7** ([649fd35](../commit/649fd357c28d35d561c5f62d6909a05720634a69) and PR [#7](https://github.com/javamelody/liferay-javamelody/pull/7) with help from _Inácio Nery_ from Liferay, fixed in [1.63.1](https://github.com/javamelody/liferay-javamelody/releases))
