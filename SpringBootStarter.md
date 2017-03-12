@@ -1,4 +1,4 @@
-The JavaMelody Spring Boot Starter facilitates the integration of JavaMelody in Spring Boot web applications.
+The [JavaMelody Spring Boot Starter](../tree/master/javamelody-for-spring-boot-starter) facilitates the integration of JavaMelody in Spring Boot web applications.
 
 ## Integration
 
