@@ -936,7 +936,7 @@ and where `<context>` is the name of the context of the webapp which you have co
 
 ## Dependencies ##
 
-If you don't have Maven, the jar files can be found in "[Download](../releases)" or inside the directory [src/test/test-webapp/WEB-INF/lib](../tree/master/javamelody-core/src/test/test-webapp/WEB-INF/lib).
+If you don't have Maven, the jar files can be found in "[Download](../releases)" or here: [jrobin-1.5.9](https://repo1.maven.org/maven2/org/jrobin/jrobin/1.5.9/jrobin-1.5.9.jar) and [itext-2.1.7](https://repo1.maven.org/maven2/com/lowagie/itext/2.1.7/itext-2.1.7.jar).
 
 If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is included transitively with javamelody-core), and optionally `itext` to add PDF export, in your `pom.xml` like this:
 
