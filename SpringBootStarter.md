@@ -14,7 +14,7 @@ To integrate JavaMelody in a Spring Boot app, simply add the following dependenc
 </dependency>
 ```
 
-When running you spring-boot application, open http://localhost:8080/monitoring to browse the monitoring reports.
+Then you can run your spring-boot application and open http://localhost:8080/monitoring to browse the monitoring reports.
 
 Optionally, add the [iText 2.1.7 dependency](UserGuide#dependencies) in your pom.xml if you want to use PDF exports.
 
