@@ -202,7 +202,7 @@ Note: it is not possible to monitor one application in several collect servers o
 
 In order for the collect server to monitor an application, the monitoring should be setup in this application
 as written at the start of this chapter.
-When the monitoring is setup in the application, it is not compulsory to include the `jrobin-*.jar` file in the
+When the monitoring is setup in the application, it is not compulsory to include the `jrobin-1.5.9.jar` file in the
 WEB-INF/lib directory of the application, as only the collect server will handle the charts for this application.
 
 
@@ -444,7 +444,7 @@ If there is one or several webapp(s) to monitor which are deployed on Tomcat 6,
 it is possible to monitor this or these webapp(s) without modification of this or these webapp(s).
 That is to say without modification of the war file or of the directory of these webapps.
 
-For this, copy the files `javamelody.jar` and `jrobin-x.jar` and optionally `itext-x.jar` in the lib directory of Tomcat 6 (and not in the WEB-INF/lib directories of the webapps).
+For this, copy the files `javamelody.jar` and `jrobin-1.5.9.jar` and optionally `itext-2.1.7.jar` in the lib directory of Tomcat 6 (and not in the WEB-INF/lib directories of the webapps).
 
 Then add the following lines in the web.xml file of the conf directory of Tomcat (and not in the WEB-INF/web.xml files of the webapps).
 
