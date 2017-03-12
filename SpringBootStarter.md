@@ -1,0 +1,82 @@
+The JavaMelody Spring Boot Starter facilitates the integration of JavaMelody in Spring Boot web applications.
+
+## Integration
+
+See the [example project](../tree/master/javamelody-for-spring-boot) for a demonstration.
+
+To integrate JavaMelody in a Spring Boot app, simply add the following dependency to your Maven pom.xml:
+
+```xml
+<dependency>
+	<groupId>net.bull.javamelody</groupId>
+	<artifactId>javamelody-spring-boot-starter</artifactId>
+	<version>1.64.0</version>
+</dependency>
+```
+
+When running you spring-boot application, open http://localhost:8080/monitoring to browse the monitoring reports.
+
+Optionally, add the [iText 2.1.7 dependency](UserGuide#dependencies) in your pom.xml if you want to use PDF exports.
+
+Spring Services and Controllers will be automatically monitored according to that configuration. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
+
+If your application can't start because of auto-proxy issues, add the following dependency in your pom.xml:
+```xml
+<dependency>
+	<groupId>org.aspectj</groupId>
+	<artifactId>aspectjweaver</artifactId>
+</dependency> 
+```
+
+## Configuration
+
+If you want, you can configure other settings be using configuration properties prefixed with `javamelody` in your `application.yml` or `application.properties`.
+
+Example for `application.yml`:
+
+    javamelody:
+      # Enable JavaMelody auto-configuration (optional, default: true)
+      enabled: true
+      # Data source names to exclude from monitoring (optional, comma-separated)
+      excluded-datasources: secretSource,topSecretSource
+      # Enable monitoring of Spring services and controllers (optional, default: true)
+      spring-monitoring-enabled: true
+      # Initialization parameters for JavaMelody (optional)
+      # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
+      init-parameters:
+        # log http requests
+        log: true
+        # to exclude images, css, fonts and js urls from the monitoring:
+        #url-exclude-pattern: (/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
+        # to add basic auth:
+        #authorized-users: admin:pwd
+        # to change the default storage directory:
+        #storage-directory: /tmp/javamelody
+        # to change the default "/monitoring" path
+        #monitoring-path: /admin/performance
+
+
+Example for `application.properties`:
+
+    # Enable JavaMelody auto-configuration (optional, default: true)
+    javamelody.enabled=true
+    # Data source names to exclude from monitoring (optional, comma-separated)
+    javamelody.excluded-datasources=secretSource,topSecretSource
+    # Enable monitoring of Spring services and controllers (optional, default: true)
+    javamelody.spring-monitoring-enabled=true
+    # Initialization parameters for JavaMelody (optional)
+    # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
+    #    log http requests
+    javamelody.init-parameters.log=true
+    #    to exclude images, css, fonts and js urls from the monitoring:
+    # javamelody.init-parameters.url-exclude-pattern=(/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
+    #    to add basic auth:
+    # javamelody.init-parameters.authorized-users=admin:pwd
+    #    to change the default storage directory:
+    # javamelody.init-parameters.storage-directory=/tmp/javamelody
+    #    to change the default "/monitoring" path
+    # javamelody.init-parameters.monitoring-path=/admin/performance
+
+~~Or here is an integration without the Spring Boot Starter:
+  * Add [JavaMelody dependency](UserGuide#dependencies) in you application.
+  * Then, copy this example of [JavaMelodyConfiguration](../blob/javamelody-core-1.63.0/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.~~
