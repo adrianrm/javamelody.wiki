@@ -77,6 +77,6 @@ Example for `application.properties`:
     #    to change the default "/monitoring" path
     # javamelody.init-parameters.monitoring-path=/admin/performance
 
-~~Or here is an integration without the Spring Boot Starter:
-  * Add [JavaMelody dependency](UserGuide#dependencies) in you application.
-  * Then, copy this example of [JavaMelodyConfiguration](../blob/javamelody-core-1.63.0/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.~~
+## Or integration without the Spring Boot Starter:
+  * Add [javamelody-core dependency](UserGuide#dependencies) in your pom.xml.
+  * Then, copy this example of [JavaMelodyConfiguration](../blob/javamelody-core-1.63.0/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
