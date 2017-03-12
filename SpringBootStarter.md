@@ -34,6 +34,7 @@ If you want, you can configure other settings be using configuration properties 
 
 Example for `application.yml`:
 
+```yml
     javamelody:
       # Enable JavaMelody auto-configuration (optional, default: true)
       enabled: true
@@ -54,10 +55,11 @@ Example for `application.yml`:
         #storage-directory: /tmp/javamelody
         # to change the default "/monitoring" path
         #monitoring-path: /admin/performance
-
+```
 
 Example for `application.properties`:
 
+```properties
     # Enable JavaMelody auto-configuration (optional, default: true)
     javamelody.enabled=true
     # Data source names to exclude from monitoring (optional, comma-separated)
@@ -76,6 +78,7 @@ Example for `application.properties`:
     # javamelody.init-parameters.storage-directory=/tmp/javamelody
     #    to change the default "/monitoring" path
     # javamelody.init-parameters.monitoring-path=/admin/performance
+```
 
 ## Or integration without the Spring Boot Starter
   * Add [javamelody-core dependency](UserGuide#dependencies) in your pom.xml.
