@@ -37,6 +37,7 @@
   * doc added: [Summary of javamelody parameters](Parameters) to extend the [user's guide](UserGuide) 
   * removed: specific support of Jonas application server for datasource monitoring ([dab4131](../commit/dab4131c3d7d3d594779027d365224df324bc8f6))
   * removed: zip file of sources is not published anymore in [releases](../releases), since source code is easy to [browse](..) or to download for each [release](../releases).
+  * moved: source and jar file download of the [JIRA / Confluence / Bamboo plugin](AtlassianPlugin) is moved to [a new repository](https://github.com/javamelody/jira-confluence-javamelody/releases)
 
 ### 1.63.0 ###
 
