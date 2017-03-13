@@ -22,7 +22,7 @@ If you want to rebuild the development version and not a particular release, clo
 https://github.com/javamelody/javamelody/
 
 After decompressing the zip file or after the checkout, you can use the "all" target of the ant script (without maven) to recompile from sources in javamelody-core
-and to build the javamelody.jar, jira-javamelody.jar and javamelody.war files which are those available in "Releases".
+and to build the javamelody.jar and javamelody.war files which are those available in "Releases".
 You must define the environment variable JAVA\_HOME with the path
 of a JDK 1.7 to compile the sources.
 
@@ -59,7 +59,7 @@ The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan
 
 ### Plugins ###
 
-* [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody) : The sources for the JIRA/Confluence/Bamboo plugin are with the sources of JavaMelody at http://javamelody.googlecode.com/svn/trunk/javamelody-core/. As said above, you can use the "all" target of the ant script to build the jira-javamelody.jar file.
+* [JIRA/Confluence/Bamboo plugin](https://plugins.atlassian.com/plugins/net.bull.javamelody) : The sources for the JIRA/Confluence/Bamboo plugin are at https://github.com/javamelody/jira-confluence-javamelody.
 * [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) : The manager of sources for the Jenkins Monitoring plugin is git at https://github.com/jenkinsci/monitoring-plugin. Use maven commands "mvn hpi:run" or "mvn package" like for all [Jenkins plugins](http://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial).
 * [Grails plugin](http://www.grails.org/plugin/grails-melody) : The manager of sources for the JavaMelody Grails plugin is git at https://github.com/javamelody/grails-melody-plugin (previously Subversion at http://svn.codehaus.org/grails-plugins/grails-grails-melody/trunk/)
 * [Liferay plugin](UserGuide#liferay-plugin) : The manager of sources for the JavaMelody plugin for Liferay is git at https://github.com/javamelody/liferay-javamelody
@@ -81,13 +81,13 @@ This is an internal reminder of the steps of the release process.
     * revert files if needed
     * mvn release:prepare release:perform
     * tag is created [here](../releases)
-  * call **ant** target "zip" of build.xml to package files
+  * ~~call **ant** target "zip" of build.xml to package files~~
   * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
-  * **draft a new release** with the [tag](../releases) and **upload** jar, war, ~~zip~~ and jira-javamelody.jar files
-  * **update [Release notes](ReleaseNotes)** with version
   * **package collector server**: put release version in javamelody-collector-server/pom.xml and clean install
   * **package spring boot starter**: put release version in javamelody-spring-boot-starter/pom.xml and clean install
   * **package alfresco add-on**: put release version in alfresco-javamelody/pom.xml and clean install
+  * **draft a new release** with the [tag](../releases) and **upload** jar, war, ~~zip and jira-javamelody.jar~~ files
+  * **update [Release notes](ReleaseNotes)** with version
   * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone, javamelody-spring-boot-starter, javamelody-for-spring-boot
   * **publish artefacts in Maven central**
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version.jar
@@ -109,6 +109,9 @@ This is an internal reminder of the steps of the release process.
     * mvn release:prepare release:perform
     * edit release notes for version: https://wiki.jenkins-ci.org/display/JENKINS/Monitoring
   * **jira / confluence / bamboo plugin**
+    * increment javamelody-core version and project's version in https://github.com/javamelody/jira-confluence-javamelody/blob/master/pom.xml
+    * mvn clean package to package the jar file in the target directory
+    * create [release](https://github.com/javamelody/jira-confluence-javamelody/releases) and attach the jar file
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
     * add version
   * **sonar plugin**
