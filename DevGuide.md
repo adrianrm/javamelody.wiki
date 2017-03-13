@@ -127,7 +127,7 @@ This is an internal reminder of the steps of the release process.
     * mvn clean package to package the amp file in the target directory
     * create [release](https://github.com/javamelody/alfresco-javamelody/releases) and attach the amp file
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
-  * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies)
+  * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies) and in [SpringBootStarter](SpringBootStarter)
   * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
     * increment javamelody-core and plugin versions in build.gradle
     * edit user / password in .grails\settings.groovy
