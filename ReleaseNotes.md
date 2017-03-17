@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_)
+  * Liferay plugin published in the [Liferay marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285). (v1.65 review pending)
 
 ### 1.65.0 ###
 
