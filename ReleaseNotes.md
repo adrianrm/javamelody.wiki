@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  * fix [#617](../issues/617) Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_)
+  * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_)
 
 ### 1.65.0 ###
 
