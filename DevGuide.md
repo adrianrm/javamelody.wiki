@@ -42,8 +42,7 @@ The development is done with [Eclipse](http://www.eclipse.org) in its latest ver
 
 The manager of sources is GitHub at https://github.com/javamelody/javamelody/
 
-The charset of files is UTF-8. The Eclipse configuration is supplied in sources with the configuration of
-code formater, clean-up, warnings and of checkstyle, pmd, findbugs and lint4j plugins.
+The charset of files is UTF-8. The style guide is the [google's style guide](https://google.github.io/styleguide/javaguide.html) except for tab indentation. The Eclipse configuration is supplied in sources with the configuration of code formater, clean-up, warnings and of checkstyle, pmd, findbugs and lint4j plugins.
 The infinitest eclipse plugin is also recommended.
 
 The official languages of the project are french for javadoc but english for technical terms.
