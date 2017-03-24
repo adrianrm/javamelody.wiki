@@ -2,7 +2,7 @@ Most features of JavaMelody are enabled based on automatic detection and some fe
 
 For features needing JavaMelody parameters, here is a summary.
 
-| Parameter | Description | Default value in classic app ||
+| Parameter | Description | Default value in classic app | |
 |:-----------|:----------|:----------|:----------|
 | url-exclude-pattern | Regexp to exclude some urls such as /static/.* || [doc](UserGuide#5-supplements-in-webxml) |
 | http-transform-pattern | Regexp to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example), in order to aggregate the statistics || [doc](UserGuide#6-optional-parameters) |
@@ -29,7 +29,7 @@ For features needing JavaMelody parameters, here is a summary.
 
 ### Advanced JavaMelody parameters
 
-| Parameter | Description | Default value ||
+| Parameter | Description | Default value | |
 |:-----------|:----------|:----------|:----------|
 | jsp-transform-pattern | Regexp to transform descriptions of jsp pages || [doc](UserGuide#6-optional-parameters) |
 | ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
