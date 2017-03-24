@@ -4,9 +4,9 @@ For features needing JavaMelody parameters, here is a summary.
 
 | Parameter | Description | Default value in classic app | |
 |:-----------|:----------|:----------|:----------|
-| url-exclude-pattern | Regexp to exclude some urls such as /static/.* || [doc](UserGuide#5-supplements-in-webxml) |
-| http-transform-pattern | Regexp to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example), in order to aggregate the statistics || [doc](UserGuide#6-optional-parameters) |
-| sql-transform-pattern | Regexp to transform descriptions of sql requests (not binded identifiers for a "in" clause for example) || [doc](UserGuide#6-optional-parameters) |
+| url-exclude-pattern | Regexp to exclude some urls such as /static/.* | | [doc](UserGuide#5-supplements-in-webxml) |
+| http-transform-pattern | Regexp to transform descriptions of http requests and to delete dynamic parts (identifiers of objects for example), in order to aggregate the statistics | | [doc](UserGuide#6-optional-parameters) |
+| sql-transform-pattern | Regexp to transform descriptions of sql requests (not binded identifiers for a "in" clause for example) | | [doc](UserGuide#6-optional-parameters) |
 | log | Enables log of http requests at the INFO level | false | [doc](UserGuide#6-optional-parameters) |
 | storage-directory | Absolute or relative path of the storage directory | javamelody | [doc](UserGuide#6-optional-parameters) |
 | resolution-seconds | Resolution of the charts in seconds | 60 | [doc](UserGuide#6-optional-parameters) |
@@ -31,16 +31,16 @@ For features needing JavaMelody parameters, here is a summary.
 
 | Parameter | Description | Default value | |
 |:-----------|:----------|:----------|:----------|
-| jsp-transform-pattern | Regexp to transform descriptions of jsp pages || [doc](UserGuide#6-optional-parameters) |
-| ejb-transform-pattern | Idem for ejb3 methods || [doc](UserGuide#6-optional-parameters) |
-| spring-transform-pattern | Idem for spring methods || [doc](UserGuide#6-optional-parameters) |
-| guice-transform-pattern | Idem for guice methods || [doc](UserGuide#6-optional-parameters) |
-| services-transform-pattern | Idem for java services methods || [doc](UserGuide#6-optional-parameters) |
-| error-transform-pattern | Idem http system error || [doc](UserGuide#6-optional-parameters) |
-| log-transform-pattern | Idem for system error logs || [doc](UserGuide#6-optional-parameters) |
-| job-transform-pattern | Idem for jobs || [doc](UserGuide#6-optional-parameters) |
-| jsf-transform-pattern | Idem for jsf actions || [doc](UserGuide#6-optional-parameters) |
-| struts-transform-pattern | Idem for struts actions || [doc](UserGuide#6-optional-parameters) |
+| jsp-transform-pattern | Regexp to transform descriptions of jsp pages | | [doc](UserGuide#6-optional-parameters) |
+| ejb-transform-pattern | Idem for ejb3 methods | | [doc](UserGuide#6-optional-parameters) |
+| spring-transform-pattern | Idem for spring methods | | [doc](UserGuide#6-optional-parameters) |
+| guice-transform-pattern | Idem for guice methods | | [doc](UserGuide#6-optional-parameters) |
+| services-transform-pattern | Idem for java services methods | | [doc](UserGuide#6-optional-parameters) |
+| error-transform-pattern | Idem http system error | | [doc](UserGuide#6-optional-parameters) |
+| log-transform-pattern | Idem for system error logs | | [doc](UserGuide#6-optional-parameters) |
+| job-transform-pattern | Idem for jobs | | [doc](UserGuide#6-optional-parameters) |
+| jsf-transform-pattern | Idem for jsf actions | | [doc](UserGuide#6-optional-parameters) |
+| struts-transform-pattern | Idem for struts actions | | [doc](UserGuide#6-optional-parameters) |
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-excluded-packages | Packages to exclude from sampling | see doc | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-included-packages | White list of package to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
