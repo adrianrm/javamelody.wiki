@@ -51,7 +51,8 @@ You can also browse the sources at [grepcode](http://grepcode.com/file/repo1.mav
   * [atamenko (Russian)](http://atamanenko.blogspot.com/2010/02/grails.html)
 
 <br />
-JavaMelody search in [mailing lists on the Internet](http://markmail.org/search/?q=javamelody) (Markmail).
+
+JavaMelody search in [mailing lists on the Internet](http://markmail.org/search/?q=javamelody) (Markmail)
 
 [JavaMelody users' group](http://groups.google.com/group/javamelody)
 
