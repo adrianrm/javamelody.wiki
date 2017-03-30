@@ -10,6 +10,8 @@ You can browse the monitoring page at `http://<host>:<port>/monitoring`. For exa
 
 Authentication and portal "Administrator" role are required to access this monitoring page.
 
+The Liferay plugin is also published in the [Liferay marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285).
+
 ### SQL monitoring ###
 
 Then, if you want to monitor the SQL requests executed by Liferay and the jdbc connections used (_since v1.59.1_):
