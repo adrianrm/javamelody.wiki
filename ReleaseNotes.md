@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_)
+  * added: Display webapp dependencies in a new page, accessed by a link in the System informations details, and include detailed name, website url, Maven groupId:artifactId:version and license of each dependency, based on Maven pom.xml files. ([388c1f9](../commit/388c1f91184b2908da5c8502a83346af7fa40e75), except in JIRA/Confluence/Bamboo because of OSGi restrictions)
 
 ### 1.65.0 ###
 
