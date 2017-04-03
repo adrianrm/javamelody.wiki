@@ -50,7 +50,7 @@ And
   1. ~~Rich **desktop UI**, with [swing](http://java.sun.com/docs/books/tutorial/uiswing/) and [java web start](http://java.sun.com/javase/technologies/desktop/javawebstart/index.jsp)~~ (done, [ReleaseNotes#1.42.0](ReleaseNotes#1.42.0))
   1. **[Munin](http://munin.projects.linpro.no/)/[Nagios](http://www.nagios.org/)/[Zabbix](http://www.zabbix.com)** plugin to display some graphs in those tools
   1. ~~Add the Nagios plugin by Shawn Bower in the user guide in addition to the [External API](ExternalAPI#png-and-lastvalue), if it works well.~~ (done)
-  1. When monitoring-spring.xml is used (or monitoring-spring-aspectj.xml), add a page to display beans in the Spring context by adding a bean which implements ApplicationContextAware
+  1. ~~When monitoring-spring.xml is used (or monitoring-spring-aspectj.xml), add a page to display beans in the Spring context by adding a bean which implements ApplicationContextAware~~ (done, [5cd7c5a](../commit/5cd7c5a1a76e7e20c8c02ce7661aba067565067e))
   1. Add a plugin interceptor to monitor sql requests in mybatis when no other sql monitoring, such as a datasource from JNDI, is used
   1. Play framework, see [stackoverflow](http://stackoverflow.com/questions/7409112/javamelody-and-play-framework)
   1. Extract informations from bonecp such as max connections like from dbcp
