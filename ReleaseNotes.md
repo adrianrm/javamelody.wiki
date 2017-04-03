@@ -3,7 +3,7 @@
   * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_)
   * improved: When displaying Java sources from stack-traces, locate more sources by reading Maven pom.xml of the webapp and of the other dependencies, when they exist.
   * added: Display **webapp dependencies** in a new page, accessed by a link in the System informations details, and include detailed name, website url, Maven groupId:artifactId:version and license of each dependency, based on Maven pom.xml files. ([388c1f9](../commit/388c1f91184b2908da5c8502a83346af7fa40e75), except in JIRA/Confluence/Bamboo because of OSGi restrictions)
-  * added: With Spring, when using `net/bull/javamelody/monitoring-spring.xml` or the [Spring boot starter](SpringBootStarter), add a link to display "Spring beans", in System informations next to the "JNDI tree" link (([5cd7c5a](../commit/5cd7c5a1a76e7e20c8c02ce7661aba067565067e)).
+  * added: With Spring, when using `net/bull/javamelody/monitoring-spring.xml` or the [Spring boot starter](SpringBootStarter), add a link to display "Spring beans", in System informations next to the "JNDI tree" link ([5cd7c5a](../commit/5cd7c5a1a76e7e20c8c02ce7661aba067565067e)).
 
 ### 1.65.0 ###
 
