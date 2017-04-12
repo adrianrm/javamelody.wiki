@@ -65,3 +65,4 @@ For features needing JavaMelody parameters, here is a summary.
 | javamelody-swing-url | url of the javamelody desktop jar file | [this url](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.49.0/javamelody-swing-1.56.0.jar) |
 | logger-class | Full name of a class implementing net.bull.javamelody.JavaMelodyLogger and to be used by javamelody logs | automatic based on loggers available |
 | application-name | Explicit name of the application | automatic based on context path and hostname |
+| application-version | Explicit version of the application | automatic based on Maven pom if exists |
