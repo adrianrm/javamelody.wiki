@@ -21,7 +21,7 @@ And
   1. Display the 100 latest slow requests for each counter (duration at severe level when they were executed), including user and http parameters
   1. ~~Sampling of thread stack traces to detect cpu hotspots (similarly to VisuaVM sampler but with a lower rate and with no configuration). The packages java, javax, sun, com.sun should be excluded. (And for memory hotspots?).~~ (done in 1.47, [issue 149](../issues/149))
   1. ~~In the collector server, do not display all the applications at the top if there are more than 10 of them, and display them with a show and collapse link~~. (done)
-  1. Cannot remove in the GUI an application from the collector server when the application no longer exists or is no longer using javamelody. When trying to select it, the collector server is showing an error 500 with the message "Data unavailable for the application". (Meanwhile, it is possible to remove the application directly from the applications.properties file in the temp directory.)
+  1. ~~Cannot remove in the GUI an application from the collector server when the application no longer exists or is no longer using javamelody. When trying to select it, the collector server is showing an error 500 with the message "Data unavailable for the application". (Meanwhile, it is possible to remove the application directly from the applications.properties file in the temp directory.)~~ ([done](../commit/313a74e1299ec20891e4b58964bf1ccab7e5486d))
   1. Inline drill-down in child requests, for example in the detail of a request
   1. ~~Add a pdf report of the detail of a request~~ ([done](../commit/28e24742c6a2a9838ce1aaf34acb152b031e6497)) 
   1. Add the 90th or 95th percentile in zoomed graphics, besides the mean (org.jrobin.data.DataProcessor.getPercentile)
