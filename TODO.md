@@ -41,7 +41,7 @@ And
   1. ~~Highlight sql keywords or format sql requests before display in the sql statistics~~ ([Highlighted done](../commit/d78734c3980b508ad678b9df3f10a89ea2559b72))
   1. Add a button to kill a system process and its children in the process list?
   1. ~~Monitoring of [nio buffers](http://blogs.oracle.com/alanb/entry/monitoring_direct_buffers) if Java 7 and of the new [% system cpu](http://download.oracle.com/javase/7/docs/jre/api/management/extension/com/sun/management/OperatingSystemMXBean.html#getSystemCpuLoad%28%29) if Java 7 and Oracle JDK (in other charts?). getProcessCpuLoad is probably useless given that there is already the "% cpu" for the process.~~ ([done](../commit/5029404eeb24e7b5c657453d06e9fc603fa5eb0d))
-  1. Add a view with the classloader hierarchy
+  1. ~~Add a view with the classloader hierarchy~~ (canceled, it seems not possible to list all classloaders without an agent and it is not really interesting nowadays)
   1. Simplify UI with [user feedback](http://groups.google.fr/group/javamelody/browse_thread/thread/d4ac1b796e366852)
   1. Details on GC types and on cpu per gc type (from user group)
   1. Display of graphs with **percentages of navigators, of OS, of countries/languages** based on user-agent and main locale, with jrobin and percentage one above the others up to 100%, and idem with types of requests (get,post,ajax,gwt or perhaps select/update/insert/delete)
