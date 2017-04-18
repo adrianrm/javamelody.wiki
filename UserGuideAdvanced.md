@@ -692,7 +692,7 @@ You can change the url-pattern above to anything you want, provided that you use
 
 ## Exposing data as JMX MBeans ##
 
-When the javamelody parameter `jmx-expose-enabled` is set to true, then javamelody mbeans are available with aggregated statistics data about requests.
+When the javamelody parameter `jmx-expose-enabled` is set to true, then javamelody mbeans are available with aggregated statistics data about requests. The data given is the statistics since the first start of the server or since the last "Clear" action in the "All" period.
 
 <a href='resources/images/javamelody-mbeans.png'><img src='resources/images/javamelody-mbeans.png' alt='mbeans' width='100%' /></a>
 
