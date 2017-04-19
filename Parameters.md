@@ -25,6 +25,7 @@ For features needing JavaMelody parameters, here is a summary.
 | mail-periods | List of periods to send periods reports | week | [doc](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) |
 | allowed-addr-pattern | Regexp of ip addresses allowed to access the reports | | [doc](UserGuide#16-security) |
 | authorized-users | List of username:password allowed to access the reports | | [doc](UserGuide#16-security) |
+| rum-enabled | Enables [Real User Monitoring](https://en.wikipedia.org/wiki/Real_user_monitoring) to monitor times from the end user perspective in the browser. | false | [doc](UserGuide#18-real-user-monitoring) |
 | -Djava.awt.headless=true | System property needed when having a "window server" error (on Mac OS X) | | [doc](UserGide#3-first-results) |
 
 ### Advanced JavaMelody parameters
