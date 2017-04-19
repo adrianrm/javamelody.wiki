@@ -931,7 +931,7 @@ The [Real User Monitoring (RUM)](https://en.wikipedia.org/wiki/Real_user_monitor
 
 It works by injecting on the fly a [Boomerang](https://soasta.github.io/boomerang/doc/) javascript at the end of html pages, just before the `</body>` end tag, which sends data back to the monitoring in your server. Then in the detailed monitoring report of http requests for html pages, times and percentages are displayed for Network, Server execution, DOM processing and Page rendering, to compare which ones contribute to a good or bad end user experience. The Real User Monitoring does not add a noticeable overhead on the server, but the javascript adds a simple http(s) call for each html page, which may add a small overhead on the client browser.
 
-This Real User Monitoring is not enabled by default. To enable it, add a parameter "rum-enabled" in web.xml, in context or in system properties like the other [javamelody parameters](#6-optional-parameters). For example in your WEB-INF/web.xml file:
+This Real User Monitoring is not enabled by default. To enable it, add a parameter `rum-enabled` in web.xml, in context or in system properties like the other [javamelody parameters](#6-optional-parameters). For example in your WEB-INF/web.xml file:
 
 ```xml
 <filter>
