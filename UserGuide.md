@@ -28,7 +28,8 @@
     * [15. Database user](#15-database-user)
     * [16. Security](#16-security)
     * [17. SecurityManager](#17-securitymanager)
-    * [18. Full results](#18-full-results)
+    * [18. Real User Monitoring](#18-real-user-monitoring)
+    * [19. Full results](#19-full-results)
   * [Dependencies](#dependencies)
   * [Scripts and alerts](#scripts-and-alerts)
   * [Advanced documentation (setup with an ear, centralized collect server ...)](#advanced-documentation-setup-with-an-ear-centralized-collect-server-)
@@ -924,7 +925,27 @@ grant codeBase "file:${catalina.home}/webapps/<your_webapp>/WEB-INF/lib/jrobin-1
 and replace `<your_webapp>` with the name of your webapp and replace
 `javamelody-x.jar` with the exact name of the JavaMelody jar file.
 
-### 18. Full results ###
+### 18. Real User Monitoring ###
+
+The [Real User Monitoring (RUM)](https://en.wikipedia.org/wiki/Real_user_monitoring) allows to measure the experience from the end user perspective, by monitoring times in the browser for each html page before it is ready to be used.
+
+It works by injecting a [Boomerang](https://soasta.github.io/boomerang/doc/) javascript at the end of html pages, just before the `</body>` end tag, which sends data back to the monitoring in your server. Then in the detailed monitoring report of http requests for html pages, times and percentages are displayed for Network, Server execution, DOM processing and Page rendering, to compare which ones contribute to a good or bad end user experience.
+
+This Real User Monitoring is not enabled by default. To enable it, add a parameter "rum-enabled" in web.xml, in context or in system properties like the other [javamelody parameters](#6-optional-parameters). For example in your WEB-INF/web.xml file:
+
+```xml
+<filter>
+	<filter-name>javamelody</filter-name>
+	<filter-class>net.bull.javamelody.MonitoringFilter</filter-class>
+	<init-param>
+		<param-name>rum-enabled</param-name>
+		<param-value>true</param-value>
+	</init-param>
+</filter>
+...
+```
+
+### 19. Full results ###
 
 To view the monitoring: deploy the war and open the following page in a web navigator after starting the server:
 
