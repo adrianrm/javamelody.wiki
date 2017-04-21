@@ -81,3 +81,5 @@ And add the following Resource and Parameter lines inside the Context element of
 ```
 
 Read [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) for more parameters if needed.
+
+Note: the plugin is reported to work in Bitbucket. But it does not work as is in Fisheye when using "Manage add-ons", because of pluginsVersion="1" instead of "2" in the atlassian-plugin.xml file in the plugin.
