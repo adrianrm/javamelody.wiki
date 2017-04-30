@@ -26,6 +26,7 @@
 	...
 ```
   * improved: when using the net.bull.javamelody.JdbcDriver in your configuration, accepts the driver class in the jdbc URL like in the jdbc properties (and if no driver class is defined in the URL or in the jdbc properties, find the driver automatically when possible, [617adff](617adff519dd56713bee3c8525a72b59213e6910)). For example in hibernate.cfg.xml:
+
 ```xml
 <property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/myschema?driver=com.mysql.jdbc.Driver</property>
