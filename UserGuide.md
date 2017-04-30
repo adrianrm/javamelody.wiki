@@ -352,7 +352,7 @@ For example, if you use a hibernate.cfg.xml file and mysql (without hibernate.co
 <property name="hibernate.connection.username">myuser</property>
 <property name="hibernate.connection.password">mypassword</property>
 ```
-or _since 1.66_
+or (_since 1.66_)
 ```xml
 <property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/myschema?driver=com.mysql.jdbc.Driver</property>
