@@ -458,7 +458,7 @@ of ejb implementations.
 
 ### 9. Business facades (if Spring) ###
 
-If the application to monitor contains some business façades or other objects initialized with Spring,
+If the application to monitor contains some business façades, or _since 1.66_ [RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html), or other objects initialized with Spring,
 a counter can be created for statistics of execution of methods. But it is not recommended for response time
 to monitor execution of all methods of Spring beans, for example the methods of low granularity as getters of entities.
 
