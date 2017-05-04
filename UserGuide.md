@@ -342,7 +342,7 @@ If a DataSource, which JNDI name is like "jdbc/MyDataSource", is configured in t
 without requiring any parameters (tested on Tomcat 5.5, 6 and 7, glassfish 3, jboss 5, weblogic 11g, jetty 6). Note that if JndiObjectFactoryBean is used for the DataSource in Spring, then SessionListener should be before ContextLoaderListener in the web.xml file or [monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) should be used as said below.
 
 Otherwise, if a jdbc driver is used directly without DataSource, "net.bull.javamelody.JdbcDriver" should be defined
-as class of driver and the jdbc property "driver" should be added with the class of the real driver for value or _since 1.66_, the real driver could be added in the jdbc URL (and if the real driver is neither in the jdbc properties nor in the URL, it will still be found automatically when possible).
+as class of driver and the jdbc property "driver" should be added with the class of the real driver for value or _since 1.66_, the real driver could be added in the jdbc URL.
 For example, if you use a hibernate.cfg.xml file and mysql (without hibernate.connection.datasource):
 
 ```xml
