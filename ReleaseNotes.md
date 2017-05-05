@@ -5,7 +5,7 @@
   * fix [#623](../issues/623): In the collector server, spikes on gc, transaction and cpu graphs after collector restart.
   * fix: In the collector server, after a restart, a monitored application can't be removed if it is no longer available.
   * fix: If the monitoring of an invalid JNDI datasource fails, don't ignore the others ([dca0b07](../commit/dca0b0756044d0cd91327afa88d8ba4465493a7b)).
-  * added: Display keys from the caches and add ability to remove a specific key from a cache (PR [#630](../pull/630), thanks to _Aleksandr Mashchenko_).
+  * added: When using Ehcache, display keys from the caches and add ability to remove a specific key from a cache (PR [#630](../pull/630), thanks to _Aleksandr Mashchenko_).
   * added: Display the number of http sessions and sessions mean size before the list of sessions, when there are more than 20 (PR [#629](../pull/629), thanks to _Aleksandr Mashchenko_).
   * improved: When displaying Java sources from stack-traces, locate more sources by reading Maven pom.xml of the webapp and of the other dependencies, when they exist.
   * added: Display **webapp dependencies** in a new page, accessed by a link in the System informations details, and include detailed name, website url, Maven groupId:artifactId:version and license of each dependency, based on Maven pom.xml files. ([e7607c1](../commit/e7607c19087d6b592c92c38b50b5e2fd1d9fd306), except in JIRA/Confluence/Bamboo because of OSGi restrictions)
