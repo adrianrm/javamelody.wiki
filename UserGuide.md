@@ -455,7 +455,7 @@ In this file, it is possible to use `*` for all ejb or to list names of ejb whic
 If you have several ejb-jar.xml files, configure the interceptor in each of them accordingly.
 Or without modifying the ejb-jar.xml file, it is possible to add the annotation @javax.interceptor.Interceptors in java sources of ejb implementations.
 
-(_Since 1.66_), if you use CDI with annotations such as `@RequestScoped`, `@SessionScoped` or `@ApplicationScoped` or EJB 3.1 (Java EE 6), you can also monitor the execution of methods by only adding the annotation `@net.bull.javamelody.Monitored` on the classes or on the methods to monitor.
+(_Since 1.66_), if you use CDI with annotations such as `@RequestScoped`, `@SessionScoped` or `@ApplicationScoped` or EJB 3.1 (Java EE 6), you can also monitor the execution of methods by only adding the annotation `@net.bull.javamelody.Monitored` on the classes or on the methods to monitor (no need of ejb-jar.xml in this case).
 
 ### 9. Business facades (if Spring) ###
 
