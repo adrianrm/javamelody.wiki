@@ -18,7 +18,7 @@
     * [5. Supplements in web.xml](#5-supplements-in-webxml)
     * [6. Optional parameters](#6-optional-parameters)
     * [7. JDBC](#7-jdbc)
-    * [8. Business facades (ejb-jar.xml file if EJB3)](#8-business-facades-ejb-jarxml-file-if-ejb3)
+    * [8. Business facades (ejb-jar.xml file if EJB3) or CDI](#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi)
     * [9. Business facades (if Spring)](#9-business-facades-if-spring)
     * [10. Business facades (if Guice)](#10-business-facades-if-guice)
     * [11. JSF Actions](#11-jsf-actions)
@@ -394,7 +394,7 @@ If ever there is a conflict in your application between the all-in-one monitorin
 then you can use the [monitoring-spring-datasource.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-datasource.xml) file, instead of [monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml).
 This file contains only the datasource post-processor and an example of SpringDataSourceFactoryBean.
 
-### 8. Business facades (ejb-jar.xml file if EJB3) ###
+### 8. Business facades (ejb-jar.xml file if EJB3) or CDI ###
 
 If the application to monitor contains some business façades in EJB3 (Java EE 5) with annotations `@Stateless`,
 `@Stateful` or `@MessageDriven`, a counter can be created for statistics of execution of methods.
