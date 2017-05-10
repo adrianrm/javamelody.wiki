@@ -4,6 +4,7 @@
   * fix [#622](../issues/622): In the collector server, malformed main html page when the monitored app is down.
   * fix [#623](../issues/623): In the collector server, spikes on gc, transaction and cpu graphs after collector restart.
   * fix: In the collector server, after a restart, a monitored application can't be removed if it is no longer available.
+  * fix [#631](../issues/631): When using the collector server, minor security issue if XML transport format with xstream is configured in the collector server parameters.
   * fix: If the monitoring of an invalid JNDI datasource fails, don't ignore the others ([dca0b07](../commit/dca0b0756044d0cd91327afa88d8ba4465493a7b)).
   * added: When using Ehcache, display keys from the caches and add ability to remove a specific key from a cache (PR [#630](../pull/630), thanks to _Aleksandr Mashchenko_).
   * added: Display the number of http sessions and sessions mean size before the list of sessions, when there are more than 20 (PR [#629](../pull/629), thanks to _Aleksandr Mashchenko_).
