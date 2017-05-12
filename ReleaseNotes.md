@@ -2,7 +2,7 @@
 
   * 
 
-### 1.66.0 ###
+### 1.67.0 ###
 
   * fix RUM monitoring when the URL ends with '/'.
 
