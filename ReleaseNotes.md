@@ -4,6 +4,10 @@
 
 ### 1.66.0 ###
 
+  * fix RUM monitoring when the URL ends with '/'.
+
+### 1.66.0 ###
+
   * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_).
   * fix [#622](../issues/622): In the collector server, malformed main html page when the monitored app is down.
   * fix [#623](../issues/623): In the collector server, spikes on gc, transaction and cpu graphs after collector restart.
