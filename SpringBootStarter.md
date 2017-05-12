@@ -10,7 +10,7 @@ To integrate JavaMelody in a Spring Boot app, simply add the following dependenc
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-spring-boot-starter</artifactId>
-	<version>1.65.1</version>
+	<version>1.66.0</version>
 </dependency>
 ```
 
@@ -18,7 +18,7 @@ Then you can run your spring-boot application and open http://localhost:8080/mon
 
 Optionally, add the [iText 2.1.7 dependency](UserGuide#dependencies) in your pom.xml if you want to use PDF exports.
 
-Spring Services and Controllers will be automatically monitored according to that configuration. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
+Spring Services and Controllers, and also RestTemplate defined as beans, will be automatically monitored according to that configuration. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
 
 If your application can't start because of auto-proxy issues, add the following dependency in your pom.xml:
 ```xml
