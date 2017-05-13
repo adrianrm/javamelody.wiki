@@ -715,7 +715,7 @@ Then, in all your Struts packages, use the "default" package with `extends="defa
 Batch jobs are automatically monitored when they are scheduled with [Quartz](http://www.quartz-scheduler.org/).
 
 But if these jobs are scheduled in Quartz using
-[Spring scheduling](http://docs.spring.io/spring/docs/2.5.x/reference/scheduling.html),
+[Spring scheduling](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/scheduling.html),
 you need to add the javamelody parameter "quartz-default-listener-disabled" with the value "true"
 and you need to add the property "exposeSchedulerInRepository" with the value "true" for the bean
 "SchedulerFactoryBean" in your applicationContext.xml file.
