@@ -121,6 +121,7 @@ This is an internal reminder of the steps of the release process.
     * increment javamelody-core version and project's version in https://github.com/javamelody/liferay-javamelody/blob/master/pom.xml
     * mvn clean package to package the jar file in the target directory
     * create [release](https://github.com/javamelody/liferay-javamelody/releases) and attach the jar file
+    * [Add new version](https://web.liferay.com/web/evernat/developer-apps) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)
   * **alfresco plugin**
     * increment javamelody-core version and project's version in https://github.com/javamelody/alfresco-javamelody/blob/master/pom.xml
     * mvn clean package to package the amp file in the target directory
