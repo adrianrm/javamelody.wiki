@@ -83,4 +83,4 @@ Example for `application.properties`:
 ## Or integration without the Spring Boot Starter
   * Add [javamelody-core dependency](UserGuide#dependencies) in your pom.xml.
   * Then, copy this example of [JavaMelodyConfiguration](../blob/javamelody-core-1.63.0/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
-  * (See [#632](../issue/632) if you want to deploy the webapp without the Starter as war in a container)
+  * (See [#632](../issues/632) if you want to deploy the webapp without the Starter as war in a container)
