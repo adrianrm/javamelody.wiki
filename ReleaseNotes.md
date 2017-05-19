@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  * 
+  * fix: With the monitoring plugin for JIRA, add again the "Monitoring" link in the menu of the Administration / System page ([38b8593](../commit/38b8593bab6b2dd37b2a421e412133ad20ce43b8)).
 
 ### 1.67.0 ###
 
