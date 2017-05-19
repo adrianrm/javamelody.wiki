@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * fix: When using JIRA v7, with the monitoring plugin, add again the "Monitoring" link in the menu of the Administration / System page ([38b8593](../commit/38b8593bab6b2dd37b2a421e412133ad20ce43b8)).
+  * fix: When using the [Spring boot starter](SpringBootStarter), parameters ignored in Spring Boot app deployed as war in Tomcat ([6e0b2cb](../commit/6e0b2cb79c8e6b5525e43801e1aa96f134f9baa2)).
 
 ### 1.67.0 ###
 
