@@ -133,6 +133,6 @@ This is an internal reminder of the steps of the release process.
     * edit user / password in .grails\settings.groovy
     * grails clean && grails compile && grails publish-plugin
     * (See plugin in http://www.grails.org/plugins.html#plugin/grails-melody-plugin ~~http://www.grails.org/plugin/grails-melody~~)
-  * **publish** [drafted release] (../releases)
+  * **publish** [drafted release](../releases)
   * **twitter announce** https://twitter.com/#!/java_melody
   * **users' group announce** https://groups.google.com/forum/?fromgroups#!forum/javamelody ([example](https://groups.google.com/forum/?fromgroups#!topic/javamelody/w-8Xhi7G5x8))
