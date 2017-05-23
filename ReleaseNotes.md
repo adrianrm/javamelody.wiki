@@ -1,10 +1,12 @@
 ### Next release (master) ###
 
+  * fix [#634](../issues/634): Deployment error related to CDI in WebLogic and warnings in JBoss (thanks to _jncharpin_)
   * fix: When using JIRA v7, with the monitoring plugin, add again the "Monitoring" link in the menu of the Administration / System page ([38b8593](../commit/38b8593bab6b2dd37b2a421e412133ad20ce43b8)).
   * fix: When using the [Spring boot starter](SpringBootStarter), parameters ignored in Spring Boot app deployed as war in Tomcat ([6e0b2cb](../commit/6e0b2cb79c8e6b5525e43801e1aa96f134f9baa2) for [#632](../issues/632)).
 
 ### 1.67.0 ###
 
+  * known issue in 1.67.0, [#634](../issues/634): Deployment error related to CDI in WebLogic and warnings in JBoss.
   * fix RUM monitoring when the URL ends with '/' in 1.66.0.
   * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_).
   * fix [#622](../issues/622): In the collector server, malformed main html page when the monitored app is down.
