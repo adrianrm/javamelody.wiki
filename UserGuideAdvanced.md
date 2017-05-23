@@ -693,7 +693,7 @@ You can change the url-pattern above to anything you want, provided that you use
 
 ## Sending metrics to Graphite ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra, you can publish the same metrics to [Graphite](https://graphiteapp.org/), if you have a Graphite server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Graphite will allow custom visualizations.
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra, you can also publish the same metrics to [Graphite](https://graphiteapp.org/), if you have a Graphite server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Graphite will allow custom visualizations.
 
 To enable sending the metrics, add a parameter `graphite-address` with hostname:port of the Graphite server, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.graphite-address=11.22.33.44:2003`.
 
