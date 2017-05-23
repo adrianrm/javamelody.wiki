@@ -30,6 +30,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Custom reports](#custom-reports)
   * [Customizing styles, icons and other resources in the html reports](#customizing-styles-icons-and-other-resources-in-the-html-reports)
   * [Using a servlet to display the monitoring reports](#using-a-servlet-to-display-the-monitoring-reports)
+  * [Sending metrics to Graphite](#sending-metrics-to-graphite)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
@@ -689,6 +690,12 @@ If for some reason, you want to use a servlet to display the reports, then such 
 ```
 
 You can change the url-pattern above to anything you want, provided that you use the same path in your browser to access the reports.
+
+## Sending metrics to Graphite ##
+
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra, you can publish the same metrics to [Graphite](https://graphiteapp.org/), if you have a Graphite server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Graphite will allow custom visualizations.
+
+To enable sending the metrics, add a parameter `graphite-address` with hostname:port of the Graphite server, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.graphite-address=11.22.33.44:2003`.
 
 ## Exposing data as JMX MBeans ##
 
