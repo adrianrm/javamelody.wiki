@@ -7,7 +7,7 @@
 
 ### 1.67.0 ###
 
-  * known major issue in 1.67.0, [#634](../issues/634): Deployment error related to CDI in WebLogic and warnings in JBoss.
+  * known major issue in 1.67.0, [#634](../issues/634): Deployment error related to CDI in *WebLogic* and warnings in *JBoss*.
   * fix RUM monitoring when the URL ends with '/' in 1.66.0.
   * fix [#617](../issues/617): Charts of http/sql stats can not be viewed after restarting the application (with help from _goldyliang_).
   * fix [#622](../issues/622): In the collector server, malformed main html page when the monitored app is down.
