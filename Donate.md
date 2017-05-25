@@ -24,7 +24,6 @@ If you have never used PayPal before, then the site will ask you about your cred
 |:-----------|:----------|
 | Robert Barcikowski | $100 USD |
 | **2016**| |
-|:-----------|:----------|
 | Pablo Pisano | €2 EUR |
 | Ken Uemura | $10 USD |
 | Karen Gharibyan | $10 USD |
