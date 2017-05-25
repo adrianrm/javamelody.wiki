@@ -4,7 +4,7 @@
   * fix: When using JIRA v7, with the monitoring plugin, add again the "Monitoring" link in the menu of the Administration / System page ([38b8593](../commit/38b8593bab6b2dd37b2a421e412133ad20ce43b8)).
   * fix: When using the [Spring boot starter](SpringBootStarter), parameters were ignored in Spring Boot app deployed as war in Tomcat ([6e0b2cb](../commit/6e0b2cb79c8e6b5525e43801e1aa96f134f9baa2) for [#632](../issues/632)).
   * added integration with **Graphite**: Metrics are already displayed in the charts of the monitoring reports. As an extra, you can also publish the same metrics to [Graphite](https://graphiteapp.org/) for advanced visualizations, if you have a Graphite server installed. The parameter is `graphite-address`, see [doc](UserGuideAdvanced#sending-metrics-to-graphite). ([ce94787](../commit/ce947870ed120589c49b2e080ea7be17f8ef07b0))
-  * added: When using EJB, automatically monitor execution of methods having an [@Asynchronous](http://docs.oracle.com/javaee/6/api/javax/ejb/Asynchronous.html) annotation ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
+  * added: When using EJB, automatically monitor the execution of methods having an [@Asynchronous](http://docs.oracle.com/javaee/6/api/javax/ejb/Asynchronous.html) annotation ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
 
 ### 1.67.0 ###
 
