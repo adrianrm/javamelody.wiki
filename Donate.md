@@ -20,6 +20,9 @@ If you have never used PayPal before, then the site will ask you about your cred
 ### Donators ###
 
 
+| **2017**| |
+|:-----------|:----------|
+| Robert Barcikowski | $100 USD |
 | **2016**| |
 |:-----------|:----------|
 | Pablo Pisano | €2 EUR |
