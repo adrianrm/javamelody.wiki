@@ -712,7 +712,7 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
   * AWS region must be provided by either:
     * Environment Variables - AWS_REGION
     * Java System Properties - aws.region
-    * Config file at the default location (~/.aws/config) shared by all AWS SDKs and the AWS CLI
+    * Config file at the default location (~/.aws/config)
     * Region delivered through the Amazon EC2 container service
     * Region delivered through the Amazon EC2 metadata service
 
