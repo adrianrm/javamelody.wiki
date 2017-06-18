@@ -32,6 +32,7 @@ You can execute these scripts either in the Jenkins script console or in a Jenki
 ### Display some memory data ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
@@ -48,6 +49,7 @@ println "\nused swap space:\n    " + Math.round(memory.usedSwapSpaceSize / 1024 
 ### Display some JVM data ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
@@ -70,6 +72,7 @@ println "\nstart date:\n    " + java.startDate;
 ### Display some graph last values ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 long usedMemory = new RemoteCall(url).collectGraphLastValue("usedMemory") / 1024 / 1024;
@@ -83,6 +86,7 @@ println "gc = " + gc;
 ### Display some MBean attributes values ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 exampleAttributes = "java.lang:type=OperatingSystem.ProcessCpuTime|java.lang:type=Memory.HeapMemoryUsage";
@@ -93,6 +97,7 @@ Many JMX / MBean attributes are available. From the monitoring report, open the 
 ### Display a simple threads dump ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
@@ -109,6 +114,7 @@ for (thread in threads) {
 ### Display deadlocked threads ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 java = new RemoteCall(url).collectJavaInformations();
@@ -130,6 +136,7 @@ for (thread in deadlocked) {
 ### Display HTTP sessions ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 sessions = new RemoteCall(url).collectSessionInformations(null);
@@ -142,6 +149,7 @@ for (session in sessions) {
 ### Display heap histogram (object instances per class) ###
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 heapHisto = new RemoteCall(url).collectHeapHistogram();
@@ -168,6 +176,7 @@ Suppose that you want to check every 15 minutes, if the latest GC is above 20% o
 * Add a build step "Execute system Groovy script" and write a script:
 ```
 import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
 double cpu = new RemoteCall(url).collectGraphLastValue("cpu");
