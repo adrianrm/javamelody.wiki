@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
   * fix [#634](../issues/634): Deployment error related to CDI in WebLogic and warnings in JBoss (thanks to _jncharpin_)
+  * fix [#639](../issues/639): Deployment warning related to CDI in WebLogic 12.2 (thanks to _Michael Dobrovnik_)
   * fix: When using JIRA v7, with the monitoring plugin, add again the "Monitoring" link in the menu of the Administration / System page ([38b8593](../commit/38b8593bab6b2dd37b2a421e412133ad20ce43b8)).
   * fix: When using the [Spring boot starter](SpringBootStarter), parameters were ignored in Spring Boot app deployed as war in Tomcat ([6e0b2cb](../commit/6e0b2cb79c8e6b5525e43801e1aa96f134f9baa2) for [#632](../issues/632)).
   * Internal classes moved: At last, after years of waiting, it's possible in JDK 9 to have internal classes public but not accessible outside of the javamelody jar file, like if these classes were not public. So, many internal classes, which were not public and all in the `net.bull.javamelody` package, are now moved to `net.bull.javamelody.internal.*` packages. Beware, applications must not import the classes in the `net.bull.javamelody.internal.*` packages. And to be sure of that, a `module-info.java` file will be added and the internal packages will not be exported outside of the javamelody module. (As a reminder, the goal of having internal classes opposed to a public and documented API is to be able to refactor and improve the implementation freely without ever breaking applications.)
