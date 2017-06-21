@@ -174,8 +174,15 @@ for (object in list) {
       aggreg = new CounterRequestAggregation((Counter) object);
       if (aggreg.isTimesDisplayed()) {
          for (request in aggreg.getRequests()) {
-            if (request.getMean() >= aggreg.getSevereThreshold() || request.getCpuTimeMean() >= aggreg.getSevereThreshold()) {
-                println(request.getName() + "  hits=" + request.getHits() + " mean=" + request.getMean() + " max=" + request.getMaximum() + " stddev=" + request.getStandardDeviation() + " cpuTimeMean=" + request.getCpuTimeMean() + " systemErrorPercentage=" + request.getSystemErrorPercentage());
+            if (request.getMean() >= aggreg.getSevereThreshold() 
+               || request.getCpuTimeMean() >= aggreg.getSevereThreshold()) {
+                println(request.getName()
+                   + " hits=" + request.getHits()
+                   + " mean=" + request.getMean()
+                   + " max=" + request.getMaximum()
+                   + " stddev=" + request.getStandardDeviation()
+                   + " cpuTimeMean=" + request.getCpuTimeMean()
+                   + " systemErrorPercentage=" + request.getSystemErrorPercentage());
             }
          }
       }
