@@ -161,6 +161,28 @@ for (c in classes) {
 }
 ```
 
+### Display requests having mean time greater than severe threshold ###
+(By default, severe threshold = 2 x stddev of all requests durations and warning threshold = 1 x stddev)
+```
+import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
+
+url = "http://myserver:8080/mywebapp/monitoring";
+list = new RemoteCall(url).collectData();
+for (object in list) {
+   if (object instanceof Counter) {
+      aggreg = new CounterRequestAggregation((Counter) object);
+      if (aggreg.isTimesDisplayed()) {
+         for (request in aggreg.getRequests()) {
+            if (request.getMean() >= aggreg.getSevereThreshold() || request.getCpuTimeMean() >= aggreg.getSevereThreshold()) {
+                println(request.getName() + "  hits=" + request.getHits() + " mean=" + request.getMean() + " max=" + request.getMaximum() + " stddev=" + request.getStandardDeviation() + " cpuTimeMean=" + request.getCpuTimeMean() + " systemErrorPercentage=" + request.getSystemErrorPercentage());
+            }
+         }
+      }
+   }
+}
+```
+
 ### Other values ###
 
 You can also get other values, such as statistics, current requests, processes, database reports, opened connections, hotspots and more. See the [methods in the source](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/net/bull/javamelody/RemoteCall.html).
