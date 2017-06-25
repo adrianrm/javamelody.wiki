@@ -10,7 +10,8 @@
   * added: When using EJB, automatically monitor the execution of methods having an [@Asynchronous](http://docs.oracle.com/javaee/6/api/javax/ejb/Asynchronous.html) annotation ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
   * added integration with **Graphite**: Metrics are already displayed in the charts of the monitoring reports. As an extra, you can also publish the same metrics to [Graphite](https://graphiteapp.org/) for advanced visualizations, if you have a Graphite server installed. The parameter is `graphite-address`, see [doc](UserGuideAdvanced#sending-metrics-to-graphite). ([ce94787](../commit/ce947870ed120589c49b2e080ea7be17f8ef07b0))
   * added integration with **AWS CloudWatch**: Like for Graphite, you can also publish the same metrics to [AWS CloudWatch](https://aws.amazon.com/cloudwatch/) for custom visualizations and mail or autoscaling alarms, if you have AWS EC2 server instance(s) with detailed monitoring in AWS CloudWatch. The parameter is `cloudwatch-namespace`, see [doc](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch). ([e65d605](../commit/e65d6054acec4b1126a212b9ec4605c020c7186a))
-  * added: pdf link in the threads page ([b356132](../commit/b356132e06047fdae09fd63f5212464e7da9efe9))
+  * added: In the list of threads, add an action to send an interrupt signal to a thread. The thread can test Thread.currentThread().isInterrupted() to stop itself. ([7977f2b](../commit/7977f2b98020aebbc254d1e19138782bed882d73))
+  * added: PDF link in the threads page ([b356132](../commit/b356132e06047fdae09fd63f5212464e7da9efe9))
 
 ### 1.67.0 ###
 
