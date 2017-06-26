@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+  * improved (Brazilian) Portuguese translation (PR [#642](../pull/642), thanks to _Sandro Giacomozzi_).
   * fix [#634](../issues/634): Deployment error related to CDI in WebLogic and warnings in JBoss (thanks to _jncharpin_)
   * fix [#639](../issues/639): Deployment warning related to CDI in WebLogic 12.2 (thanks to _Michael Dobrovnik_)
   * fix: When using JIRA v7, with the monitoring plugin, add again the "Monitoring" link in the menu of the Administration / System page ([38b8593](../commit/38b8593bab6b2dd37b2a421e412133ad20ce43b8)).
