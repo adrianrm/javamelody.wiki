@@ -168,22 +168,23 @@ import net.bull.javamelody.*;
 import net.bull.javamelody.internal.model.*;
 
 url = "http://myserver:8080/mywebapp/monitoring";
+counterName = "http"; // or "sql" for example
 list = new RemoteCall(url).collectData();
 for (object in list) {
-   if (object instanceof Counter) {
-      aggreg = new CounterRequestAggregation((Counter) object);
-      if (aggreg.isTimesDisplayed()) {
-         for (request in aggreg.getRequests()) {
-            if (request.getMean() >= aggreg.getSevereThreshold() 
-               || request.getCpuTimeMean() >= aggreg.getSevereThreshold()) {
+   if (object.getClass().getSimpleName().equals("Counter") 
+         && object.getName().equals(counterName)) {
+      aggreg = new CounterRequestAggregation(object);
+      for (request in aggreg.getRequests()) {
+         if (request.getMean() >= aggreg.getSevereThreshold() 
+            || request.getCpuTimeMean() >= aggreg.getSevereThreshold()) {
                 println(request.getName()
-                   + " hits=" + request.getHits()
-                   + " mean=" + request.getMean()
-                   + " max=" + request.getMaximum()
-                   + " stddev=" + request.getStandardDeviation()
-                   + " cpuTimeMean=" + request.getCpuTimeMean()
-                   + " systemErrorPercentage=" + request.getSystemErrorPercentage());
-            }
+                   + ", counter=" + object.getName()
+                   + ", hits=" + request.getHits()
+                   + ", mean=" + request.getMean()
+                   + ", max=" + request.getMaximum()
+                   + ", stddev=" + request.getStandardDeviation()
+                   + ", cpuTimeMean=" + request.getCpuTimeMean()
+                   + ", systemErrorPercentage=" + request.getSystemErrorPercentage());
          }
       }
    }
