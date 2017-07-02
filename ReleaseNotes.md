@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+  *
+
+### 1.68.0 ###
+
   * improved (Brazilian) Portuguese translation (PR [#642](../pull/642), thanks to _Sandro Giacomozzi_).
   * fix [#634](../issues/634): Deployment error related to CDI in WebLogic and warnings in JBoss (thanks to _jncharpin_)
   * fix [#639](../issues/639): Deployment warning related to CDI in WebLogic 12.2 (thanks to _Michael Dobrovnik_)
