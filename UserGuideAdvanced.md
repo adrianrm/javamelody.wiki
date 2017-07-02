@@ -711,8 +711,7 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 		<version>1.11.136</version>
 	</dependency>
 ```
-
-    Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins.
+Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins.
   * AWS credentials must be provided by either:
     * Environment Variables - AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (RECOMMENDED since they are recognized by all the AWS SDKs and CLI except for .NET), or AWS_ACCESS_KEY and AWS_SECRET_KEY (only recognized by Java SDK) 
     * Java System Properties - aws.accessKeyId and aws.secretKey
