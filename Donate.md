@@ -22,6 +22,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2017**| |
 |:-----------|:----------|
+| Scwarz Mihai | €5 EUR |
 | Brandon Parncutt | $20 USD |
 | Robert Barcikowski | $100 USD |
 | **2016**| |
