@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  *
+  * fix [#645](../issues/645): When using Quartz 2, ClassNotFoundException: net.bull.javamelody.Quartz2Adapter (thanks to _cyburglar_)
 
 ### 1.68.0 ###
 
