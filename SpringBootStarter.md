@@ -23,9 +23,9 @@ Spring beans having an annotation [@Controller](http://docs.spring.io/spring/doc
 If your application can't start because of auto-proxy issues, add the following dependency in your pom.xml:
 ```xml
 <dependency>
-	<groupId>org.aspectj</groupId>
-	<artifactId>aspectjweaver</artifactId>
-</dependency> 
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-aop</artifactId>
+</dependency>
 ```
 
 ## Configuration
@@ -78,6 +78,21 @@ Example for `application.properties`:
     # javamelody.init-parameters.storage-directory=/tmp/javamelody
     #    to change the default "/monitoring" path
     # javamelody.init-parameters.monitoring-path=/admin/performance
+```
+
+To enable the monitoring of methods annotated with @Scheduled:
+1. add the following in your application.yml:
+```yml
+javamelody:
+  advisor-auto-proxy-creator-enabled: false
+  scheduled-monitoring-enabled: true
+```
+2. add a dependency on aop in your pom.xml:
+```xml
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-aop</artifactId>
+</dependency>
 ```
 
 ## Or integration without the Spring Boot Starter
