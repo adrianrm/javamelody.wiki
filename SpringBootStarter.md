@@ -18,7 +18,7 @@ Then you can run your spring-boot application and open http://localhost:8080/mon
 
 Optionally, add the [iText 2.1.7 dependency](UserGuide#dependencies) in your pom.xml if you want to use PDF exports.
 
-Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html), and [RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) defined as bean, and _since v1.68_, beans and methods having an annotation [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html), are automatically monitored. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
+Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html), and [RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) defined as bean, and _since v1.68_, beans and methods having an annotation [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html) are automatically monitored. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
 
 If your application can't start because of auto-proxy issues, add the following dependency in your pom.xml:
 ```xml
@@ -80,7 +80,7 @@ Example for `application.properties`:
     # javamelody.init-parameters.monitoring-path=/admin/performance
 ```
 
-To enable the monitoring of methods annotated with @Scheduled:
+To enable the monitoring of methods annotated with [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html):
 1. add the following in your application.yml:
 ```yml
 javamelody:
