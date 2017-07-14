@@ -6,7 +6,7 @@
 (for javamelody-core and javamelody-spring-boot-starter)
 
   * fix [#645](../issues/645): When using Quartz 2, ClassNotFoundException: net.bull.javamelody.Quartz2Adapter (thanks to _cyburglar_)
-  * fix [#643](../issues/643): When using the [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter), scheduling of methods annotated with @Scheduled does not work. The monitoring of those method is now no longer enabled by default. To enable again the monitoring of those methods see the updated [doc](SpringBootStarter).
+  * fix [#643](../issues/643): When using the javamelody-spring-boot-starter, scheduling of methods annotated with @Scheduled does not work. The monitoring of those method is now no longer enabled by default. To enable again the monitoring of those methods see the updated [doc](SpringBootStarter).
 
 ### 1.68.0 ###
 
