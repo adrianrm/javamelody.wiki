@@ -3,9 +3,10 @@
   * Grails 2.3.11 or later is sometimes incompatible with the Grails Melody plugin, because of a regression in Groovy 2.4.9. The issue is "Error executing tag <g:link>: No signature of method: java.lang.String.encodeAsHTML()" ([grails #10175](https://github.com/grails/grails-core/issues/10715#issuecomment-313971674)). A workaround is to add `compile 'org.codehaus.groovy:groovy-all:2.4.8'` in the dependencies of the build.gradle file of your app.
 
 ### 1.68.1 ### 
-(for javamelody-core)
+(for javamelody-core and javamelody-spring-boot-starter)
 
   * fix [#645](../issues/645): When using Quartz 2, ClassNotFoundException: net.bull.javamelody.Quartz2Adapter (thanks to _cyburglar_)
+  * fix [#643](../issues/643): When using the [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter), scheduling of methods annotated with @Scheduled does not work. The monitoring of those method is now no longer enabled by default. To enable again the monitoring of those methods see the updated [doc](../SpringBootStarter).
 
 ### 1.68.0 ###
 
