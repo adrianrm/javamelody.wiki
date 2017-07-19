@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+  * fix [#648](../issues/648): When using Quartz 2.2, IncompatibleClassChangeError: Found interface org.quartz.Trigger, but class was expected.
   * Grails 2.3.11 or later is sometimes incompatible with the Grails Melody plugin, because of a regression in Groovy 2.4.9. The issue is "Error executing tag <g:link>: No signature of method: java.lang.String.encodeAsHTML()" ([grails #10175](https://github.com/grails/grails-core/issues/10715#issuecomment-313971674)). A workaround is to add `compile 'org.codehaus.groovy:groovy-all:2.4.8'` in the dependencies of the build.gradle file of your app.
 
 ### 1.68.1 ### 
