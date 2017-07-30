@@ -2,7 +2,7 @@
 
   * fix [#648](../issues/648): When using Quartz 2.2, IncompatibleClassChangeError: Found interface org.quartz.Trigger, but class was expected.
   * Grails 2.3.11 or later is sometimes incompatible with the Grails Melody plugin, because of a regression in Groovy 2.4.9. The issue is "Error executing tag <g:link>: No signature of method: java.lang.String.encodeAsHTML()" ([grails #10175](https://github.com/grails/grails-core/issues/10715#issuecomment-313971674)). A workaround is to add `compile 'org.codehaus.groovy:groovy-all:2.4.8'` in the dependencies of the build.gradle file of your app.
-  * Removed HibernateBatchFactory from [source](../blob/javamelody-core-1.68.0/javamelody-core/src/main/java/net/bull/javamelody/HibernateBatcherFactory.java) and from [wiki](UserGuideAdvanced/_compare/c5568760fc8c7fa0f1e0657b835acd7233bf2ffe...7f26893c63b22b750390bb3ad7c296e31dab8582), which is certainly not longer used by anybody.
+  * Removed HibernateBatchFactory from [source](../blob/javamelody-core-1.68.0/javamelody-core/src/main/java/net/bull/javamelody/HibernateBatcherFactory.java) and from [wiki](UserGuideAdvanced/_compare/c5568760fc8c7fa0f1e0657b835acd7233bf2ffe...7f26893c63b22b750390bb3ad7c296e31dab8582), which is certainly no longer used by anybody.
 
 ### 1.68.1 ### 
 (for javamelody-core and javamelody-spring-boot-starter)
