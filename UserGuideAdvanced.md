@@ -20,7 +20,6 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Enable Hotspots detection](#enable-hotspots-detection)
   * [MongoDB monitoring](#mongodb-monitoring)
   * [JPA monitoring](#jpa-monitoring)
-  * [Alternative for monitoring of sql requests](#alternative-for-monitoring-of-sql-requests)
   * [Monitoring of sql requests and of jdbc connections in GlassFish v3+](#monitoring-of-sql-requests-and-of-jdbc-connections-in-glassfish-v3)
   * [Usage of JavaMelody in JonAS 5 (which uses OSGI)](#usage-of-javamelody-in-jonas-5-which-uses-osgi)
   * [Deployment on Tomcat without modification of monitored webapps (beta)](#deployment-on-tomcat-without-modification-of-monitored-webapps-beta)
@@ -379,21 +378,6 @@ But if that's not the case or if you want to force the implementation, set the p
 		...
 	</persistence-unit>
 </persistence>
-```
-
-## Alternative for monitoring of sql requests ##
-
-If for any reason you can't monitor sql requests with a jdbc datasource or with a jdbc driver
-as said in the JDBC chapter of the user guide, and if you use Hibernate then there is an
-alternative for monitoring of sql requests: define the Hibernate property
-"`hibernate.jdbc.factory_class`" with the value "`net.bull.javamelody.HibernateBatcherFactory`".
-It will enable the display of statistics of sql requests and the display of active jdbc connections.
-
-For example, if you use an "hibernate.cfg.xml" file, add the following with the other Hibernate
-properties:
-
-```xml
-<property name="hibernate.jdbc.factory_class">net.bull.javamelody.HibernateBatcherFactory</property>
 ```
 
 ## Monitoring of sql requests and of jdbc connections in GlassFish v3+ ##
