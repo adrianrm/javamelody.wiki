@@ -16,15 +16,13 @@ You can also browse the sources at [grepcode](http://grepcode.com/file/repo1.mav
 
 ### Building from sources ###
 
-The zip file available in "[Releases](../releases)" contains the java sources with an [ant](http://ant.apache.org) script javamelody-core/build.xml and a javamelody-core/pom.xml file for [maven](http://maven.apache.org)
-and contains also the javadoc, the eclipse project, the jar files.
+The "Source code" zip file available in "[Releases](../releases)" contains the java sources with an [ant](http://ant.apache.org) script javamelody-core/build.xml and a javamelody-core/pom.xml file for [maven](http://maven.apache.org).
 If you want to rebuild the development version and not a particular release, clone from
 https://github.com/javamelody/javamelody/
 
-After decompressing the zip file or after the checkout, you can use the "all" target of the ant script (without maven) to recompile from sources in javamelody-core
-and to build the javamelody.jar and javamelody.war files which are those available in "Releases".
-You must define the environment variable JAVA\_HOME with the path
-of a JDK 1.7 to compile the sources.
+After decompressing the zip file or after the checkout, in the javamelody-core directory, you can use the "all" target of the ant script (without maven) to recompile from sources
+and to rebuild the javamelody.jar and javamelody.war files which are those available in "Releases".
+You must define the environment variable JAVA\_HOME with the path of a JDK 1.7 to compile the sources.
 
 For example:
 
