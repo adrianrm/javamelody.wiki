@@ -1000,7 +1000,7 @@ If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is i
 </dependency>
 ```
 
-The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream` as an option for the xml and json export or for the remoting with the collector server are:
+The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream` as an option for the xml and json export are:
 
 ```xml
 <dependency>
