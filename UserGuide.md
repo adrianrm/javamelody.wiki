@@ -1006,7 +1006,7 @@ The dependencies `jrobin` (included in javamelody-core) and if you wish `xstream
 <dependency>
 	<groupId>com.thoughtworks.xstream</groupId>
 	<artifactId>xstream</artifactId>
-	<version>1.4.10-java7</version>
+	<version>1.4.10</version>
 </dependency>
 <dependency>
 	<groupId>org.jrobin</groupId>
