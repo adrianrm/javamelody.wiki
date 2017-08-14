@@ -10,6 +10,7 @@
 
   * fix [#645](../issues/645): When using Quartz 2, ClassNotFoundException: net.bull.javamelody.Quartz2Adapter (thanks to _cyburglar_)
   * fix [#643](../issues/643): When using the javamelody-spring-boot-starter, scheduling of methods annotated with @Scheduled does not work. The monitoring of those method is now no longer enabled by default. To enable again the monitoring of those methods see the updated [doc](SpringBootStarter).
+  * added integration with **InfluxDB**: Metrics are already displayed in the charts of the monitoring reports. As an extra, you can also publish the same metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/) for advanced visualizations, if you have an InfluxDB server installed. The parameter is `influxdb-url`, see [doc](UserGuideAdvanced#sending-metrics-to-influxdb). ([f7c8503](../commit/f7c850361bec907aaba39861e473092043e75cc4))
 
 ### 1.68.0 ###
 
