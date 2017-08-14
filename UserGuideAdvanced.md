@@ -691,6 +691,8 @@ To enable sending the metrics, add a parameter `influxdb-url` with the url and `
 
 For example in system properties: `-Djavamelody.influxdb-url=http://11.22.33.44:8086/write?db=mydb&rp=myretentionpolicy` (`db` is required and `rp` is optional: it will use the DEFAULT retention policy if not specified).
 
+If the InfluxDB server requires basic authentication, include the username and password in the configured URL. For example: `-Djavamelody.influxdb-url=http://myusername:mypassword@11.22.33.44:8086/write?db=mydb`.
+
 ## Sending metrics to AWS CloudWatch ##
 
 Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.68_, you can also publish the same metrics to [AWS CloudWatch](https://aws.amazon.com/cloudwatch/), if you have AWS EC2 server instance(s) with [detailed monitoring](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-cloudwatch-new.html) in AWS CloudWatch. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and CloudWatch will allow [custom visualizations and mail or auto-scaling alarms](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html). The names of metrics in CloudWatch are like `javamelody.metricName`. Metrics also include `application` and `hostname` as dimensions, so you will be able to filter metrics based on those dimensions, for example for one application deployed to several hosts. Note that there is a [pricing](https://aws.amazon.com/cloudwatch/pricing/) for CloudWatch metrics (it is supposed that about 25 custom metrics should mean about $10 per month per EC2 instance).
