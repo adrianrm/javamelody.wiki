@@ -32,6 +32,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Sending metrics to Graphite](#sending-metrics-to-graphite)
   * [Sending metrics to InfluxDB](#sending-metrics-to-influxdb)
   * [Sending metrics to AWS CloudWatch](#sending-metrics-to-aws-cloudwatch)
+  * [Sending metrics to Datadog](#sending-metrics-to-datadog)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
@@ -719,6 +720,12 @@ Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/
     * Config file at the default location (~/.aws/config)
     * Region delivered through the Amazon EC2 container service
     * Region delivered through the Amazon EC2 metadata service
+
+## Sending metrics to Datadog ##
+
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.69_, you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` and as tag.
+
+To enable sending the metrics, add a parameter `datadog-api-key` with the your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
 
 ## Exposing data as JMX MBeans ##
 
