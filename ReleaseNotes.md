@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+  * 
+
+### 1.69.0 ### 
+
   * fix [#648](../issues/648): When using Quartz 2.2, IncompatibleClassChangeError: Found interface org.quartz.Trigger, but class was expected.
   * In the [Jenkins plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring), fix NPE when using [CloudWatch](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch) or [Graphite](UserGuideAdvanced#sending-metrics-to-graphite).
   * fix: when having several monitored webapps and for each one a different datasource and the javamelody `datasources` parameter, the sql statistics may be displayed in the monitoring of the wrong webapp ([b06f34f](../commit/b06f34f27051833e084048b6d928bce7a00a9253) and [93960c0](../commit/93960c08daddddae7dd01fc81eafa2a84d6d75fa)).
