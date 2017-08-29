@@ -22,6 +22,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2017**| |
 |:-----------|:----------|
+| Yakoob Ahmad | $10 USD |
 | Anoop Kulapparayil Baby | $5 USD |
 | Scwarz Mihai | €5 EUR |
 | Brandon Parncutt | $20 USD |
