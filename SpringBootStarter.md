@@ -66,24 +66,24 @@ javamelody:
 Example for `application.properties`:
 
 ```properties
-    # Enable JavaMelody auto-configuration (optional, default: true)
-    javamelody.enabled=true
-    # Data source names to exclude from monitoring (optional, comma-separated)
-    javamelody.excluded-datasources=secretSource,topSecretSource
-    # Enable monitoring of Spring services and controllers (optional, default: true)
-    javamelody.spring-monitoring-enabled=true
-    # Initialization parameters for JavaMelody (optional)
-    # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
-    #    log http requests
-    javamelody.init-parameters.log=true
-    #    to exclude images, css, fonts and js urls from the monitoring:
-    # javamelody.init-parameters.url-exclude-pattern=(/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
-    #    to add basic auth:
-    # javamelody.init-parameters.authorized-users=admin:pwd
-    #    to change the default storage directory:
-    # javamelody.init-parameters.storage-directory=/tmp/javamelody
-    #    to change the default "/monitoring" path
-    # javamelody.init-parameters.monitoring-path=/admin/performance
+# Enable JavaMelody auto-configuration (optional, default: true)
+javamelody.enabled=true
+# Data source names to exclude from monitoring (optional, comma-separated)
+javamelody.excluded-datasources=secretSource,topSecretSource
+# Enable monitoring of Spring services and controllers (optional, default: true)
+javamelody.spring-monitoring-enabled=true
+# Initialization parameters for JavaMelody (optional)
+# See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
+#    log http requests
+javamelody.init-parameters.log=true
+#    to exclude images, css, fonts and js urls from the monitoring:
+# javamelody.init-parameters.url-exclude-pattern=(/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
+#    to add basic auth:
+# javamelody.init-parameters.authorized-users=admin:pwd
+#    to change the default storage directory:
+# javamelody.init-parameters.storage-directory=/tmp/javamelody
+#    to change the default "/monitoring" path
+# javamelody.init-parameters.monitoring-path=/admin/performance
 ```
 
 To enable the monitoring of methods annotated with [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html):
