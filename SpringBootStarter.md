@@ -20,7 +20,13 @@ Optionally, add the [iText 2.1.7 dependency](UserGuide#dependencies) in your pom
 
 Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html), and [RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) defined as bean, and _since v1.68_, beans and methods having an annotation [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html) are automatically monitored. Otherwise, if you want to monitor method calls on some Spring beans, you can add ```@MonitoredWithSpring``` on those classes or methods.
 
-If your application can't start because of auto-proxy issues, add the following dependency in your pom.xml:
+If your application can't start because of auto-proxy issues, such as `The bean could not be injected as ...`, add the following in your application.xml:
+```yml
+javamelody:
+  advisor-auto-proxy-creator-enabled: false
+```
+
+and add the following dependency in your pom.xml:
 ```xml
 <dependency>
 	<groupId>org.springframework.boot</groupId>
@@ -35,26 +41,26 @@ If you want, you can configure other settings by using configuration properties 
 Example for `application.yml`:
 
 ```yml
-    javamelody:
-      # Enable JavaMelody auto-configuration (optional, default: true)
-      enabled: true
-      # Data source names to exclude from monitoring (optional, comma-separated)
-      excluded-datasources: secretSource,topSecretSource
-      # Enable monitoring of Spring services and controllers (optional, default: true)
-      spring-monitoring-enabled: true
-      # Initialization parameters for JavaMelody (optional)
-      # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
-      init-parameters:
-        # log http requests
-        log: true
-        # to exclude images, css, fonts and js urls from the monitoring:
-        #url-exclude-pattern: (/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
-        # to add basic auth:
-        #authorized-users: admin:pwd
-        # to change the default storage directory:
-        #storage-directory: /tmp/javamelody
-        # to change the default "/monitoring" path
-        #monitoring-path: /admin/performance
+javamelody:
+  # Enable JavaMelody auto-configuration (optional, default: true)
+  enabled: true
+  # Data source names to exclude from monitoring (optional, comma-separated)
+  excluded-datasources: secretSource,topSecretSource
+  # Enable monitoring of Spring services and controllers (optional, default: true)
+  spring-monitoring-enabled: true
+  # Initialization parameters for JavaMelody (optional)
+  # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
+  init-parameters:
+    # log http requests
+    log: true
+    # to exclude images, css, fonts and js urls from the monitoring:
+    #url-exclude-pattern: (/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
+    # to add basic auth:
+    #authorized-users: admin:pwd
+    # to change the default storage directory:
+    #storage-directory: /tmp/javamelody
+    # to change the default "/monitoring" path
+    #monitoring-path: /admin/performance
 ```
 
 Example for `application.properties`:
