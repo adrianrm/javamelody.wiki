@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+  * fix [#672](../issues/672): methods annotated by [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html) are no longer automatically monitored. Ther are now monitored by adding `net/bull/javamelody/monitoring-spring-scheduled.xml` in the Spring context.
   * Grails 2.3.11 or later is sometimes incompatible with the Grails Melody plugin, because of a regression in Groovy 2.4.9. The issue is "Error executing tag <g:link>: No signature of method: java.lang.String.encodeAsHTML()" ([grails #10175](https://github.com/grails/grails-core/issues/10715#issuecomment-313971674)). A workaround is to add `compile 'org.codehaus.groovy:groovy-all:2.4.8'` in the dependencies of the build.gradle file of your app.
 
 ### 1.69.0 ### 
