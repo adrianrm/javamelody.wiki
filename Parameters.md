@@ -49,6 +49,8 @@ For features needing JavaMelody parameters, here is a summary.
 | jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
 | graphite-address | _Since 1.68_, publish metrics to [Graphite](https://graphiteapp.org/) | | [doc](UserGuideAdvanced#sending-metrics-to-graphite) |
 | cloudwatch-namespace | _Since 1.68_, publish metrics to [AWS CloudWatch](https://aws.amazon.com/cloudwatch/) | | [doc](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch) |
+| influxdb-url | _Since 1.69_, publish metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/) | | [doc](UserGuideAdvanced#sending-metrics-to-influxdb) |
+| datadog-api-key | _Since 1.69_, publish metrics to [Datadog](https://www.datadoghq.com/) | | [doc](UserGuideAdvanced#sending-metrics-to-datadog) |
 | plugin-authentication-disabled | In Jenkins, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | transport-format | In the collect server, `xml` value to have xml transport between app and collect server using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
 
