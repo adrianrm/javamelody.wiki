@@ -762,6 +762,9 @@ scrape_configs:
         labels:
           env: 'unit'
 ```
+<a href='resources/images/prometheus.png'><img src='resources/images/prometheus.png' alt='Prometheus' width='80%' />
+</a>
+
 
 ### "Last Value" metrics ###
 
