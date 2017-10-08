@@ -732,6 +732,30 @@ To enable sending the metrics, add a parameter `datadog-api-key` with your api k
 
 As an extra, _since 1.70_, you can export metrics in a format that can be scraped by [Prometheus](https://prometheus.io/). Prometheus differs from the other collector integrations in that Prometheus is designed to scrape an available URL rather than receive metrics. The metrics that are exposed by this report are real-time values of the JavaMelody counters, allowing the metrics resolution to be controlled by the Prometheus `scrape_interval` settings. The metrics then can be visualized via the Prometheus web interface or in [Grafana](http://grafana.org/) dashboards.
 
+### Example scrape_config ###
+
+```yml
+scrape_configs:
+  # The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+  - job_name: 'my_app'
+
+    scheme: http
+    metrics_path: '/monitoring'
+
+    params:
+      format: ['prometheus']
+
+    # basic_auth if the parameter authorized-users is used
+    # basic_auth:
+    #   username: my_username
+    #   password: my_plain_text_password_here
+
+    static_configs:
+      - targets: ['myapp:8080']
+        labels:
+          env: 'unit'
+```
+
 ### "Last Value" metrics ###
 
 The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.
