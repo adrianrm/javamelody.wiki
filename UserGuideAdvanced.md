@@ -33,6 +33,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Sending metrics to InfluxDB](#sending-metrics-to-influxdb)
   * [Sending metrics to AWS CloudWatch](#sending-metrics-to-aws-cloudwatch)
   * [Sending metrics to Datadog](#sending-metrics-to-datadog)
+  * [Exposing metrics to Prometheus](#exposing-metrics-to-prometheus)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
@@ -726,6 +727,16 @@ Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/
 Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.69_, you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog dashboards will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` as tag.
 
 To enable sending the metrics, add a parameter `datadog-api-key` with your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
+
+## Exposing metrics to Prometheus ##
+
+As an extra, _since 1.70_, you can export metrics in a format that can be scraped by [Prometheus](https://prometheus.io/). Prometheus differs from the other collector integrations in that Prometheus is designed to scrape an available URL rather than receive metrics. The metrics that are exposed by this report are real-time values of the JavaMelody counters, allowing the metrics resolution to be controlled by the Prometheus `scrape_interval` settings. The metrics then can be visualized via the Prometheus web interface or in [Grafana](http://grafana.org/) dashboards.
+
+### "Last Value" metrics
+
+The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.
+
+To access the Prometheus formatted metrics, simply request `/monitoring?format=prometheus`.
 
 ## Exposing data as JMX MBeans ##
 
