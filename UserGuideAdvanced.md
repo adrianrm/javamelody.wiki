@@ -755,6 +755,8 @@ scrape_configs:
     #   username: my_username
     #   password: my_plain_text_password_here
 
+    scrape_interval: 15s
+
     static_configs:
       - targets: ['myapp:8080']
         labels:
