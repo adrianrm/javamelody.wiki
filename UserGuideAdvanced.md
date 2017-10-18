@@ -33,6 +33,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Sending metrics to InfluxDB](#sending-metrics-to-influxdb)
   * [Sending metrics to AWS CloudWatch](#sending-metrics-to-aws-cloudwatch)
   * [Sending metrics to Datadog](#sending-metrics-to-datadog)
+  * [Sending metrics to StatsD](#sending-metrics-to-statsd)
   * [Exposing metrics to Prometheus](#exposing-metrics-to-prometheus)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
@@ -771,6 +772,12 @@ Screenshot of Prometheus:
 ### "Last Value" metrics ###
 
 The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.
+
+## Sending metrics to StatsD ##
+
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.70_, you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter). The names of metrics are like `javamelody.appContext.hostName.metricName`, so you will be able to filter metrics, for example for one application deployed to several hosts.
+
+To enable sending the metrics, add a parameter `statsd-address` with hostname:port of the StatsD daemon, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.statsd-address=11.22.33.44:8125`.
 
 ## Exposing data as JMX MBeans ##
 
