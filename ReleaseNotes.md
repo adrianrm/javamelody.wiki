@@ -6,7 +6,7 @@
   * fix [#681](../issues/681): upgrade prototype.js, effects.js and slider.js
   * fix [#665](../issues/665): fix jdbc undeploy in WildFly 10.1.0 / JBoss EAP 7.0 (with help from _Christoph Böhme_)
   * In Jira 6+, make sure that the current user is an ApplicationUser ([PR #2](https://github.com/javamelody/jira-confluence-javamelody/pull/2), thanks to _Andreas Ebert_)
-  * Grails 2.3.11 or later is sometimes incompatible with the Grails Melody plugin, because of a regression in Groovy 2.4.9. The issue is "Error executing tag <g:link>: No signature of method: java.lang.String.encodeAsHTML()" ([grails #10175](https://github.com/grails/grails-core/issues/10715#issuecomment-313971674)). A workaround is to add `compile 'org.codehaus.groovy:groovy-all:2.4.8'` in the dependencies of the build.gradle file of your app.
+  * In the javamelody grails plugin, when using Grails 3.2.11, fix [#43](https://github.com/javamelody/grails-melody-plugin/issues/43), "No signature of method: java.lang.String.encodeAsHTML()", ([PR #50](https://github.com/javamelody/grails-melody-plugin/pull/50), thanks to _Graeme Rocher_ and _Sébastien Martin_) and fix [#48](https://github.com/javamelody/grails-melody-plugin/issues/48): "No value for key [org.springframework.jdbc.datasource.LazyConnectionDataSourceProxy] bound to thread" ([PR #51](https://github.com/javamelody/grails-melody-plugin/pull/51), thanks to _Sébastien Martin_)
 
 ### 1.69.0 ### 
 
