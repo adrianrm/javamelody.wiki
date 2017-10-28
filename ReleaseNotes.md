@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+  * 
+
+### 1.70.0 ### 
+
   * added: integration with **Prometheus**: Metrics are already displayed in the monitoring reports. You can also scrape the same metrics from [Prometheus](https://prometheus.io/) at the frequency you wish for advanced visualizations, if you have a Prometheus server installed (PR [#682](../pull/682) & PR [#684](../pull/684), thanks to _slynn1324_). See [doc](UserGuideAdvanced#exposing-metrics-to-prometheus).
   * added integration with **StatsD**: Metrics are already displayed in the charts of the monitoring reports. As an extra, you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. The parameter is `statsd-address`, see [doc](UserGuideAdvanced#sending-metrics-to-statsd). ([92aeffe](../commit/92aeffe800194544b9c91c1c799b36e74d4b7436))
   * fix [#672](../issues/672): because of issues with aspectj / auto-proxy in some cases, methods annotated by [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html) are no longer automatically monitored when using `net/bull/javamelody/monitoring-spring.xml`. They are now monitored by adding `net/bull/javamelody/monitoring-spring-scheduled.xml` in the Spring context.
