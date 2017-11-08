@@ -51,6 +51,7 @@ For features needing JavaMelody parameters, here is a summary.
 | cloudwatch-namespace | _Since 1.68_, publish metrics to [AWS CloudWatch](https://aws.amazon.com/cloudwatch/) | | [doc](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch) |
 | influxdb-url | _Since 1.69_, publish metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/) | | [doc](UserGuideAdvanced#sending-metrics-to-influxdb) |
 | datadog-api-key | _Since 1.69_, publish metrics to [Datadog](https://www.datadoghq.com/) | | [doc](UserGuideAdvanced#sending-metrics-to-datadog) |
+| statsd-address | _Since 1.70_, publish metrics to [StatsD](https://github.com/etsy/statsd) | | [doc](UserGuideAdvanced#sending-metrics-to-statsd) |
 | prometheus-include-last-value | _Since 1.70_, publish last values to [Prometheus](https://prometheus.io/) | false | [doc](UserGuideAdvanced#exposing-metrics-to-prometheus) |
 | plugin-authentication-disabled | In Jenkins, Liferay, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | transport-format | In the collect server, `xml` value to have xml transport between app and collect server using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
