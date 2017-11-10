@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  * 
+  * If the `application-name` parameter is defined, use it when publishing metrics to InfluxDB, Graphite, StatsD, CloudWatch or Datadog instead of the context path ([#694](../issues/694))
 
 ### 1.70.0 ### 
 
