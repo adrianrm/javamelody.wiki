@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+  * Warn in the reports if multiple instances use the same storage directory ([#692](../issues/692))
   * If the `application-name` parameter is defined, use it when publishing metrics to InfluxDB, Graphite, StatsD, CloudWatch or Datadog instead of the context path ([#694](../issues/694))
 
 ### 1.70.0 ### 
