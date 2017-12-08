@@ -725,7 +725,7 @@ Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/
 
 ## Sending metrics to Datadog ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.71_, you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog dashboards will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` as tag.
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.71_, you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog dashboards will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` as tags.
 
 To enable sending the metrics, add a parameter `datadog-api-key` with your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
 
