@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
-  * fix ([#701](../issues/701), thanks to _bluegaspode_) for Datadog integration.
+  * Fix [#701](../issues/701) for Datadog integration (PR [#702](../pull/702), thanks to _bluegaspode_).
   * Warn in the reports if multiple instances use the same storage directory ([#692](../issues/692))
   * If the `application-name` parameter is defined, use it when publishing metrics to InfluxDB, Graphite, StatsD, CloudWatch or Datadog instead of the context path ([#694](../issues/694))
   * When there are more than 10 monitored applications (for ex. 60) in the same optional collector server, display a usable table instead of a long list ([#675](../issues/675))
