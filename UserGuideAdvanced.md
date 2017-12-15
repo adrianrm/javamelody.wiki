@@ -16,6 +16,7 @@ For standard documentation, see the [User's guide](UserGuide)
     * [4. Results with a collect server](#4-results-with-a-collect-server)
     * [5. Security with a collect server](#5-security-with-a-collect-server)
     * [6. If reverse proxy](#6-if-reverse-proxy)
+    * [7. Automatic registration of applications](#7-automatic-registration-of-applications)
   * [Business facades (without EJB3 and without Spring and without Guice)](#business-facades-without-ejb3-and-without-spring-and-without-guice)
   * [Enable Hotspots detection](#enable-hotspots-detection)
   * [MongoDB monitoring](#mongodb-monitoring)
@@ -273,6 +274,29 @@ Furthermore, if you do not want the people having access to the collect server t
 The reports use a Cookie, for example to know the currently displayed application. So if you use Apache as reverse proxy in front of the collector server and if URL are rewritten, the cookie path will not match the path used by the browser. And for example, the charts will not be displayed for the right application.
 
 To fix the cookie path, you may use [mod\_proxy's top ProxyPassReverseCookiePath directive](http://httpd.apache.org/docs/2.4/mod/mod_proxy.html#proxypassreversecookiepath)
+
+### 7. Automatic registration of applications ###
+
+When using the optional collect server with ephemeral applications or application's nodes (for example with load-based auto scaling), the addresses and status of the nodes may change dynamically and you may find difficult to manually maintain the list of applications to monitor in the collect server. In that case, you can call an api in your application code to automatically register the application or the application's node when starting and unregister it when stopping.
+
+When starting your webapp:
+```java
+// name of the application in the collect server (if null, "contextPath_hostname" will be used)
+String applicationName = "SuperApplication";
+// url of the collect server
+URL collectServerUrl = new URL("http://11.22.33.44:8080");
+// url of the application node to be called by the collect server to collect data
+URL applicationNodeUrl = new URL("http://55.66.77.88:8080/yourwebapp");
+net.bull.javamelody.MonitoringFilter
+   .registerApplicationNodeInCollectServer(applicationName, collectServerUrl, applicationNodeUrl);
+```
+
+When stopping your webapp:
+```java
+net.bull.javamelody.MonitoringFilter.unregisterApplicationNodeInCollectServer();
+```
+
+You can add basic-authentication in both URLs if needed, for example: `URL applicationNodeUrl = new URL("http://user1:pwd1@55.66.77.88:8080/yourwebapp");`.
 
 ## Business facades (without EJB3 and without Spring and without Guice) ##
 
