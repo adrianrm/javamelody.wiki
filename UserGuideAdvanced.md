@@ -277,7 +277,7 @@ To fix the cookie path, you may use [mod\_proxy's top ProxyPassReverseCookiePath
 
 ### 7. Automatic registration of applications ###
 
-When using the optional collect server with ephemeral applications or application's nodes (for example with load-based auto scaling), the addresses and status of the nodes may change dynamically and you may find difficult to manually maintain the list of applications to monitor in the collect server. In that case, you can call an api in your application code to automatically register the application or the application's node when starting and unregister it when stopping.
+When using the optional collect server with ephemeral applications or application's nodes (for example with load-based auto scaling), the addresses and status of the nodes may change dynamically and you may find difficult to manually maintain the list of applications to monitor in the collect server. In that case, you can call an api in your application code to automatically register the application or the application's node when starting and unregister it when stopping. (You need _1.71_ in the application and in the collect server for this.)
 
 When starting your webapp:
 ```java
