@@ -286,7 +286,7 @@ String applicationName = "SuperApplication";
 // url of the collect server
 URL collectServerUrl = new URL("http://11.22.33.44:8080");
 // url of the application node to be called by the collect server to collect data
-URL applicationNodeUrl = new URL("http://55.66.77.88:8080/yourwebapp");
+URL applicationNodeUrl = new URL("http://myhost:8080/mywebapp");
 net.bull.javamelody.MonitoringFilter.registerApplicationNodeInCollectServer(
    applicationName, collectServerUrl, applicationNodeUrl);
 ```
@@ -296,7 +296,7 @@ When stopping your webapp:
 net.bull.javamelody.MonitoringFilter.unregisterApplicationNodeInCollectServer();
 ```
 
-You can add basic-authentication in both URLs if needed, for example: `URL applicationNodeUrl = new URL("http://user1:pwd1@55.66.77.88:8080/yourwebapp");`.
+You can add basic-authentication in both URLs if needed, for example: `URL applicationNodeUrl = new URL("http://myusername:mypassword@myhost:8080/mywebapp");`.
 
 ## Business facades (without EJB3 and without Spring and without Guice) ##
 
