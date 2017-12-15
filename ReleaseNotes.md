@@ -4,6 +4,7 @@
   * Warn in the reports if multiple instances use the same storage directory ([#692](../issues/692))
   * If the `application-name` parameter is defined, use it when publishing metrics to InfluxDB, Graphite, StatsD, CloudWatch or Datadog instead of the context path ([#694](../issues/694))
   * When there are more than 10 monitored applications (for ex. 60) in the same optional collector server, display a usable table instead of a long list ([#675](../issues/675))
+  * When using the optional collect server with ephemeral applications or application's nodes (for example with load-based auto scaling), the addresses and status of the nodes may change dynamically and you may find difficult to manually maintain the list of applications to monitor in the collect server. In that case, you can call an api in your application code to automatically register the application or the application's node when starting and unregister it when stopping. See [doc](UserGuideAdvanced#7-automatic-registration-of-applications). ([#679](../issues/679))
 
 ### 1.70.0 ### 
 
