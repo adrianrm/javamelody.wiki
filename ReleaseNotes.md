@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+  * Fix [#700](../issues/700) for Prometheus integration (with help from _Stefan Penndorf_).
   * Fix [#701](../issues/701) for Datadog integration (PR [#702](../pull/702), thanks to _bluegaspode_).
   * Warn in the reports if multiple instances use the same storage directory ([#692](../issues/692))
   * If the `application-name` parameter is defined, use it when publishing metrics to InfluxDB, Graphite, StatsD, CloudWatch or Datadog instead of the context path ([#694](../issues/694))
