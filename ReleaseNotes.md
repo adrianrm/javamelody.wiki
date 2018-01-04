@@ -7,6 +7,10 @@
   * improved: When there are more than 10 monitored applications (for ex. 60) in the same optional collector server, display a usable table instead of a long list ([#675](../issues/675))
   * added: When using the optional collect server with ephemeral applications or application's nodes (for example with load-based auto scaling), the addresses and status of the nodes may change dynamically and you may find difficult to manually maintain the list of applications to monitor in the collect server. In that case, you can call an api in your application code to automatically register the application or the application's node when starting and unregister it when stopping. See [doc](UserGuideAdvanced#7-automatic-registration-of-applications). ([#679](../issues/679))
   * added: In the [External API](ExternalAPI), the url `monitoring?part=lastValue&format=json` now returns all the last values by names. (The url `monitoring?part=lastValue&graph=usedMemory` already returns the last value of a single graph by name.)
+  * added: When using the [reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail), a new javamelody parameter `mail-subject-prefix` can be used to configure the subject of the mail notification. For example, in a Tomcat context file:
+```xml
+<Parameter name='javamelody.mail-subject-prefix' value='Production environment JavaMelody reports for {0}' override='false'/>
+```
 
 ### 1.70.0 ### 
 
