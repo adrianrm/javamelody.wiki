@@ -73,3 +73,4 @@ For features needing JavaMelody parameters, here is a summary.
 | logger-class | Full name of a class implementing net.bull.javamelody.JavaMelodyLogger and to be used by javamelody logs | automatic based on loggers available |
 | application-name | Explicit name of the application | automatic based on context path and hostname |
 | application-version | Explicit version of the application | automatic based on Maven pom if exists |
+| mail-subject-prefix | Subject prefix of [reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) | Monitoring JavaMelody on {0} in English |
