@@ -2,6 +2,7 @@
 
   * Fix [#700](../issues/700) for Prometheus integration (with help from _Stefan Penndorf_).
   * Fix [#701](../issues/701) for Datadog integration (PR [#702](../pull/702), thanks to _bluegaspode_).
+  * Fix [#718](../issues/718): NPE when displaying the webapp dependencies in some particular case.
   * improved: Warn in the reports if multiple instances use the same storage directory ([#692](../issues/692))
   * improved: If the `application-name` parameter is defined, use it when publishing metrics to InfluxDB, Graphite, StatsD, CloudWatch or Datadog instead of the context path ([#694](../issues/694))
   * improved: When there are more than 10 monitored applications (for ex. 60) in the same optional collector server, display a usable table instead of a long list ([#675](../issues/675))
