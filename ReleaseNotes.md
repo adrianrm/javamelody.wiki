@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ * 
+
+### 1.71.0 ### 
+
   * Fix [#700](../issues/700) for Prometheus integration (with help from _Stefan Penndorf_).
   * Fix [#701](../issues/701) for Datadog integration (PR [#702](../pull/702), thanks to _bluegaspode_).
   * Fix [#718](../issues/718): NPE when displaying the webapp dependencies in some particular case.
