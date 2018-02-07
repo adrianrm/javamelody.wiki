@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * 
+ * Fix [#668](../issues/668): `RrdException: Invalid timestamps specified` in some particular case when using custom period.
 
 ### 1.71.0 ### 
 
