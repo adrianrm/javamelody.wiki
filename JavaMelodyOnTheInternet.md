@@ -4,9 +4,9 @@
   * [JavaMelody questions](http://stackoverflow.com/questions/tagged/java-melody) on StackOverflow
 
 **SILL in the French ministries**:
-  * The French DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) recommends the use of JavaMelody for the monitoring of JavaEE applications, in the French ministries (departments) and in the administrations. In fact, JavaMelody is in the 2017 list of FOSS (free and open-source software) recommended in the French ministries.
+  * The French DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) recommends the use of JavaMelody for the monitoring of JavaEE applications, in the French ministries (departments) and in the administrations. In fact, JavaMelody is in the 2018 list of FOSS (free and open-source software) recommended in the French ministries.
 
-  * La DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) et les DSI ministérielles recommandent l'utilisation de JavaMelody pour le monitoring des applications JavaEE, dans les ministères français et dans les administrations. En effet, JavaMelody fait partie de la liste 2017, du Socle Interministériel de Logiciels Libres (SILL) recommandé aux ministères.
+  * La DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) et les DSI ministérielles recommandent l'utilisation de JavaMelody pour le monitoring des applications JavaEE, dans les ministères français et dans les administrations. En effet, JavaMelody fait partie de la liste 2018, du Socle Interministériel de Logiciels Libres (SILL) recommandé aux ministères.
 
   * **Référence**: http://references.modernisation.gouv.fr/socle-logiciels-libres & page 3: http://references.modernisation.gouv.fr/sites/default/files/SILL%202018%20-%20socle%20interministeriel%20de%20logiciels%20libres.pdf
 
