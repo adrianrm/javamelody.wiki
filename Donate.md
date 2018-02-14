@@ -20,8 +20,11 @@ If you have never used PayPal before, then the site will ask you about your cred
 ### Donators ###
 
 
-| **2017**| |
+| **2018**| |
 |:-----------|:----------|
+| Lalit Sharma | $10 USD |
+| Karen Gharibyan | $10 USD |
+| **2017**| |
 | Loredana Crusoveanu | $10 USD |
 | Yakoob Ahmad | $10 USD |
 | Anoop Kulapparayil Baby | $5 USD |
