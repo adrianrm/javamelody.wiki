@@ -2,6 +2,10 @@
 
  * Fix [#668](../issues/668): `RrdException: Invalid timestamps specified` in some particular case when using custom period.
 
+### 1.71.1 ### 
+
+  * For the JIRA/Confluence/Bamboo plugin only, fix broken auth when using JIRA 7.1.
+
 ### 1.71.0 ### 
 
   * Fix [#700](../issues/700) for Prometheus integration (with help from _Stefan Penndorf_).
