@@ -4,7 +4,7 @@
 
 ### 1.71.1 ### 
 
-  * For the JIRA/Confluence/Bamboo plugin only, fix broken auth when using JIRA 7.1.
+  * For the JIRA/Confluence/Bamboo plugin only, fix broken auth when using JIRA 7.7.1.
 
 ### 1.71.0 ### 
 
