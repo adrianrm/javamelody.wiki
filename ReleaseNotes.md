@@ -1,5 +1,5 @@
 ### Next release (master) ###
- * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix NPE when there are no executors.
+ * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [#735](../issues/735): NPE when there are no executors.
  * Fix [#737](../issues/737) for StatsD integration.
  * Fix [#731](../issues/731): When using [CloudWatch](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch), Cloudwatch metric upload can't handle more then 20 items (with help from _marcrelation_).
  * Fix [#668](../issues/668): `RrdException: Invalid timestamps specified` in some particular case when using custom period.
