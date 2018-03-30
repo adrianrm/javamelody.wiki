@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * Fix [#732](../issues/732): for StatsD integration.
+ * Fix [#737](../issues/737) for StatsD integration.
  * Fix [#731](../issues/731): When using [CloudWatch](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch), Cloudwatch metric upload can't handle more then 20 items (with help from _marcrelation_).
  * Fix [#668](../issues/668): `RrdException: Invalid timestamps specified` in some particular case when using custom period.
 
