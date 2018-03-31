@@ -3,7 +3,7 @@
  * Fix [#737](../issues/737) for StatsD integration.
  * Fix [#731](../issues/731): When using [CloudWatch](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch), Cloudwatch metric upload can't handle more then 20 items (with help from _marcrelation_).
  * Fix [#668](../issues/668): `RrdException: Invalid timestamps specified` in some particular case when using custom period.
- * Enhanced: when using the optional collect server and when having several nodes in a monitored application, if a node is unavailable, continue to collect data with the others [#736](../issues/736).
+ * Enhanced: when using the optional collect server and when having several nodes in a monitored application, if a node is unavailable, continue to collect data with the others ([#736](../issues/736)).
 
 ### 1.71.1 ### 
 
