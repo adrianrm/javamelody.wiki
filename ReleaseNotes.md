@@ -1,4 +1,9 @@
 ### Next release (master) ###
+
+ * 
+
+### 1.72.0 ### 
+
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [#735](../issues/735): NPE when there are no executors.
  * Fix [#737](../issues/737) for StatsD integration.
  * Fix [#731](../issues/731): When using [CloudWatch](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch), Cloudwatch metric upload can't handle more then 20 items (with help from _marcrelation_).
