@@ -10,7 +10,7 @@ To integrate JavaMelody in a Spring Boot app, simply add the following dependenc
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-spring-boot-starter</artifactId>
-	<version>1.71.0</version>
+	<version>1.72.0</version>
 </dependency>
 ```
 
