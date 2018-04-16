@@ -130,7 +130,7 @@ This is an internal reminder of the steps of the release process.
     * increment javamelody-core and plugin versions in build.gradle
     * edit user / password in .grails\settings.groovy
     * grails clean && grails compile && grails publish-plugin
-    * (See plugin in http://www.grails.org/plugins.html#plugin/grails-melody-plugin ~~http://www.grails.org/plugin/grails-melody~~)
+    * (See plugin in http://grails.org/plugin/grails-melody ~~http://www.grails.org/plugins.html#plugin/grails-melody-plugin~~)
   * **publish** [drafted release](../releases)
   * update latest version in [javamelody.org](http://javamelody.org)
   * **twitter announce** https://twitter.com/#!/java_melody
