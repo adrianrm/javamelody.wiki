@@ -4,7 +4,7 @@
   * [Introduction](#introduction)
   * [Overhead](#overhead)
   * [JavaMelody Plugins](#javamelody-plugins)
-    * [Spring-boot starter](#SpringBootStarter)
+    * [Spring-boot starter](#Spring-Boot-starter)
     * [Jenkins Plugin](#jenkins-plugin)
     * [Atlassian JIRA, Confluence and Bamboo Plugin](#atlassian-jira-confluence-and-bamboo-plugin)
     * [Liferay Plugin](#liferay-plugin)
@@ -68,7 +68,11 @@ Some discussions on the monitoring [overhead in production](Overhead) were archi
 
 ## JavaMelody Plugins ##
 
-To monitor a Jenkins, JIRA, Confluence, Bamboo, Liferay, Alfresco or Sonar server or a Grails application, all you need to do is install a plugin specifically made for that.
+To monitor a Spring-boot, Jenkins, JIRA, Confluence, Bamboo, Liferay, Alfresco or Sonar server or a Grails application, all you need to do is install a plugin specifically made for that.
+
+### Spring-boot starter ###
+
+See [this page](SpringBootStarter).
 
 ### Jenkins Plugin ###
 
