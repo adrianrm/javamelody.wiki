@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * 
+ * Upgrade build of [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter) to Java 8 and Spring-boot 2 [#741](../issues/741).
 
 ### 1.72.0 ### 
 
