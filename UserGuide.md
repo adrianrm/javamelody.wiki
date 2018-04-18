@@ -4,6 +4,7 @@
   * [Introduction](#introduction)
   * [Overhead](#overhead)
   * [JavaMelody Plugins](#javamelody-plugins)
+    * [Spring-boot starter](#SpringBootStarter)
     * [Jenkins Plugin](#jenkins-plugin)
     * [Atlassian JIRA, Confluence and Bamboo Plugin](#atlassian-jira-confluence-and-bamboo-plugin)
     * [Liferay Plugin](#liferay-plugin)
