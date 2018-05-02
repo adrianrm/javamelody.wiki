@@ -19,6 +19,7 @@ You can also browse the sources at [grepcode](http://grepcode.com/file/repo1.mav
   * Prezi [presentation](http://prezi.com/bly_kbfggbky/javamelody/) of Mariusz Panek
   * [dhartford](http://dhartford.blogspot.com/2011/02/javamelody-performance-usage-statistics.html)
   * [JavaMelody in the top Jenkins plugins](http://www.praqma.com/stories/top-jenkins-plugins/) according to [Praqma](http://www.praqma.com/)
+  * [A step by step guide to Tomcat performance monitoring](https://dzone.com/articles/a-step-by-step-guide-to-tomcat-performance-monitor)
   * [Marko, including Spring](http://ruleoftech.com/2013/monitoring-java-ee-application-with-javamelody)
   * [Atish, including Spring](http://bits.hugeinc.com/?p=503)
   * [Vyas](http://ejvyas.blogspot.com/2009/12/java-melody-monitoring-of-javaee.html)
