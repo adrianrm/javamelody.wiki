@@ -51,17 +51,17 @@ javamelody:
   # Initialization parameters for JavaMelody (optional)
   # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
   init-parameters:
-    # log http requests
+    # log http requests:
     log: true
     # to exclude images, css, fonts and js urls from the monitoring:
     #url-exclude-pattern: (/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
-    # to aggregate digits in http requests
+    # to aggregate digits in http requests:
     #http-transform-pattern: \d+
     # to add basic auth:
     #authorized-users: admin:pwd
     # to change the default storage directory:
     #storage-directory: /tmp/javamelody
-    # to change the default "/monitoring" path
+    # to change the default "/monitoring" path:
     #monitoring-path: /admin/performance
 ```
 
@@ -76,17 +76,17 @@ javamelody.excluded-datasources=secretSource,topSecretSource
 javamelody.spring-monitoring-enabled=true
 # Initialization parameters for JavaMelody (optional)
 # See: https://github.com/javamelody/javamelody/wiki/UserGuide#6-optional-parameters
-#    log http requests
+#    log http requests:
 javamelody.init-parameters.log=true
 #    to exclude images, css, fonts and js urls from the monitoring:
 # javamelody.init-parameters.url-exclude-pattern=(/webjars/.*|/css/.*|/images/.*|/fonts/.*|/js/.*)
-#    to aggregate digits in http requests
+#    to aggregate digits in http requests:
 # javamelody.init-parameters.http-transform-pattern: \d+
 #    to add basic auth:
 # javamelody.init-parameters.authorized-users=admin:pwd
 #    to change the default storage directory:
 # javamelody.init-parameters.storage-directory=/tmp/javamelody
-#    to change the default "/monitoring" path
+#    to change the default "/monitoring" path:
 # javamelody.init-parameters.monitoring-path=/admin/performance
 ```
 
