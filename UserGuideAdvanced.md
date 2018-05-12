@@ -144,7 +144,7 @@ conf/Catalina/localhost of Tomcat as in the following example:
 ```
 
 The optional parameters `resolution-seconds`, `storage-directory`, `log`, `warning-threshold-millis`,
-`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
+`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key`, `statsd-address` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
 
 They have the same effects on the collect server than those of a monitored application as written in the [UserGuide](UserGuide#6-optional-parameters). In particular the parameter `resolution-seconds` defines the period of calls to urls of applications from collect server and the resolution of charts in the monitoring. Logs such as connect exceptions are printed in the standard output of the server, and to have more logs you can add the system property `-Djavamelody.log=true`
 
