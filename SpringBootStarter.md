@@ -36,7 +36,7 @@ and add the following dependency in your pom.xml:
 
 ## Configuration
 
-If you want, you can configure other settings by using configuration properties prefixed with `javamelody` in your `application.yml` or `application.properties`.
+If you want, you can configure [other settings](UserGuide#6-optional-parameters) by using configuration properties prefixed with `javamelody` in your `application.yml` or `application.properties`.
 
 Example for `application.yml`:
 
