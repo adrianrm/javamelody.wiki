@@ -298,8 +298,8 @@ Similarly, the parameter `sql-transform-pattern` is a
 to transform descriptions of sql requests (not binded identifiers for a "in" clause for example)
 in order to be able to aggregate on these requests.
 
-And the parameters `ejb-transform-pattern`, `spring-transform-pattern`, `guice-transform-pattern`, `error-transform-pattern`, `log-transform-pattern`, `job-transform-pattern`, `jsf-transform-pattern`, `struts-transform-pattern` and `jsp-transform-pattern` can transform descriptions of
-ejb3 methods, of spring methods, of guice methods, of http system errors, of system error logs, of names of jobs, of jsf actions, of struts actions or of jsp pages (in order to aggregate by ejb components and not by ejb methods for example)
+And the parameters `jpa-transform-pattern`, `ejb-transform-pattern`, `spring-transform-pattern`, `guice-transform-pattern`, `error-transform-pattern`, `log-transform-pattern`, `job-transform-pattern`, `jsf-transform-pattern`, `struts-transform-pattern` and `jsp-transform-pattern` can transform descriptions of
+jpa methods, ejb3 methods, of spring methods, of guice methods, of http system errors, of system error logs, of names of jobs, of jsf actions, of struts actions or of jsp pages (in order to aggregate by ejb components and not by ejb methods for example)
 
 The parameter `log` can activate logs of http requests at the INFO level (`false` by default).
 The http request will be logged with the duration and the size of the response
