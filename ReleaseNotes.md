@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * Upgrade build of [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter) to Java 8 and Spring-boot 2 ([#741](../issues/741)).
+ * Enhancement: When using Spring MVC, use path from [@RequestMapping](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html) annotations as http request name, in order to reduce the need of http-transform-pattern parameter ([242fb14](../commit/242fb14eac82f65c537cac440c40f59c5ab3628b))
  * Enhancement: After generating a heap dump, zip it to reduce its size ([98cb8bc](../commit/98cb8bc08103f2ff00a4f5e72be64ddf278f2656))
 
 ### 1.72.0 ### 
