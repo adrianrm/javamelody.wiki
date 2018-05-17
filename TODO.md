@@ -53,7 +53,7 @@ And
   1. ~~When monitoring-spring.xml is used (or monitoring-spring-aspectj.xml), add a page to display beans in the Spring context by adding a bean which implements ApplicationContextAware~~ (done, [5cd7c5a](../commit/5cd7c5a1a76e7e20c8c02ce7661aba067565067e))
   1. Add a plugin interceptor to monitor sql requests in mybatis when no other sql monitoring, such as a datasource from JNDI, is used
   1. Play framework, see [stackoverflow](http://stackoverflow.com/questions/7409112/javamelody-and-play-framework)
-  1. Extract informations from bonecp such as max connections like from dbcp
+  1. Extract informations from hikaricp/c3p0/bonecp such as max connections like from dbcp
   1. Custom processing in counters's events ([issue 173](../issues/173))
   1. Possibility to add graphics based on configurable MBeans values (such as business metrics)
   1. ~~In the list of dependencies of the webapp, add a link to a new page to display for each dependency the name with a link to the dependency's url, Maven ID with groupId:artifactId:version, the name of the license with a link to its URL (like Jenkins).~~ (done, [e7607c1](../commit/e7607c19087d6b592c92c38b50b5e2fd1d9fd306))
