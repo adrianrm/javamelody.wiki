@@ -1,8 +1,10 @@
 ### Next release (master) ###
 
+ * When using the optional collect server, fix the view of java source ([0ea7e76](../commit/0ea7e76e448453ad7dc17ef6de90f011a494516e))
  * Upgrade build of [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter) to Java 8 and Spring-boot 2 ([#741](../issues/741)).
  * Enhancement: When using Spring MVC, use path from [@RequestMapping](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html) annotations as http request name, in order to reduce the need of http-transform-pattern parameter ([242fb14](../commit/242fb14eac82f65c537cac440c40f59c5ab3628b))
  * Enhancement: After generating a heap dump, zip it to reduce its size ([98cb8bc](../commit/98cb8bc08103f2ff00a4f5e72be64ddf278f2656))
+ * Added: when crash logs (hs_err_pid*.log files) are found, display them in the system actions ([5ebb28e](../commit/5ebb28e9bfe98cacef6c95c9d3b5f338a444efc9))
  * If you use [SpringBootAdmin v1](http://codecentric.github.io/spring-boot-admin/1.5.7/), there is a new module to integrate javamelody in SpringBootAdmin. See [doc](https://github.com/javamelody/spring-boot-admin-server-ui-javamelody#javamelody-ui-module-for-springbootadmin-v1). SpringBootAdmin is a server to manage and monitor Spring-boot applications and which is a bit like the javamelody [collect server](UserGuideAdvanced#optional-centralization-server-setup). (Thanks to _dvtoever_ for this [PR](https://github.com/codecentric/spring-boot-admin/pull/450)).
 
 ### 1.72.0 ### 
