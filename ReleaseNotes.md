@@ -6,6 +6,7 @@
  * Enhancement: After generating a heap dump, zip it to reduce its size ([98cb8bc](../commit/98cb8bc08103f2ff00a4f5e72be64ddf278f2656))
  * Added: when crash logs (hs_err_pid*.log files) are found, display them in the system actions ([5ebb28e](../commit/5ebb28e9bfe98cacef6c95c9d3b5f338a444efc9))
  * If you use [SpringBootAdmin v1](http://codecentric.github.io/spring-boot-admin/1.5.7/), there is a new module to integrate javamelody in SpringBootAdmin. See [doc](https://github.com/javamelody/spring-boot-admin-server-ui-javamelody#javamelody-ui-module-for-springbootadmin-v1). SpringBootAdmin is a server to manage and monitor Spring-boot applications and which is a bit like the javamelody [collect server](UserGuideAdvanced#optional-centralization-server-setup). (Thanks to _dvtoever_ for this [PR](https://github.com/codecentric/spring-boot-admin/pull/450)).
+ * fix rare issue: ArithmeticException: / by zero in JRobin RRD files ([JENKINS-51590](https://issues.jenkins-ci.org/browse/JENKINS-51590)).
 
 ### 1.72.0 ### 
 
