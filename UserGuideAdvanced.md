@@ -847,6 +847,24 @@ Values of charts are stored in RRD (Round Robin Database) format.
 Many tools exist for this format like [RRDtool](http://oss.oetiker.ch/rrdtool/),
 close relative of [MRTG](http://oss.oetiker.ch/mrtg/), or [JRobin](http://www.jrobin.org/) in Java.
 
+There is a JRobin console, with [RRDTool](https://oss.oetiker.ch/rrdtool/doc/index.en.html) 1.0.x like syntax to view RRD file content. Using the [jrobin-1.5.9.jar](https://repo1.maven.org/maven2/org/jrobin/jrobin/1.5.9/jrobin-1.5.9.jar) file and Java 8 (not Java 9) and the command `java -jar jrobin-1.5.9.jar`, some JRobin console commands are for example:
+```
+last usedMemory.rrd
+info usedMemory.rrd
+fetch usedMemory.rrd AVERAGE
+dump usedMemory.rrd
+etc
+```
+or in your own java program:
+```java
+double lastValue = new org.jrobin.core.RrdDb(new File("usedMemory.rrd")).getLastDatasourceValue("usedMemory");
+```
+
+There is also a UI tool to inspect the content of a rrd file. For example:
+`java -cp jrobin-1.5.9.jar org.jrobin.inspector.RrdInspector usedMemory.rrd`
+
+But JRobin format is a bit different than RRDtool format and there is a [converter](https://wiki.opennms.org/wiki/Converting_JRobin_to_RRDtool_file_format#Get_the_convert_tool) with [sources](https://github.com/OpenNMS/opennms.git).
+
 ## Summary of parameters ##
 
 See [Parameters](Parameters).
