@@ -15,7 +15,6 @@ And
   1. If the transaction isolation level is not read committed (unusual), display a warning about slowness or bugs
   1. Display the 100 latest slow requests for each counter (duration at severe level when they were executed), including user and http parameters
   1. Possibility to add graphics based on configurable MBeans values (such as business metrics)
-  1. Like for the cpu, record allocated bytes by the current thread between beginning and end of requests/services, when possible. https://docs.oracle.com/javase/7/docs/jre/api/management/extension/com/sun/management/ThreadMXBean.html#getThreadAllocatedBytes%28long%29 (since 1.6_u25)
   1. In the database informations report, be able to switch between DB when there are several, instead of displaying only the report for the first DB.
   1. Add a graph of Blocked threads and perhaps of contention durations. This would show if there are thread contentions of synchronization locks. But this would need to get thread infos everytime and to enable threadContentionMonitoring for durations.
   1. Inline drill-down in child requests, for example in the detail of a request
@@ -95,3 +94,4 @@ And
   1. ~~In monitoring-spring.xml and monitoring-spring-aspectj.xml, it could be added an equivalent to  new MonitoringSpringAdvisor(new AnnotationMatchingPointcut(Service.class)), new MonitoringSpringAdvisor(new AnnotationMatchingPointcut(Controller.class)), new MonitoringSpringAdvisor(new AnnotationMatchingPointcut(RestController.class)) for spring-mvc webapps, like in the spring-boot-starter.~~ (done for 1.68)
   1. ~~If hs_err_pid.log files are found in the working directory or in the temp directory or in -XX:Error, they could be displayed to inform about dates and details of JVM crashes.~~ (done for 1.73).
   1. ~~Add the 95th percentile in zoomed graphics (org.jrobin.data.DataProcessor.getPercentile)~~ (done for 1.73).
+  1. ~~Like for the cpu, record allocated bytes by the current thread between beginning and end of requests/services, when possible (since 1.6_u25).~~ (done for 1.73).
