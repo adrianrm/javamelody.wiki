@@ -4,9 +4,6 @@ JavaMelody is opensource:
 Priorities and todos may change any time.
 There is no promise of dates or that a particular feature will ever be done.
 
-Follow JRobin issues:
-  * http://sourceforge.net/tracker/?func=detail&aid=3403733&group_id=82668&atid=566807,
-
 And
   1. Fix [bugs](../issues)
   1. More unit tests
@@ -33,9 +30,14 @@ And
   1. If Oracle 11g (and Diagnostic and tuning pack license ?), display V$SQL_MONITOR and if possible DBMS_SQLTUNE [1](http://blog.yannickjaquier.com/oracle/real-time-sql-monitoring.html), [2](http://structureddata.org/2008/01/06/oracle-11g-real-time-sql-monitoring-using-dbms_sqltunereport_sql_monitor/)
   1. If the mbean method always works on windows (including with openjdk) to get PID, then we can simplify [PID.java](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/java/net/bull/javamelody/PID.java) and remove [getpids.exe](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/getpids.exe). And in java 9, the mbean method can be replaced by the new standard one: **java.lang.ProcessHandle.current().getPid()**.
   1. Display of graphs with **percentages of navigators, of OS, of countries/languages** based on user-agent and main locale, with jrobin and percentage one above the others up to 100%, and idem with types of requests (get,post,ajax,gwt or perhaps select/update/insert/delete)
-  1. Extract informations from hikaricp/c3p0/bonecp such as max connections like from dbcp
-  1. Custom processing in counters's events ([issue 173](../issues/173))
+  1. JRobin locale patch: http://sourceforge.net/tracker/?func=detail&aid=3403733&group_id=82668&atid=566807
+  1. Extract informations from hikaricp like from dbcp
   1. In the list of Quartz jobs, if a job is an InterruptableJob and is currently executing, display a red cross next to the progress bar (like Jenkins jobs) to be able to [interrupt](http://grepcode.com/file/repo1.maven.org/maven2/org.quartz-scheduler/quartz/2.1.3/org/quartz/Scheduler.java#Scheduler.interrupt%28org.quartz.JobKey%29) the job in [QuartzAdapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/QuartzAdapter.java) and [Quartz2Adapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/quartz/net/bull/javamelody/Quartz2Adapter.java).
+
+Not important wishes
+
+  1. Extract informations from c3p0/bonecp such as max connections like from dbcp
+  1. Custom processing in counters's events ([issue 173](../issues/173))
   1. Having some monitoring is good but sometimes not enough or too late in the development cycle (and sending alerts are not better for developers). A parameter such as "max-sql-hits" could be added for dev environments, for continuous integration tests or for QA servers, in order to enable a hard rule: no more than X executions of SQL requests per service execution or per http request execution, otherwise throw an exception immediately like a blocking issue. A good practice would be X=25, or X=50 for example can be chosen to be "comprehensive" for some time.
   1. **Display graphics of GC in some specific screen(s) when GC logs are enabled** or on a limited time frame with data from [GC MBean notifications](http://www.fasterj.com/articles/gcnotifs.shtml). In the meantime, [HPJMeter](http://www.hp.com/go/hpjmeter) can be used.
   1. **[Munin](http://munin.projects.linpro.no/)/[Nagios](http://www.nagios.org/)/[Zabbix](http://www.zabbix.com)** plugin to display some graphs in those tools
