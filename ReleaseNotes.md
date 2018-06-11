@@ -9,13 +9,12 @@
  * Added: in the zoomed charts, display of the [95th percentile](https://en.wikipedia.org/wiki/Burstable_billing) line. It shows what would be the maximum on the period if 5% of the highest values (short peaks) were excluded  ([9f7acba](../commit/9f7acba4e1d21658be9db2f807a7864787c04e78))
  * If you use [SpringBootAdmin v1](http://codecentric.github.io/spring-boot-admin/1.5.7/), there is a new module to integrate javamelody in SpringBootAdmin. See [doc](https://github.com/javamelody/spring-boot-admin-server-ui-javamelody#javamelody-ui-module-for-springbootadmin-v1). SpringBootAdmin is a server to manage and monitor Spring-boot applications and which is a bit like the javamelody [collect server](UserGuideAdvanced#optional-centralization-server-setup). (Thanks to _dvtoever_ for this [PR](https://github.com/codecentric/spring-boot-admin/pull/450)).
  * fix rare issue: ArithmeticException: / by zero in JRobin RRD files ([JENKINS-51590](https://issues.jenkins-ci.org/browse/JENKINS-51590)).
- * Removed the `prometheus-include-last-value` javamelody parameter and replaced it by the `includeLastValue` http parameter. That is, in case you used `prometheus-include-last-value` for Prometheus integration, change your scrape_config to:
+ * Removed the `prometheus-include-last-value` javamelody parameter and replaced it by the `includeLastValue` http parameter ([08aacb2](../commit/08aacb2fdc122a383ad4590c1426b8e129552480), see [doc](UserGuideAdvanced#exposing-metrics-to-prometheus)). So, in case you used `prometheus-include-last-value` for Prometheus integration, change your scrape_config to:
 ```yml
     params:
       format: ['prometheus']
       includeLastValue: ['true']
 ```
-See [doc](UserGuideAdvanced#exposing-metrics-to-prometheus).
 
 ### 1.72.0 ### 
 
