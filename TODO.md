@@ -31,12 +31,12 @@ And
   1. JRobin locale patch: http://sourceforge.net/tracker/?func=detail&aid=3403733&group_id=82668&atid=566807
   1. Extract informations from hikaricp like from dbcp
   1. In the list of Quartz jobs, if a job is an InterruptableJob and is currently executing, display a red cross next to the progress bar (like Jenkins jobs) to be able to [interrupt](http://grepcode.com/file/repo1.maven.org/maven2/org.quartz-scheduler/quartz/2.1.3/org/quartz/Scheduler.java#Scheduler.interrupt%28org.quartz.JobKey%29) the job in [QuartzAdapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/QuartzAdapter.java) and [Quartz2Adapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/quartz/net/bull/javamelody/Quartz2Adapter.java).
+  1. Think about [deploying to the marketplace](https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace) the [sonar javamelody plugin](https://github.com/javamelody/sonar-javamelody) as suggested by [Ann's message](http://sonar.markmail.org/message/myzjbtuxvum74ppm?q=list:org.codehaus.sonar.dev) and so publish in all Sonar's update centers.
   1. More to come...
 
 Not important wishes
 
   1. Extract informations from c3p0/bonecp such as max connections like from dbcp
-  1. Think about [deploying to the marketplace](https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace) the [sonar javamelody plugin](https://github.com/javamelody/sonar-javamelody) as suggested by [Ann's message](http://sonar.markmail.org/message/myzjbtuxvum74ppm?q=list:org.codehaus.sonar.dev) and so publish in all Sonar's update centers.
   1. Add a button to kill a system process and its children in the process list?
   1. Custom processing in counters's events ([issue 173](../issues/173))
   1. Having some monitoring is good but sometimes not enough or too late in the development cycle (and sending alerts are not better for developers). A parameter such as "max-sql-hits" could be added for dev environments, for continuous integration tests or for QA servers, in order to enable a hard rule: no more than X executions of SQL requests per service execution or per http request execution, otherwise throw an exception immediately like a blocking issue. A good practice would be X=25, or X=50 for example can be chosen to be "comprehensive" for some time.
