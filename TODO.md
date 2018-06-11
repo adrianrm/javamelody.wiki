@@ -21,11 +21,9 @@ And
   1. A **module-info.java** should be added to say that the newly made public classes in model/web/web.html/web.pdf packages are not exported and not accessible outside of the module. See [blog](http://blog.joda.org/2017/04/java-9-modules-jpms-basics.html).
   1. In development time, it could be injected a floating button at the bottom of the html pages of the application to go directly to the monitoring report of the current http request.
   1. Possibly document the rewrap-datasources parameter for Tomcat and Jetty
-  1. Add a button to kill a system process and its children in the process list?
   1. Simplify UI with [user feedback](http://groups.google.fr/group/javamelody/browse_thread/thread/d4ac1b796e366852)
   1. Details on GC types and on cpu per gc type (from user group)
   1. Heap and PermGen objects explorer using JDI. See links [1](https://github.com/puneetlakhina/javautils/blob/master/src/com/blogspot/sahyog/PrintStringTable.java) and [2](http://stackoverflow.com/questions/2842982/how-to-analyze-permgen-contents) for example (D. Hartford)
-  1. Think about [hosting](http://docs.codehaus.org/display/SONAR/Hosting+on+the+Forge) the [sonar javamelody plugin](https://github.com/evernat/sonar-javamelody) as suggested by [Ann's message](http://sonar.markmail.org/message/myzjbtuxvum74ppm?q=list:org.codehaus.sonar.dev) and so publish in all Sonar's update centers.
   1. In the list of http sessions, the city or country could be displayed for each session based on IP address of the client. A link to an online map can be given using latitude and longitude. A free [database](http://dev.maxmind.com/geoip/geoip2/geolite2/) could be downloaded or an [online service](https://code.google.com/p/geoip-appengine/) could be used for that.
   1. If Oracle 11g (and Diagnostic and tuning pack license ?), display V$SQL_MONITOR and if possible DBMS_SQLTUNE [1](http://blog.yannickjaquier.com/oracle/real-time-sql-monitoring.html), [2](http://structureddata.org/2008/01/06/oracle-11g-real-time-sql-monitoring-using-dbms_sqltunereport_sql_monitor/)
   1. If the mbean method always works on windows (including with openjdk) to get PID, then we can simplify [PID.java](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/java/net/bull/javamelody/PID.java) and remove [getpids.exe](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/getpids.exe). And in java 9, the mbean method can be replaced by the new standard one: **java.lang.ProcessHandle.current().getPid()**.
@@ -33,10 +31,13 @@ And
   1. JRobin locale patch: http://sourceforge.net/tracker/?func=detail&aid=3403733&group_id=82668&atid=566807
   1. Extract informations from hikaricp like from dbcp
   1. In the list of Quartz jobs, if a job is an InterruptableJob and is currently executing, display a red cross next to the progress bar (like Jenkins jobs) to be able to [interrupt](http://grepcode.com/file/repo1.maven.org/maven2/org.quartz-scheduler/quartz/2.1.3/org/quartz/Scheduler.java#Scheduler.interrupt%28org.quartz.JobKey%29) the job in [QuartzAdapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/QuartzAdapter.java) and [Quartz2Adapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/quartz/net/bull/javamelody/Quartz2Adapter.java).
+  1. More to come...
 
 Not important wishes
 
   1. Extract informations from c3p0/bonecp such as max connections like from dbcp
+  1. Think about [deploying to the marketplace](https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace) the [sonar javamelody plugin](https://github.com/javamelody/sonar-javamelody) as suggested by [Ann's message](http://sonar.markmail.org/message/myzjbtuxvum74ppm?q=list:org.codehaus.sonar.dev) and so publish in all Sonar's update centers.
+  1. Add a button to kill a system process and its children in the process list?
   1. Custom processing in counters's events ([issue 173](../issues/173))
   1. Having some monitoring is good but sometimes not enough or too late in the development cycle (and sending alerts are not better for developers). A parameter such as "max-sql-hits" could be added for dev environments, for continuous integration tests or for QA servers, in order to enable a hard rule: no more than X executions of SQL requests per service execution or per http request execution, otherwise throw an exception immediately like a blocking issue. A good practice would be X=25, or X=50 for example can be chosen to be "comprehensive" for some time.
   1. **Display graphics of GC in some specific screen(s) when GC logs are enabled** or on a limited time frame with data from [GC MBean notifications](http://www.fasterj.com/articles/gcnotifs.shtml). In the meantime, [HPJMeter](http://www.hp.com/go/hpjmeter) can be used.
@@ -46,7 +47,6 @@ Not important wishes
   1. Test the monitoring of sql requests with a datasource from jndi in **Resin**
   1. In the collector server, option to use [javax.websocket instead of http](https://issues.apache.org/jira/browse/SIRONA-46) like [Sirona agent](https://github.com/apache/sirona/tree/trunk/agent/store/websocket-client), but probably not worth it from a performance point of view (one request every 60s) and given the configuration and firewall rules needed.
   1. Social gaming between willing users, with experience gained over time, fan badges and heroes sets of powerful weapons and shields to share their experiences, bonus points when more than 1000 sql hits per http request, etc (done for 1.63, except social gaming).
-  1. More to come...
 
 ### Archives ###
 
