@@ -40,7 +40,6 @@ And
   1. **Display graphics of GC in some specific screen(s) when GC logs are enabled** or on a limited time frame with data from [GC MBean notifications](http://www.fasterj.com/articles/gcnotifs.shtml). In the meantime, [HPJMeter](http://www.hp.com/go/hpjmeter) can be used.
   1. **[Munin](http://munin.projects.linpro.no/)/[Nagios](http://www.nagios.org/)/[Zabbix](http://www.zabbix.com)** plugin to display some graphs in those tools
   1. Add a plugin interceptor to monitor sql requests in mybatis when no other sql monitoring, such as a datasource from JNDI, is used
-  1. Play framework, see [stackoverflow](http://stackoverflow.com/questions/7409112/javamelody-and-play-framework)
   1. Create a [WildFly Swarm fraction](https://wildfly-swarm.gitbooks.io/wildfly-swarm-users-guide/content/fraction_authoring.html)?
   1. Test the monitoring of sql requests with a datasource from jndi in **Resin**
   1. In the collector server, option to use [javax.websocket instead of http](https://issues.apache.org/jira/browse/SIRONA-46) like [Sirona agent](https://github.com/apache/sirona/tree/trunk/agent/store/websocket-client), but probably not worth it from a performance point of view (one request every 60s) and given the configuration and firewall rules needed.
@@ -95,3 +94,4 @@ And
   1. ~~If hs_err_pid.log files are found in the working directory or in the temp directory or in -XX:Error, they could be displayed to inform about dates and details of JVM crashes.~~ (done for 1.73).
   1. ~~Add the 95th percentile in zoomed graphics (org.jrobin.data.DataProcessor.getPercentile)~~ (done for 1.73).
   1. ~~Like for the cpu, record allocated bytes by the current thread between beginning and end of requests/services, when possible (since 1.6_u25).~~ (done for 1.73).
+  1. ~~Play framework, see [stackoverflow](http://stackoverflow.com/questions/7409112/javamelody-and-play-framework)~~ (canceled)
