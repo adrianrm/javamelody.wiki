@@ -795,7 +795,7 @@ Screenshot of Prometheus:
 
 ### "Last Value" metrics ###
 
-The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. ~~To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.~~ _Since 1.73_, to enable the "Last Value" metrics, request `/monitoring?format=prometheus&includeLastValue=true`. That is, change your scrape_config to:
+The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. _Since 1.73_, to enable the "Last Value" metrics, request `/monitoring?format=prometheus&includeLastValue=true`. That is, change your scrape_config to:
 
 ```yml
     params:
@@ -803,7 +803,7 @@ The other collector integrations export the "lastValue" (the values that make up
       includeLastValue: ['true']
 ```
 
-
+~~To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.~~
 
 ## Sending metrics to StatsD ##
 
