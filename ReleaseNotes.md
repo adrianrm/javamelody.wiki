@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * Fix "no token found" with Prometheus integration for a Windows server ([6c9fbe8](../commit/6c9fbe80ee6b1efb2a5def59e9ca2f618ace778a))
+ * Fix "no token found" with Prometheus integration for a Windows server ([e47b11b](../commit/e47b11bbaf0772151a7cae8ff97227516cd86b04))
  * When using the optional collect server, fix the view of java source ([0ea7e76](../commit/0ea7e76e448453ad7dc17ef6de90f011a494516e))
  * Upgrade build of [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter) to Java 8 and Spring-boot 2 ([#741](../issues/741)).
  * Enhancement: When using Spring MVC, use path from [@RequestMapping](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html) annotations as http request name, in order to reduce the need of http-transform-pattern parameter ([242fb14](../commit/242fb14eac82f65c537cac440c40f59c5ab3628b))
