@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+ * Compatibility with JDK 9: fix heap dump and heap histogram, display again the graphs of cpu, opened files and physical memory.
  * Fix "no token found" with Prometheus integration for a Windows server ([e47b11b](../commit/e47b11bbaf0772151a7cae8ff97227516cd86b04))
  * When using the optional collect server, fix the view of java source ([0ea7e76](../commit/0ea7e76e448453ad7dc17ef6de90f011a494516e))
  * Upgrade build of [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter) to Java 8 and Spring-boot 2 ([#741](../issues/741)).
