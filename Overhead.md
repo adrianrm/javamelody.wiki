@@ -111,7 +111,7 @@ There was no problem with JavaMelody (it can't be said the same for the firewall
 
 ## Benchmark of overhead ##
 
-(Inspired by the [glowroot's benchmark of overhead](https://glowroot.org/overhead.html))
+(Inspired by the [Glowroot's benchmark of overhead](https://glowroot.org/overhead.html))
 
 Overhead is so minimal that it is difficult to measure on most applications where the overhead gets lost in the run-to-run variance and where overhead is negligible compared to the response times.
 We have to use super fast microservices with response times in the **microseconds** in order to reliably detect and measure JavaMelody's overhead.
