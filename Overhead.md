@@ -6,7 +6,7 @@ There were discussions about JavaMelody overhead [here](https://groups.google.co
 
 ### evernat (Nov 25, 2009) : ###
 
-Architecture of JavaMelody is lightweight. So it has a lower overhead as I can compare it to other available solutions. The overhead is so low that it can be enabled continuously in QA environment. And if no problem arises in QA, also continuously in production environment : it is made for that. (It is already used in QA and production with an application of 25 person years.)
+Architecture of JavaMelody is lightweight. So it has a lower overhead as I can compare it to other available solutions. The overhead is so low that it can be enabled continuously in QA environment. And if no problem arises in QA, also continuously in production environment : it is made for that. (It is already used in QA and production with an application of 25 person years [and in dozens of thousands of other applications].)
 
 Why is the overhead low ?
   * First, it does monitoring not profiling : there is no instrumentation of classes like some well known profilers (NetBeans profiler for example) or some monitoring tools. JavaMelody has instead "interceptors" for http, jdbc by default, and spring or ejb3 if you wish so.
@@ -28,7 +28,7 @@ I do not have figures, but overhead is probably under 5% of cpu and of memory, e
 
 **iamravi**
 
-Hi, Can you please let me know the memory footprint of using this tool in PROD. Can we see how much memory is used by jmelody in general. Also is it possible to switch on/off this tool in PROD. When any issue happens we want to switch it ON and then OFF without restarting the server.
+Hi, Can you please let me know the memory footprint of using this tool in PROD. Can we see how much memory is used by javamelody in general. Also is it possible to switch on/off this tool in PROD. When any issue happens we want to switch it ON and then OFF without restarting the server.
 
 Thanks, Ravi
 
@@ -108,3 +108,13 @@ At my day job, JavaMelody is used in production, on a public web site, continuou
 It was particularly useful during communication campaigns with high load (up to 20k http sessions, up to 100 concurrently active threads in Tomcat).
 
 There was no problem with JavaMelody (it can't be said the same for the firewall in front of the web site ;-).
+
+## Benchmark of overhead ##
+
+(Inspired by the [glowroot's benchmark of overhead](https://glowroot.org/overhead.html))
+
+Overhead is so minimal that it is difficult to measure on most applications where the overhead gets lost in the run-to-run variance and where overhead is negligible compared to the response times.
+We have to use super fast microservices with response times in the **microseconds** in order to reliably detect and measure JavaMelody's overhead.
+
+The [benchmark](https://github.com/javamelody/javamelody-benchmark) is run against a very fast dropwizard-based microservice (benchmarking is performed using [JMH](http://openjdk.java.net/projects/code-tools/jmh/)).
+According to this benchmark, the overhead of JavaMelody is plainly lower than the [overhead of Glowroot](https://glowroot.org/overhead.html), which is itself proud to be much lower (2.9 μs) than the overhead of a "leading commercial Java APM" (53.6 μs).
