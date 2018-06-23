@@ -17,7 +17,7 @@ Why is the overhead low ?
 
 For full disclosure, some system actions can consume some cpu. These system actions are : Launch the garbage collector, Take a heap dump.
 
-I do not have figures, but overhead is probably under 5% of cpu and of memory, except if you are not reasonable at all when enabling monitoring of spring or ejb3.
+I do not have figures [edit: see benchmark below], but overhead is probably under 5% of cpu and of memory, except if you are not reasonable at all when enabling monitoring of spring or ejb3.
 
 
 ### dkarlsen (May 23, 2011) : ###
