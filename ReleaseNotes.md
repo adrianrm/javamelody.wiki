@@ -2,7 +2,7 @@
 
 ### 1.73.1 ### 
 
- * Compatibility with JDK 9: `-Djdk.attach.allowAttachSelf=true` is no longer required to have heap histogram and fix the display of source of a JDK class.
+ * Compatibility with JDK 9: `-Djdk.attach.allowAttachSelf=true` is no longer required to have heap histogram and fix the display of source for a JDK class.
 
 ### 1.73.0 ### 
 
