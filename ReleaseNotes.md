@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * added: native calendar widget to choose dates for a custom period ([84a1d63](../commit/84a1d63321449f71dec6069d3e712ee67e3ef5d6))
+ * added: native calendar widget to choose dates for a custom period ([84a1d63](../commit/84a1d63321449f71dec6069d3e712ee67e3ef5d6), with help from my colleague Fabien at [KleeGroup](http://www.kleegroup.com))
 
 ### 1.73.1 ### 
 
