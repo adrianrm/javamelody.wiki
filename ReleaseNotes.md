@@ -1,5 +1,7 @@
 ### Next release (master) ###
 
+ * added: native calendar widget to choose dates for a custom period ([84a1d63](../commit/84a1d63321449f71dec6069d3e712ee67e3ef5d6))
+
 ### 1.73.1 ### 
 
  * Compatibility with JDK 9: `-Djdk.attach.allowAttachSelf=true` is no longer required to have heap histogram and fix the display of source for a JDK class.
