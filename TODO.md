@@ -32,7 +32,7 @@ And
   1. Extract informations from hikaricp like from dbcp
   1. In the list of Quartz jobs, if a job is an InterruptableJob and is currently executing, display a red cross next to the progress bar (like Jenkins jobs) to be able to [interrupt](http://grepcode.com/file/repo1.maven.org/maven2/org.quartz-scheduler/quartz/2.1.3/org/quartz/Scheduler.java#Scheduler.interrupt%28org.quartz.JobKey%29) the job in [QuartzAdapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/java/net/bull/javamelody/QuartzAdapter.java) and [Quartz2Adapter](http://code.google.com/p/javamelody/source/browse/trunk/javamelody-core/src/main/quartz/net/bull/javamelody/Quartz2Adapter.java).
   1. Think about [deploying to the marketplace](https://docs.sonarqube.org/display/DEV/Deploying+to+the+Marketplace) the [sonar javamelody plugin](https://github.com/javamelody/sonar-javamelody) as suggested by [Ann's message](http://sonar.markmail.org/message/myzjbtuxvum74ppm?q=list:org.codehaus.sonar.dev) and so publish in all Sonar's update centers.
-  1. Think about displaying the http/sql/etc statistics for a custom period in hours instead of a custom period in days. This would need a storage of statistics in hours and a removal after some time.
+  1. Think about displaying the http/sql/etc statistics for a custom period in hours instead of a custom period in days. This would need a storage of statistics in hours given a parameter perhaps and a removal after some time.
   1. More to come...
 
 Not important wishes
