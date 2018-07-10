@@ -5,6 +5,7 @@
 ### 1.73.1 ### 
 
  * Compatibility with JDK 9: `-Djdk.attach.allowAttachSelf=true` is no longer required to have heap histogram and fix the display of source for a JDK class.
+ * fix [#398](../issues/398) heaphisto report failed -- unsatisfied link error with multiple webapps in tomcat
 
 ### 1.73.0 ### 
 
