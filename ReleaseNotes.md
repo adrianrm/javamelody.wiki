@@ -2,6 +2,7 @@
 
  * fix sql monitoring from jndi datasource when Tomcat's ServerInfo.properties is customized ([38211a7](../commit/38211a74776037d4e7b67b75df44f3879248ef4a))
  * added: native calendar widget to choose dates for a custom period ([84a1d63](../commit/84a1d63321449f71dec6069d3e712ee67e3ef5d6), with help from my colleague Fabien at [KleeGroup](http://www.kleegroup.com))
+  * added: workaround a JBoss and WildFly bug in MBeans tree ([#757](../issues/757))
 
 ### 1.73.1 ### 
 
