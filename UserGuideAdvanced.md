@@ -685,7 +685,7 @@ Then the url "monitoring?resource=monitoring.css" will return the content of you
 
 This configuration is for a monitored webapp. For the optional collector server, see [issue 414](../issues/414) instead.
 
-_Since 1.74_, an alternative is to add the `/net/bull/javamelody/resource/themedMonitoring.css` or `/net/bull/javamelody/resource/themedMonitoring.js` files as resources to override or add values in the css and js of the monitoring reports. This is the case in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency.
+_Since 1.74_, an alternative is to add the `/net/bull/javamelody/resource/themedMonitoring.css` or `/net/bull/javamelody/resource/themedMonitoring.js` files as resources in your application to override or add values in the css and js of the monitoring reports. This is the case in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency.
 
 ## Using a servlet to display the monitoring reports ##
 
