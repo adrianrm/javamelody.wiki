@@ -60,8 +60,7 @@ This is explained in the chapter [Weekly, daily or monthly reports by mail](User
 
 For example, for JIRA:
 
-Copy the "mail-1.4.4.jar" and "activation-1.1.1.jar" files from the "JIRA/atlassian-jira/WEB-INF/lib/" directory
-to the "JIRA/lib/" directory.
+Copy the "javax.mail-1.5.6.jar", "javax.mail-api-1.5.6.jar" and "activation-1.1.1.jar" files from the "JIRA/atlassian-jira/WEB-INF/lib/" directory to the "JIRA/lib/" directory.
 And add the following Resource and Parameter lines inside the Context element of the "JIRA/conf/server.xml" file:
 
 ```
