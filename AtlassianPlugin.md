@@ -19,28 +19,28 @@ To configure Confluence with a datasource, see [this](http://confluence.atlassia
 To configure Bamboo with a datasource, see [this](http://confluence.atlassian.com/display/BAMBOO/Connecting+Bamboo+to+an+external+database).
 Alternatively for Bamboo, it is possible to replace the default hsqldb driver by the following in `bamboo-home/bamboo.cfg.xml`:
 ```
-	<property name="hibernate.connection.driver">org.hsqldb.jdbcDriver</property>
-	<property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
+<property name="hibernate.connection.driver">org.hsqldb.jdbcDriver</property>
+<property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 ```
 
 To configure JIRA with a datasource, replace in the `jira-home/dbconfig.xml` file "`<jdbc-datasource>...</jdbc-datasource>`" with "`<jndi-datasource><jndi-name>java:comp/env/jdbc/JiraDS</jndi-name></jndi-datasource>`" (take a backup before), and add a Resource element for a datasource inside the Context element of the Tomcat's "JIRA/conf/server.xml" file:
 
 ```
+...
+<Context ... > 
 	...
-	<Context ... > 
-		...
-		<!-- If you're using JIRA 6.4 or below; change maxTotal to maxActive -->
-		<Resource name="jdbc/JiraDS" auth="Container" type="javax.sql.DataSource"
-			username="[enter db username]"
-			password="[enter db password]"
-			driverClassName="com.mysql.jdbc.Driver"
-			url="jdbc:mysql://localhost/jiradb?useUnicode=true&amp;characterEncoding=UTF8"
-			maxTotal="20"
-			maxIdle="10"
-			validationQuery="select 1"
-		/>
-       </Context>
-	...
+	<!-- If you're using JIRA 6.4 or below; change maxTotal to maxActive -->
+	<Resource name="jdbc/JiraDS" auth="Container" type="javax.sql.DataSource"
+		username="[enter db username]"
+		password="[enter db password]"
+		driverClassName="com.mysql.jdbc.Driver"
+		url="jdbc:mysql://localhost/jiradb?useUnicode=true&amp;characterEncoding=UTF8"
+		maxTotal="20"
+		maxIdle="10"
+		validationQuery="select 1"
+	/>
+</Context>
+...
 ```
 
 Or see this [example of datasource from Atlassian](http://confluence.atlassian.com/display/JIRA043/Connecting+JIRA+to+MySQL#ConnectingJIRAtoMySQL-51ConfigureyourapplicationservertoconnecttoMySQL). The values in your Resource element should be inspired by the values that were just removed from your dbconfig.xml file.
@@ -65,19 +65,19 @@ to the "JIRA/lib/" directory.
 And add the following Resource and Parameter lines inside the Context element of the "JIRA/conf/server.xml" file:
 
 ```
+...
+<Context ... > 
 	...
-	<Context ... > 
-		...
-		<Resource name="mail/JavaMelodySession" auth="Container" type="javax.mail.Session"
-			mail.smtp.host="mailhost.foo.bar"
-			mail.smtp.user="someLoginIfNeeded"
-			mail.from="javamelody@foo.bar"
-		/>
-		<Parameter name='javamelody.admin-emails' value='admin1@company.com,admin2@company.com' override='false'/>
-		<Parameter name='javamelody.mail-session' value='java:comp/env/mail/JavaMelodySession' override='false'/>
-		<Parameter name='javamelody.mail-periods' value='day,week,month' override='false'/>
-	</Context>
-	...
+	<Resource name="mail/JavaMelodySession" auth="Container" type="javax.mail.Session"
+		mail.smtp.host="mailhost.foo.bar"
+		mail.smtp.user="someLoginIfNeeded"
+		mail.from="javamelody@foo.bar"
+	/>
+	<Parameter name='javamelody.admin-emails' value='admin1@company.com,admin2@company.com' override='false'/>
+	<Parameter name='javamelody.mail-session' value='java:comp/env/mail/JavaMelodySession' override='false'/>
+	<Parameter name='javamelody.mail-periods' value='day,week,month' override='false'/>
+</Context>
+...
 ```
 
 Read [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) for more parameters if needed.
