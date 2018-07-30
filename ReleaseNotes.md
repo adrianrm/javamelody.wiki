@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * fix sql monitoring from jndi datasource when Tomcat's ServerInfo.properties is customized ([38211a7](../commit/38211a74776037d4e7b67b75df44f3879248ef4a))
+ * fix: do not require Log4J when sending metrics to [InfluxDB](UserGuideAdvanced#sending-metrics-to-influxdb) or [Datadog](UserGuideAdvanced#sending-metrics-to-datadog).
  * added: native calendar widget to choose dates for a custom period ([84a1d63](../commit/84a1d63321449f71dec6069d3e712ee67e3ef5d6), with help from my colleague Fabien at [KleeGroup](http://www.kleegroup.com))
  * added: workaround a JBoss and WildFly bug in MBeans tree ([#757](../issues/757))
  * added: it is now possible to customize css and js of the monitoring reports by adding the `/net/bull/javamelody/resource/themedMonitoring.css` and `/net/bull/javamelody/resource/themedMonitoring.js` files as resources in your application, in order to override or add values. This is the case for example in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency in your pom.xml:
