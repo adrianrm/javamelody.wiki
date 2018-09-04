@@ -1,5 +1,8 @@
 ### Next release (master) ###
 
+### 1.74.0 ###
+
+ * It is a **recommended upgrade for security** to fix a [XML External Entity (XXE) processing](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Processing) vulnerability. CVE-ID is [CVE-2018-15531](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-15531). Thanks to _mounsurf & huanying_ for reporting the vulnerability.
  * fix sql monitoring from jndi datasource when Tomcat's ServerInfo.properties is customized ([38211a7](../commit/38211a74776037d4e7b67b75df44f3879248ef4a))
  * fix: do not require Log4J when sending metrics to [InfluxDB](UserGuideAdvanced#sending-metrics-to-influxdb) or [Datadog](UserGuideAdvanced#sending-metrics-to-datadog).
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [#768](../issues/768): warning logs about serializing anonymous classes.
