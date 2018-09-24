@@ -67,7 +67,7 @@ The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan
 ### Other plugins ###
  * [Gerrit server plugin](https://gerrit.googlesource.com/plugins/javamelody/) : There is also a Gerrit server plugin by David Ostrovsky. The manager of sources is Git at https://gerrit.googlesource.com/plugins/javamelody/+/master
  * [Nagios plugin](https://github.com/sbower/nagios_javamelody_plugin) : There is also a Nagios plugin by Shawn Bower based on a command reading the last values in the RRD files (it starts a JVM for each value, which may not scale a lot). The manager of sources is Git at https://github.com/sbower/nagios_javamelody_plugin
-
+ * [Newer Nagios plugin](https://github.com/tetanushamster/check_javamelody_health) : Another newer Nagios plugin by Armon Dressler based on http requests returning monitoring data as JSON.
 
 ### Release process ###
 
