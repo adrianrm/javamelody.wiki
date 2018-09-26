@@ -1,5 +1,7 @@
 ### Next release (master) ###
 
+ * Fix [#779](../issues/779) When using JSVC to launch Tomcat, InternalError: errno: 13 error: Unable to open directory /proc/self/fd
+
 ### 1.74.0 ###
 
  * It is a **recommended upgrade for security** to fix a [XML External Entity (XXE) processing](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Processing) vulnerability. CVE-ID is [CVE-2018-15531](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-15531). Thanks to _mounsurf & huanying_ for reporting the vulnerability.
