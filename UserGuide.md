@@ -68,7 +68,7 @@ Some discussions on the monitoring [overhead in production](Overhead) were archi
 
 ## JavaMelody Plugins ##
 
-To monitor a Spring-boot, Jenkins, JIRA, Confluence, Bamboo, Liferay, Alfresco or Sonar server or a Grails application, all you need to do is install a plugin specifically made for that.
+To monitor a Spring-boot, Jenkins, JIRA, Confluence, Bamboo, Bitbucket, Liferay, Alfresco or Sonar server or a Grails application, all you need to do is install a plugin specifically made for that.
 
 ### Spring-boot starter ###
 
@@ -85,7 +85,7 @@ You can then open the report from the "Manage Jenkins" page or from the address 
 ### Atlassian JIRA, Confluence and Bamboo Plugin ###
 
 If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/),
-[Confluence](http://www.atlassian.com/software/confluence/), a [Bamboo](http://www.atlassian.com/software/bamboo/) or a [Bitbucket](https://www.atlassian.com/software/bitbucket) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, see the following [page](AtlassianPlugin)
+[Confluence](http://www.atlassian.com/software/confluence/), [Bamboo](http://www.atlassian.com/software/bamboo/) or a [Bitbucket](https://www.atlassian.com/software/bitbucket) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, see the following [page](AtlassianPlugin)
 
 ### Liferay Plugin ###
 
