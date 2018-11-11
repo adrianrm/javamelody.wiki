@@ -2,6 +2,8 @@
 
 **Attention**: The plugin managers may say that the latest javamelody versions are incompatible, but in fact they are certainly compatible as displayed on the [plugin history page](https://marketplace.atlassian.com/plugins/net.bull.javamelody/versions).
 
+For Bitbucket, see the [next chapter](#Bitbucket).
+
 If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file:
 * in the "`JIRA x.x.x/atlassian-jira/WEB-INF/lib`" directory for JIRA,
 * in "`Bamboo/atlassian-bamboo/WEB-INF/lib`" for Bamboo (or in "`Bamboo/webapp/WEB-INF/lib`" for older Bamboo)
@@ -81,4 +83,16 @@ And add the following Resource and Parameter lines inside the Context element of
 
 Read [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-monthly-reports-by-mail) for more parameters if needed.
 
-Note: the plugin is reported to work in Bitbucket. But it does not work as is in Fisheye when using "Manage add-ons", because of pluginsVersion="1" instead of "2" in the atlassian-plugin.xml file in the plugin.
+# Bitbucket #
+
+If you want to monitor a [Bitbucket](https://www.atlassian.com/software/bitbucket), you can install JavaMelody easily with the same plugin as for JIRA/Confluence/Bamboo. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file in the "`$BITBUCKET_HOME/shared/plugins/installed-plugins/`" directory.
+
+But unlike in JIRA/Confluence/Bamboo, the access to the monitoring page is not restricted to the administrator, so it is recommended to add basic authentication. For example, with a system property like `-Djavamelody.authorized-users=admin:pwd`.
+
+Restart the server.
+
+Then you can open the report from the address `http://<host>:<port>/monitoring`.
+
+Note that the jdbc connections and the SQL requests are not monitored in Bitbucket, because a datasource from JNDI can't be used in Bitbucket. (The javamelody SpringDataSourceBeanPostProcessor may have helped like in the [javamelody spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter).)
+
+The plugin does not work as is in Fisheye when using "Manage add-ons", because of pluginsVersion="1" instead of "2" in the atlassian-plugin.xml file in the plugin.
