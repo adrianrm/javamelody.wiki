@@ -2,6 +2,7 @@
 
  * Fix [#779](../issues/779) When using JSVC to launch Tomcat, InternalError: errno: 13 error: Unable to open directory /proc/self/fd
  * Fix [#787](../issues/787) An invalid character [32] was present in the Cookie value, when using the optional collect server in Tomcat.
+ * Document the compatibility and [installation](AtlassianPlugin#Bitbucket) of the JIRA/Confluence/Bamboo plugin with Bitbucket.
 
 ### 1.74.0 ###
 
