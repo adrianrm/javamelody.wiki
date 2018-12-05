@@ -303,18 +303,22 @@ You can add basic-authentication in both URLs if needed, for example: `URL appli
 
 With the offline viewer tool, you can view reports on data offline without access to online reports.
 
-If you don't have access to the online reports of javamelody on the running server,
-or if you want to view the aggregated data of several instances of an application and you don't use the optional collect server,
-or if you want to view the reports but the server is no longer running,
-or if you want some pdf reports and you have not included the [iText dependency](../../../wiki/UserGuide#dependencies),
-then the offline viewer may be for you, in a degraded mode compared to online reports.
+  * If you don't have access to the online reports of javamelody on the running server,
+  * or if you want to view the reports of aggregated data of several instances of an application and you don't use the optional collect server,
+  * or if you want to view the reports but the server is no longer running,
+  * or if you want some pdf reports and you have not included the [iText dependency](../../../wiki/UserGuide#dependencies),
+  * then the offline viewer may be for you, in a degraded mode compared to online reports.
+
+For that:
 
 1. First, download the [offline viewer](https://javamelody.ci.cloudbees.com/job/javamelody-offline-viewer/lastSuccessfulBuild/artifact/javamelody-offline-viewer/target/javamelody-offline-viewer.jar).
 2. Connect to the server to access files and copy a snapshot of the files from the javamelody storage directory to your computer (you may zip the files to do the transfer faster).
-3. You may also connect to other servers and copy the files from other instances of your application next to the first directory on your computer, to have aggregated data in the reports.
+3. If needed, you may also connect to other servers and copy the files from other instances of your application next to the first directory on your computer, to have aggregated data in the reports.
 3. Run the following command on your computer with the downloaded offline viewer `java -Djavamelody.storage-directory=/path/to/javamelody -jar javamelody-offline-viewer.jar` where `/path/to/javamelody` is a directory containing a subdirectory with the data of your application, or several subdirectories for several instances of your application. Your browser is automatically opened to browse the reports on `http://localhost:8080` and you may then change the period displayed.
 
 Note that this offline viewer is a degraded mode: the `System informations` displayed in the reports (java version, server, max memory, current threads ...) are from the offline viewer itself and not from the server(s) which produced the data. And of course, the data in the reports comes from a snapshot and is not updated over time by the real server(s).
+
+Besides the mandatory parameter `storage-directory` in the offline viewer, the optional parameters `warning-threshold-millis`, `severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users` are supported as system properties with the prefix `javamelody`.
 
 ## Business facades (without EJB3 and without Spring and without Guice) ##
 
