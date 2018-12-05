@@ -5,6 +5,15 @@
  * Fix [#787](../issues/787) An invalid character [32] was present in the Cookie value, when using the optional collect server in Tomcat.
  * Document the compatibility and [installation](AtlassianPlugin#Bitbucket) of the JIRA/Confluence/Bamboo plugin with Bitbucket.
 
+Added the Offline viewer tool for some degraded cases:
+  - If ever you don't have access to the online reports of javamelody on the running server,
+  - or if you want to view the reports of aggregated data for several instances of an application and you don't use the optional [collect server](../../../wiki/UserGuideAdvanced#optional-centralization-server-setup) and separated reports are not enough,
+  - or if you want to view the reports but the server is no longer running,
+  - or if you want some pdf reports and you have not included the [iText dependency](../../../wiki/UserGuide#dependencies),
+  - then the offline viewer may be for you.
+
+See [doc](../../../wiki/UserGuideAdvanced#offline-viewer)
+
 ### 1.74.0 ###
 
  * It is a **recommended upgrade for security** to fix a [XML External Entity (XXE) processing](https://www.owasp.org/index.php/XML_External_Entity_(XXE)_Processing) vulnerability. CVE-ID is [CVE-2018-15531](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-15531). Thanks to _mounsurf & huanying_ for reporting the vulnerability.
