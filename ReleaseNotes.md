@@ -7,10 +7,10 @@
 
 Added the Offline viewer tool for some degraded cases:
   - If ever you don't have access to the online reports of javamelody on the running server,
-  - or if you want to view the reports of aggregated data for several instances of an application and you don't use the optional [collect server](../../../wiki/UserGuideAdvanced#optional-centralization-server-setup) and separated reports are not enough,
+  - or if you want to view the reports of aggregated data for several instances of an application and you don't use the optional [collect server](UserGuideAdvanced#optional-centralization-server-setup) and separated reports are not enough,
   - or if you want to view the reports but the server is no longer running,
-  - or if you want some pdf reports and you have not included the [iText dependency](../../../wiki/UserGuide#dependencies),
-  - then the offline viewer may be for you. See [doc](../../../wiki/UserGuideAdvanced#offline-viewer)
+  - or if you want some pdf reports and you have not included the [iText dependency](UserGuide#dependencies),
+  - then the offline viewer may be for you. See [doc](UserGuideAdvanced#offline-viewer)
 
 ### 1.74.0 ###
 
