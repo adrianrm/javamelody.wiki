@@ -5,7 +5,6 @@
  * Fix [#787](../issues/787) An invalid character [32] was present in the Cookie value, when using the optional collect server in Tomcat.
  * Document the compatibility and [installation](AtlassianPlugin#Bitbucket) of the JIRA/Confluence/Bamboo plugin with Bitbucket.
  * Enhanced: added X-Frame-Options: SAMEORIGIN in the reports.
- * Enhanced: automatically enable csrf protection in the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), if csrf protection is enabled in Jenkins.
 
 Added the Offline viewer tool for some degraded cases:
   - If ever you don't have access to the online reports of javamelody on the running server,
