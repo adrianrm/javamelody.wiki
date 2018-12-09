@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ *  
+
+### 1.75.0 ###
+
  * Fix [#794](../issues/794) Compatibility with Google App Engine using Java 8.
  * Fix [#779](../issues/779) When using JSVC to launch Tomcat, InternalError: errno: 13 error: Unable to open directory /proc/self/fd
  * Fix [#787](../issues/787) An invalid character [32] was present in the Cookie value, when using the optional collect server in Tomcat.
