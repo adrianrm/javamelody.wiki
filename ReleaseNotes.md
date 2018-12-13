@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- *  
+ * added: In the [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter), Spring `@FeignClient`s are automatically monitored, but only if `javamelody.advisor-auto-proxy-creator-enabled` is set to `false` in the application properties of the spring-boot app. ([0af308b](../commit/0af308b))
 
 ### 1.75.0 ###
 
