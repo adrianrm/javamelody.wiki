@@ -13,6 +13,5 @@
 * [Advanced user's guide](UserGuideAdvanced)
 * [External API](ExternalAPI)
 * [JavaMelody on the Internet](JavaMelodyOnTheInternet)
-* [Continuous integration](ContinuousIntegration)
 * [Developer's guide](DevGuide)
 * [To do](TODO)
