@@ -47,6 +47,3 @@ JavaMelody users' group is at http://groups.google.com/group/javamelody (email: 
 There are a [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) and a [JIRA/Confluence/Bamboo plugin](https://marketplace.atlassian.com/plugins/net.bull.javamelody).
 
 [Roots conference slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) by David Karlsen
-
-[Nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/), [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html)
-<a href='http://www.cloudbees.com/'><img src='wiki/resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='15%' /></a>
