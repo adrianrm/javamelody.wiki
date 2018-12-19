@@ -1,6 +1,6 @@
 # Continuous Integration of JavaMelody #
 
-Cloudbees dev@cloud is shut down.
+Cloudbees dev@cloud is [shut down](https://support.cloudbees.com/hc/en-us/articles/360008971551-DEV-cloud-End-of-Life).
 
 ~~[Continuous integration](http://en.wikipedia.org/wiki/Continuous_integration) is used to continuously make nightly builds of JavaMelody and to make reports like unit tests, javadoc or browsable sources.~~
 
