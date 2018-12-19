@@ -1,18 +1,8 @@
-# Nightly build, compilation and development of JavaMelody #
-
-### Download nightly build ###
-
-You can download the [nightly build](https://javamelody.ci.cloudbees.com/job/javamelody/) (snapshot from master), from [CloudBees](http://www.cloudbees.com/) Jenkins CI. <a href='http://www.cloudbees.com/'><img src='resources/images/Button-Built-on-CB-1.png' alt='Built on CloudBees' width='20%' /></a>
-
-[![Build Status](https://javamelody.ci.cloudbees.com/buildStatus/icon?job=javamelody)](https://javamelody.ci.cloudbees.com/job/javamelody/)
+# Compilation and development of JavaMelody #
 
 ### Browsing the sources and javadoc ###
 
 You can [browse](..) the development sources from GitHub or you can [download](../releases) the source code zip file of a release which includes the sources of that release.
-
-You can also browse the latest [javadoc](https://javamelody.ci.cloudbees.com/job/javamelody/site/apidocs/index.html), [sources](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/index.html) and other [reports](https://javamelody.ci.cloudbees.com/job/javamelody/) from the [CloudBees](http://www.cloudbees.com/) Jenkins CI (snapshot from trunk).
-
-You can also browse the sources at [grepcode](http://grepcode.com/file/repo1.maven.org/maven2/net.bull.javamelody/javamelody-core/1.56.0/net/bull/javamelody/MonitoringFilter.java) with point and click, except that grepcode does not display the latest version in general.
 
 ### Building from sources ###
 
@@ -30,8 +20,7 @@ For example:
 <path_to_ant>/bin/ant -f <path_to_javamelody>/build.xml all
 ```
 
-You can also use the maven goals "clean site" to build a maven site with documentations and reports on analysis of sources
-or on unit tests (checkstyle, findbugs, pmd, cpd, junit, cobertura). You will need Maven 3.0.4 or later for that.
+You can also use the maven goals "clean site" to build a maven site with documentations and reports on analysis of sources or on unit tests (checkstyle, findbugs, pmd, cpd, junit, cobertura).
 
 
 ### Development ###
