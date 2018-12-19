@@ -39,7 +39,7 @@ The diagrams in the OpenOffice [map](resources/Map.odp) or the other [one](resou
 
 ### Tests ###
 
-The JUnit tests can be launched with the "test" target of the ant script, or with maven or in [ContinuousIntegration](ContinuousIntegration).
+The JUnit tests can be launched with the "test" target of the ant script, or with maven.
 
 The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan.ods).
 
