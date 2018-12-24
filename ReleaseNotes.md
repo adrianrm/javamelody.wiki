@@ -1,7 +1,7 @@
 ### Next release (master) ###
 
- * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
-Note that you may continue to monitor CDI/EJB methods with a javamelody annotation or by configuration, see [doc](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi).
+ * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` in TomEE plume ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
+Note that you can continue as before to monitor CDI/EJB methods with a javamelody annotation or by configuration, see [doc](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi).
  * added: In the [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter), Spring `@FeignClient`s are automatically monitored, but only if `javamelody.advisor-auto-proxy-creator-enabled` is set to `false` in the application properties of the spring-boot app. ([0af308b](../commit/0af308b))
 
 ### 1.75.0 ###
