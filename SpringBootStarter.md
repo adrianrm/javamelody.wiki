@@ -109,7 +109,7 @@ javamelody:
 
 ## Configuration in case of management port
 
-Perhaps you already use a management http port (e.g. 8081) different from the application http port (8080). In that case, you may want to use the management port also to display the monitoring reports, instead of using the default application http port to display the reports. For that:
+Perhaps you already use a [management http port](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-monitoring.html) (e.g. 8081) different from the application http port (8080). In that case, you may want to use the management port also to display the monitoring reports, instead of using the default application http port to display the reports. For that:
 
 1. If not already done, configure the actuator and the management http port, in pom.xml:
 
