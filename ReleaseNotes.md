@@ -2,7 +2,8 @@
 
  * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` in TomEE plume ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
 Note that you can continue as before to monitor CDI/EJB methods with a javamelody annotation or by configuration, see [doc](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi).
- * added: In the [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter), Spring `@FeignClient`s are automatically monitored, but only if `javamelody.advisor-auto-proxy-creator-enabled` is set to `false` in the application properties of the spring-boot app. ([0af308b](../commit/0af308b))
+ * added: In the [javamelody-spring-boot-starter](SpringBootStarter), Spring `@FeignClient`s are automatically monitored, but only if `javamelody.advisor-auto-proxy-creator-enabled` is set to `false` in the application properties of the spring-boot app. ([0af308b](../commit/0af308b))
+ * added: In the [javamelody-spring-boot-starter](SpringBootStarter) again, if you already use a management http port different from the default application http port, you may expose the monitoring reports on the management port instead of the application port. See [doc](SpringBootStarter#configuration-in-case-of-management-port). ([#601](../issues/601), thanks to _Anders Båtstrand_ and _breneb_)
 
 ### 1.75.0 ###
 
@@ -49,7 +50,7 @@ Added the Offline viewer tool for some degraded cases:
  * Compatibility with JDK 9: fix heap dump and heap histogram, display again the graphs of cpu, opened files and physical memory. ~Note: to have the memory histogram in JDK 9 or later, add -Djdk.attach.allowAttachSelf=true in the java command line.~
  * Fix "no token found" with Prometheus integration for a Windows server ([e47b11b](../commit/e47b11bbaf0772151a7cae8ff97227516cd86b04))
  * When using the optional collect server, fix the view of java source ([0ea7e76](../commit/0ea7e76e448453ad7dc17ef6de90f011a494516e))
- * Upgrade build of [javamelody-spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter) to Java 8 and Spring-boot 2 ([#741](../issues/741)).
+ * Upgrade build of [javamelody-spring-boot-starter](SpringBootStarter) to Java 8 and Spring-boot 2 ([#741](../issues/741)).
  * Enhancement: When using Spring MVC, use path from [@RequestMapping](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/bind/annotation/RequestMapping.html) annotations as http request name, in order to reduce the need of http-transform-pattern parameter ([242fb14](../commit/242fb14eac82f65c537cac440c40f59c5ab3628b))
  * Enhancement: After generating a heap dump, zip it to reduce its size ([98cb8bc](../commit/98cb8bc08103f2ff00a4f5e72be64ddf278f2656))
  * Added: The mean number of allocated Kilobytes per request is now displayed in the stats, next to the mean cpu per request. It is the memory used in the heap per request and which will have to be cleaned by the Garbage Collector later. And when more memory is used per request, more cpu will be used by the GC. As an example, 1 Gb allocated in a request, without a good reason, is probably a problem.  ([33fe61d](../commit/33fe61d5af0dc46a35c1f1a0dc26952651612055))
