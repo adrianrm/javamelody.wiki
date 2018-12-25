@@ -107,6 +107,41 @@ javamelody:
 </dependency>
 ```
 
+## Configuration in case of management port
+
+Perhaps you already use a management http port (e.g. 8081) different from the application http port (8080). In that case, you may want to use the management port also to display the monitoring reports, instead of using the default application http port to display the reports. For that:
+
+1. If not already done, configure the actuator and the management http port, in pom.xml:
+
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-actuator</artifactId>
+</dependency>
+```
+
+and in application.yml (or in application.properties), for example on 8081:
+
+```yml
+management.server.port: 8081
+```
+
+2. Configure the "monitoring" management endpoint and expose it over http, in application.yml (or in application.properties) :
+
+```yml
+management.endpoints.web.exposure.include: info,health,monitoring
+
+javamelody:
+  management-endpoint-monitoring-enabled: true
+```
+
+3. Start the application and see that:
+- `http://localhost:8080/monitoring` is now forbidden access
+- `http://localhost:8081/actuator/monitoring` is now available
+
+4. Secure the access to the monitoring endpoint:
+See [doc](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html#production-ready-endpoints-security).
+
 ## Or integration without the Spring Boot Starter
   * Add [javamelody-core dependency](UserGuide#dependencies) in your pom.xml.
   * Then, copy this example of [JavaMelodyConfiguration](../blob/without-spring-boot-starter/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
