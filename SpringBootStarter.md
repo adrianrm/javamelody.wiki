@@ -128,7 +128,7 @@ and in application.yml (or in application.properties), for example on 8081:
 management.server.port: 8081
 ```
 
-2. Configure the "monitoring" management endpoint and expose it over http, in application.yml (or in application.properties) :
+2. Enabled the "monitoring" management endpoint and expose it over http, in application.yml (or in application.properties) :
 
 ```yml
 management.endpoints.web.exposure.include: info,health,monitoring
