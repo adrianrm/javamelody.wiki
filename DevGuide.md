@@ -3,6 +3,7 @@
 ### Browsing the sources and javadoc ###
 
 You can [browse](..) the development sources from GitHub or you can [download](../releases) the source code zip file of a release which includes the sources of that release.
+
 You can also [browse the javadoc](https://javadoc.io/doc/net.bull.javamelody/javamelody-core/).
 
 ### Building from sources ###
