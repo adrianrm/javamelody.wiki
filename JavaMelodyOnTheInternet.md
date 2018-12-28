@@ -10,10 +10,6 @@
 
   * **Référence**: http://references.modernisation.gouv.fr/socle-logiciels-libres & page 3: http://references.modernisation.gouv.fr/sites/default/files/SILL%202018%20-%20socle%20interministeriel%20de%20logiciels%20libres.pdf
 
-**Grepcode**
-
-You can also browse the sources at [grepcode](http://grepcode.com/file/repo1.maven.org/maven2/net.bull.javamelody/javamelody-core/1.56.0/net/bull/javamelody/MonitoringFilter.java) with point and click, except that grepcode does not display the latest version in general.
-
 **A selection of blogs**:
   * [Slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) of David Karlsen at the Roots Conference
   * Prezi [presentation](http://prezi.com/bly_kbfggbky/javamelody/) of Mariusz Panek
