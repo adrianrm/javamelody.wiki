@@ -1,7 +1,8 @@
 ### Next release (master) ###
 
  * fix [#795](../issues/795): Session count when using Tomcat cluster with sessions replication, after restarting one instance.
- * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` in TomEE plume ([31b723c](../commit/31b723c27f0b08e664dd288618894fcc2d99ba66)).
+ * fix for Prometheus integration: exclude metrics which have no sense (javamelody_log_duration_millis, javamelody_log_errors_count, javamelody_error_errors_count ; [e1db7c5](../commit/e1db7c5))
+ * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` in TomEE plume ([31b723c](../commit/31b723c)).
 Note that you can continue as before to monitor CDI/EJB methods with a javamelody annotation or by configuration, see [doc](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi).
  * In the [javamelody-spring-boot-starter](SpringBootStarter), added the dependency spring-boot-starter-aop and the javamelody.advisor-auto-proxy-creator-enabled property is now false by default, because it was causing issues such as [#756](../issues/756) for `@PreAuthorize`, [#643](../issues/643) for `@Scheduled`, for `@FeignClient` and others. ([21d904d](../commit/21d904d)). If ever you need to enable back the auto-proxy, add the following in application.yml: `javamelody.advisor-auto-proxy-creator-enabled: true`.
  * In the [javamelody-spring-boot-starter](SpringBootStarter), the property javamelody.scheduled-monitoring-enabled is now true by default, to automatically monitor `@Scheduled` methods.
