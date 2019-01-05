@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * fix [#795](../issues/795): Session count when using Tomcat cluster with sessions replication, after restarting one instance.
+ * fix NullPointerException when getting an Oracle explain plan for a SQL request from the optional collect server.
  * fix for Prometheus integration: exclude metrics which have no sense (javamelody_log_duration_millis, javamelody_log_errors_count, javamelody_error_errors_count) and metrics for statistics which are not displayed in the reports ([e1db7c5](../commit/e1db7c5), [c0f34a2](../commit/c0f34a2))
  * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` in TomEE plume ([31b723c](../commit/31b723c)).
 Note that you can continue as before to monitor CDI/EJB methods with a javamelody annotation or by configuration, see [doc](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi).
