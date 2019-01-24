@@ -2,6 +2,7 @@
 
  * fix [#795](../issues/795): Session count when using Tomcat cluster with sessions replication, after restarting one instance.
  * fix NullPointerException when getting an Oracle explain plan for a SQL request from the optional collect server.
+ * fix incorrect name in MongoWrapper ([#807](../pull/807), thanks to _Pablo Palazon_)
  * fix for Prometheus integration: exclude metrics which have no sense (javamelody_log_duration_millis, javamelody_log_errors_count, javamelody_error_errors_count) and metrics for statistics which are not displayed in the reports ([e1db7c5](../commit/e1db7c5), [c0f34a2](../commit/c0f34a2))
  * fix [#806](../issues/806) for Prometheus integration again: it was printed '<?>' instead of NaN, for 'lastValue' on Java 8 and before.
  * Removed the monitoring of `@Asynchronous` method when using CDI/EJB, to fix [#802](../issues/802) `MonitoringAsynchronousCdiInterceptor must have at least one @InterceptorBinding` in TomEE plume ([31b723c](../commit/31b723c)).
