@@ -4,7 +4,7 @@
 
 ### 1.76.0 ###
 
- * You can now contribute translations for javamelody by using a dedicated website at POEditor. You may contribute some "untranslated" labels for German and Portuguese or you may contribute new translations for Spanish, Italian or your own language. Join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS). For technical reasons, [Chinese translations](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/translations_zh.properties) are not available in that website.
+ * You can now contribute translations for javamelody by using a dedicated website at POEditor. You may contribute some "untranslated" labels for German and Portuguese or you may contribute new translations for Spanish (under way), Italian or your own language. Join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS). For technical reasons, [Chinese translations](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/resources/net/bull/javamelody/resource/translations_zh.properties) are not available in that website.
  * fix [#795](../issues/795): Session count when using Tomcat cluster with sessions replication, after restarting one instance.
  * fix NullPointerException when getting an Oracle explain plan for a SQL request from the optional collect server.
  * fix incorrect name in MongoWrapper ([#807](../pull/807), thanks to _Pablo Palazon_)
