@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
- * 
+ * added: Ukrainian translations ([e1db7c5](../commit/e1db7c5), thanks to _Yevgen Lasman_)
+ * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
 
 ### 1.76.0 ###
 
