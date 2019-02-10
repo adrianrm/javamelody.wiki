@@ -749,7 +749,7 @@ If the InfluxDB server requires basic authentication, include the username and p
 Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.68_, you can also publish the same metrics to [AWS CloudWatch](https://aws.amazon.com/cloudwatch/), if you have AWS EC2 server instance(s) with [detailed monitoring](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-cloudwatch-new.html) in AWS CloudWatch. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and CloudWatch will allow [custom visualizations and mail or auto-scaling alarms](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html). The names of metrics in CloudWatch are like `javamelody.metricName`. Metrics also include `application` and `hostname` as dimensions, so you will be able to filter metrics based on those dimensions, for example for one application deployed to several hosts. Note that there is a [pricing](https://aws.amazon.com/cloudwatch/pricing/) for CloudWatch metrics (it is supposed that about 25 custom metrics should mean about $10 per month per EC2 instance).
 
   * To enable sending the metrics, add a parameter `cloudwatch-namespace` with the CloudWatch namespace, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.cloudwatch-namespace=MyCompany/MyAppDomain` (the namespaces starting with `AWS/` are reserved for AWS products).
-  * AWS CloudWatch dependencies should be included in the webapp (already done in the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), but not done in JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco plugins). For example with Maven in your pom.xml file:
+  * AWS CloudWatch dependencies should be included in the webapp (already done in the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup). For example with Maven in your pom.xml file:
 ```xml
 	<dependency>
 		<groupId>com.amazonaws</groupId>
@@ -758,6 +758,9 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 	</dependency>
 ```
 Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins to add the AWS CloudWatch dependencies.
+
+Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aws-cloudwatch-library.hpi](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) file then open it using a zip manager and copy the WEB-INF/lib/*.jar files to the webapp's WEB-INF/lib directory, excluding jar files which already present in the webapp (for example, the atlassian-jira/WEB-INF/lib directory already contains more recent versions of httpcore and of joda-time jar files).
+
   * AWS credentials must be provided by either:
     * Environment Variables - AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (RECOMMENDED since they are recognized by all the AWS SDKs and CLI except for .NET), or AWS_ACCESS_KEY and AWS_SECRET_KEY (only recognized by Java SDK) 
     * Java System Properties - aws.accessKeyId and aws.secretKey
