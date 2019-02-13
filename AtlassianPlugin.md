@@ -2,7 +2,7 @@
 
 **Attention**: The plugin managers may say that the latest javamelody versions are incompatible, but in fact they are certainly compatible as displayed on the [plugin history page](https://marketplace.atlassian.com/plugins/net.bull.javamelody/versions).
 
-For Bitbucket, see the [next chapter](#Bitbucket).
+For Bitbucket, see the [next chapter](#Bitbucket). For information on the data center use case with several nodes, see the [Atlassian Data Center](#atlassian-data-center) chapter.
 
 If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file:
 * in the `JIRA x.x.x/atlassian-jira/WEB-INF/lib` directory for JIRA,
@@ -96,3 +96,13 @@ Then you can open the report from the address `http://<host>:<port>/monitoring`.
 Note that the jdbc connections and the SQL requests are not monitored in Bitbucket, because a datasource from JNDI can't be used in Bitbucket. (The javamelody SpringDataSourceBeanPostProcessor may have helped like in the [javamelody spring-boot-starter](https://github.com/javamelody/javamelody/wiki/SpringBootStarter).)
 
 The plugin does not work as is in Fisheye when using "Manage add-ons", because of pluginsVersion="1" instead of "2" in the atlassian-plugin.xml file in the plugin.
+
+# Atlassian Data Center #
+
+You can use the same JavaMelody monitoring plugin with [Atlassian Data Center](https://www.atlassian.com/enterprise/data-center): JIRA Data Center, Confluence Data Center and Bitbucket Data Center. For that, install the plugin in your data center, as said above for a single server. _(Official compatibility as a data center compliant add-on is under review by Atlassian - February 2019.)_ 
+
+For information on the behavior of the plugin when used in a data center with several nodes, the plugin behaves on each node of a cluster like it would on a single server environment, independently of the other nodes. So the data displayed in the monitoring reports is the data for a single node. And the data is stored on the hard drive for each node separately. (You can use the storage directory parameter as said above to configure where to store the data. It is recommended to store the data outside of the "shared home" of the data center.)
+
+Given the load balancing between nodes, the statistics in the monitoring reports of one node are probably equivalent to the statistics of the other nodes. (To be sure, you can get the monitoring reports of the other nodes by using the URL of each node in your browser bypassing your load balancer or by changing manually the load balancer routing cookie in you browser, for example `ROUTEID=.2` instead of `ROUTEID=.1`)
+
+But if you want instead a single monitoring report aggregating the data of all the nodes and a single storage directory to store the data on another server, you may want to install the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), after installing the plugin in data center, and be sure to read the [Security with a collecter server](UserGuideAdvanced#5-security-with-a-collect-server) chapter in that case.
