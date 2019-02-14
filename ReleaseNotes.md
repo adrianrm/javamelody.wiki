@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+ * added: Italian translations ([ffc028f](../commit/ffc028f), thanks to _Gianluca Maiorino_)
  * added: Ukrainian translations ([073bc6d](../commit/073bc6d), thanks to _Yevgen Lasman_)
  * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
 
