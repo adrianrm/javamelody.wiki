@@ -20,8 +20,10 @@ If you have never used PayPal before, then the site will ask you about your cred
 ### Donators ###
 
 
-| **2018**| |
+| **2019**| |
 |:-----------|:----------|
+| Arve Seljebu | €10 EUR |
+| **2018**| |
 | Tyler Cipriani | $20 USD |
 | Lukas Lukovsky | €10 EUR |
 | Lalit Sharma | $10 USD |
