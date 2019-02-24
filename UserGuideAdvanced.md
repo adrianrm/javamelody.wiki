@@ -38,6 +38,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Sending metrics to StatsD](#sending-metrics-to-statsd)
   * [Exposing metrics to Prometheus](#exposing-metrics-to-prometheus)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
+  * [Upload heap dumps to AWS S3](#upload-heap-dumps-to-aws-s3)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
   * [Report written before last shutdown](#report-written-before-last-shutdown)
   * [Format of RRD files](#format-of-rrd-files)
@@ -759,7 +760,7 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 ```
 Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins to add the AWS CloudWatch dependencies.
 
-Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aws-cloudwatch-library.hpi](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) file then open it using a zip manager and copy the WEB-INF/lib/*.jar files to the webapp's WEB-INF/lib directory, excluding jar files which already present in the webapp (for example, the atlassian-jira/WEB-INF/lib directory already contains more recent versions of httpcore and of joda-time jar files).
+Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aws-cloudwatch-library.hpi](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) file then open it using a zip manager and copy the WEB-INF/lib/*.jar files to the webapp's WEB-INF/lib directory, excluding jar files which are already present in the webapp (for example, the atlassian-jira/WEB-INF/lib directory already contains more recent versions of httpcore and of joda-time jar files).
 
   * AWS credentials must be provided by either:
     * Environment Variables - AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (RECOMMENDED since they are recognized by all the AWS SDKs and CLI except for .NET), or AWS_ACCESS_KEY and AWS_SECRET_KEY (only recognized by Java SDK) 
@@ -851,6 +852,34 @@ http://localhost:8080/yourwebapp/monitoring?jmxValue=net.bull.javamelody:type=Co
 ```
 
 You can also get other data, such as last values in the charts, using the [External API](ExternalAPI). For example: `http://localhost:8080/yourwebapp/monitoring?part=lastValue&graph=usedMemory`
+
+## Upload heap dumps to AWS S3 ##
+
+  * To enable the upload of heap dump files to S3, add a parameter `heap-dump-s3-bucketname` with the S3 bucket name, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.heap-dump-s3-bucketname=mybucket`.
+  * AWS S3 dependencies should be included in the webapp (already done in the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup). For example with Maven in your pom.xml file:
+```xml
+	<dependency>
+		<groupId>com.amazonaws</groupId>
+		<artifactId>aws-java-sdk-s3</artifactId>
+		<version>1.11.136</version>
+	</dependency>
+```
+Or if Jenkins, download this [aws-s3-library plugin](https://github.com/javamelody/aws-s3-library/releases/download/1.11.136/aws-s3-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins to add the AWS S3 dependencies.
+
+Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aws-s3-library.hpi](https://github.com/javamelody/aws-s3-library/releases/download/1.11.136/aws-s3-library.hpi) file then open it using a zip manager and copy the WEB-INF/lib/*.jar files to the webapp's WEB-INF/lib directory, excluding jar files which are already present in the webapp (for example, the atlassian-jira/WEB-INF/lib directory already contains more recent versions of httpcore and of joda-time jar files).
+
+  * AWS credentials must be provided by either:
+    * Environment Variables - AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (RECOMMENDED since they are recognized by all the AWS SDKs and CLI except for .NET), or AWS_ACCESS_KEY and AWS_SECRET_KEY (only recognized by Java SDK) 
+    * Java System Properties - aws.accessKeyId and aws.secretKey
+    * Credential profiles file at the default location (~/.aws/credentials) shared by all AWS SDKs and the AWS CLI
+    * Credentials delivered through the Amazon EC2 container service if AWS_CONTAINER_CREDENTIALS_RELATIVE_URI environment variable is set and security manager has permission to access the variable,
+    * Instance profile credentials delivered through the Amazon EC2 metadata service
+  * AWS region must be provided by either:
+    * Environment Variables - AWS_REGION
+    * Java System Properties - aws.region
+    * Config file at the default location (~/.aws/config)
+    * Region delivered through the Amazon EC2 container service
+    * Region delivered through the Amazon EC2 metadata service
 
 ## Clearing all statistics and all graphs ##
 
