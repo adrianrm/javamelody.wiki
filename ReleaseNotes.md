@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * added: ability to upload heap dump files to [AWS S3](https://aws.amazon.com/s3/) ([PR 810](../pull/810), thanks to _Salah Qasem_). See [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) (refresh if the page does not scroll to the right chapter).
+ * added: ability to upload heap dump files to [AWS S3](https://aws.amazon.com/s3/) ([PR 810](../pull/810), thanks to _Salah Qasem_). See [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) (reload the link if the page does not scroll to the right chapter).
  * added: Italian translations ([ffc028f](../commit/ffc028f), thanks to _Gianluca Maiorino_)
  * added: Ukrainian translations ([073bc6d](../commit/073bc6d), thanks to _Yevgen Lasman_)
  * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
