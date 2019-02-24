@@ -52,6 +52,7 @@ For features needing JavaMelody parameters, here is a summary.
 | influxdb-url | _Since 1.69_, publish metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/) | | [doc](UserGuideAdvanced#sending-metrics-to-influxdb) |
 | datadog-api-key | _Since 1.69_, publish metrics to [Datadog](https://www.datadoghq.com/) | | [doc](UserGuideAdvanced#sending-metrics-to-datadog) |
 | statsd-address | _Since 1.70_, publish metrics to [StatsD](https://github.com/etsy/statsd) | | [doc](UserGuideAdvanced#sending-metrics-to-statsd) |
+| heap-dump-s3-bucketname | _Since 1.77_, send heap dumps to [AWS S3](https://aws.amazon.com/s3/) | | [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) |
 | plugin-authentication-disabled | In Jenkins, Liferay, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | transport-format | In the collect server, `xml` value to have xml transport between app and collect server using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
 
