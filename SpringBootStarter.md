@@ -118,3 +118,11 @@ See [doc](https://docs.spring.io/spring-boot/docs/current/reference/html/product
 ## Or integration without the Spring Boot Starter
   * Add [javamelody-core dependency](UserGuide#dependencies) in your pom.xml.
   * Then, copy this example of [JavaMelodyConfiguration](../blob/without-spring-boot-starter/javamelody-for-spring-boot/src/main/java/hello/JavaMelodyConfiguration.java) class in your application.
+  * If your application has auto-proxy issues, such as `The bean could not be injected as ...`, comment the `defaultAdvisorAutoProxyCreator()` method in your JavaMelodyConfiguration class and add the following dependency in your pom.xml:
+
+```xml
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-aop</artifactId>
+</dependency>
+```
