@@ -4,7 +4,7 @@
  * added: Italian translations ([ffc028f](../commit/ffc028f), thanks to _Gianluca Maiorino_)
  * added: Ukrainian translations ([073bc6d](../commit/073bc6d), thanks to _Yevgen Lasman_)
  * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
- * You can already monitor the executions of methods [using Spring](UserGuide#9-business-facades-if-spring), [EJB](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi) or [simple interfaces](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice). But if you want to monitor only a piece of code without creating a method, you can do now like the following and results will be displayed in the statistics:
+ * You can already monitor the executions of methods [using Spring](UserGuide#9-business-facades-if-spring), [EJB](UserGuide#8-business-facades-ejb-jarxml-file-if-ejb3-or-cdi) or [simple interfaces](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice). But if you want to monitor only a piece of code without creating a method, you can do now like the following and results will be displayed in the statistics ([18ed237](../commit/18ed237)):
 ```java
     try (Stopwatch stopwatch = new Stopwatch("name you want")) {
         // your piece of code
