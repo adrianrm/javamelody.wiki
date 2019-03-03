@@ -22,6 +22,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2019**| |
 |:-----------|:----------|
+| Vinu Elanjickal | $25 USD |
 | Arve Seljebu | €10 EUR |
 | **2018**| |
 | Tyler Cipriani | $20 USD |
