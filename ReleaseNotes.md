@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * added: ability to upload heap dump files to [AWS S3](https://aws.amazon.com/s3/) ([PR 810](../pull/810), thanks to _Salah Qasem_). See [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) (scroll down if the target page does not scroll to the right chapter).
+ * added: in the database reports, added support for MariaDB ([PR 820](../pull/820), thanks to _Vicente Rossello Jaume_).
  * added: Italian translations ([ffc028f](../commit/ffc028f), thanks to _Gianluca Maiorino_)
  * added: Ukrainian translations ([073bc6d](../commit/073bc6d), thanks to _Yevgen Lasman_)
  * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
