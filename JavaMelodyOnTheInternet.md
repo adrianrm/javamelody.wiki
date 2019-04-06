@@ -47,6 +47,7 @@
   * [Peter (German)](http://psm-blog.blogspot.com/2009/11/monitoring-von-jee-anwedungen.html)
   * [it-republik (German)](http://it-republik.de/jaxenter/news/Java-EE-App-Server-ueberwachen-mit-JavaMelody-055352.html)
   * [atamenko (Russian)](http://atamanenko.blogspot.com/2010/02/grails.html)
+  * [javamelody used in Cisco Prime Infrastructure](https://www.cisco.com/c/dam/en/us/td/docs/net_mgmt/prime/infrastructure/3-4/open/source/Cisco_Prime_Infrastructure3-4OpenSource.pdf)
 
 <br />
 
