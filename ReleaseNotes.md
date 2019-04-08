@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * fix: When using Spring and LazyConnectionDataSourceProxy or other DelegatingDatasource, exclude it from the monitoring if the target datasource is already monitored [d6ced5c](../commit/d6ced5c).
+ * fix: When using Spring and LazyConnectionDataSourceProxy or other DelegatingDatasource, exclude it from the monitoring if the target datasource is already monitored ([d6ced5c](../commit/d6ced5c)).
  * added: ability to upload heap dump files to [AWS S3](https://aws.amazon.com/s3/) ([PR 810](../pull/810), thanks to _Salah Qasem_). See [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) (scroll down if the target page does not scroll to the right chapter).
  * added: in the database reports, added support for MariaDB ([PR 820](../pull/820), thanks to _Vicente Rossello Jaume_).
  * added: Italian translations ([ffc028f](../commit/ffc028f), thanks to _Gianluca Maiorino_)
