@@ -22,6 +22,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2019**| |
 |:-----------|:----------|
+| Adam Morris | $25 USD |
 | Rémy Marin ([zefyr.net](http://zefyr.net/)) | €100 EUR |
 | Vinu Elanjickal | $25 USD |
 | Arve Seljebu | €10 EUR |
