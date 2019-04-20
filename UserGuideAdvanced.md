@@ -855,7 +855,7 @@ You can also get other data, such as last values in the charts, using the [Exter
 
 ## Upload heap dumps to AWS S3 ##
 
-  * To enable the upload of heap dump files to S3, add a parameter `heap-dump-s3-bucketname` with the S3 bucket name, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.heap-dump-s3-bucketname=mybucket`.
+  * To enable the upload of heap dump files to [AWS S3](https://aws.amazon.com/s3/), add a parameter `heap-dump-s3-bucketname` with the S3 bucket name, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.heap-dump-s3-bucketname=mybucket`.
   * AWS S3 dependencies should be included in the webapp (already done in the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup). For example with Maven in your pom.xml file:
 ```xml
 	<dependency>
