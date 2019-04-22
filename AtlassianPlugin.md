@@ -109,6 +109,6 @@ But if you want instead a single monitoring report aggregating the data of all t
 
 # Privacy policy #
 
-The javamelody plugin for JIRA / Confluence / Bamboo / Bitbucket plugin does not read or store user data: the plugin only stores, on the hard disk drive of the server, the statistics and metrics of the application.
+The javamelody plugin for JIRA / Confluence / Bamboo / Bitbucket plugin does not read or store user data: the plugin only stores, on the hard disk drive of the application's server, the statistics and metrics of the application.
 
 The access to the plugin reports, which may display sensitive data such as attributes of current http sessions, is restricted to the application's administrator. (For Bitbucket, [configuration](#Bitbucket) is needed.)
