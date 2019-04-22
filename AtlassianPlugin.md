@@ -106,3 +106,9 @@ For information on the behavior of the plugin when used in a data center with se
 Given the load balancing between nodes, the statistics in the monitoring reports of one node are probably equivalent to the statistics of the other nodes. (To be sure, you can get the monitoring reports of the other nodes by using the URL of each node in your browser bypassing your load balancer or by changing manually the load balancer routing cookie in you browser, for example `ROUTEID=.2` instead of `ROUTEID=.1`)
 
 But if you want instead a single monitoring report aggregating the data of all the nodes and a single storage directory to store the data on another server, you may want to install the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), after installing the plugin in data center, and be sure to read the [Security with a collecter server](UserGuideAdvanced#5-security-with-a-collect-server) chapter in that case.
+
+# Privacy policy #
+
+The javamelody plugin for JIRA / Confluence / Bamboo / Bitbucket plugin does not read or store user data: the plugin only stores, on the hard disk drive of the server, the statistics and metrics of the application.
+
+The access to the plugin reports, which may display sensitive data such as attributes of current http sessions, is restricted to the application's administrator. (For Bitbucket, [configuration](#Bitbucket) is needed.)
