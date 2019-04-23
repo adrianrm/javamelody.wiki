@@ -319,7 +319,7 @@ For that:
 
 Note that this offline viewer is a degraded mode: the `System informations` displayed in the reports (java version, server, max memory, current threads ...) are from the offline viewer itself and not from the server(s) which produced the data. And of course, the data in the reports comes from a snapshot and is not updated over time by the real server(s).
 
-Besides the mandatory parameter `storage-directory` in the offline viewer, the optional parameters `warning-threshold-millis`, `severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users` are supported as system properties with the prefix `javamelody`.
+Besides the mandatory parameter `storage-directory` in the offline viewer, the optional parameters `warning-threshold-millis`, `severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users` are supported as system properties with the prefix `javamelody.`.
 
 ## Business facades (without EJB3 and without Spring and without Guice) ##
 
