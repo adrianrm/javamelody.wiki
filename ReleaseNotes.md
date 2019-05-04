@@ -13,7 +13,7 @@
 
 </config>
 ```
- * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukas Karabec_)
+ * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukáš Karabec_)
 
 ### 1.77.0 ###
 
