@@ -75,7 +75,7 @@ This is an internal reminder of the steps of the release process.
   * **package alfresco add-on**: put release version in alfresco-javamelody/pom.xml and clean install
   * **draft a new release** with the [tag](../releases) and **upload** jar, war, ~~zip and jira-javamelody.jar~~ files
   * **update [Release notes](ReleaseNotes)** with version
-  * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone, javamelody-spring-boot-starter, javamelody-for-spring-boot, javamelody-offline-viewer
+  * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone, javamelody-spring-boot-starter, javamelody-for-spring-boot, javamelody-offline-viewer, javamelody-objectfactory
   * **publish artefacts in Maven central**
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version.jar
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-sources.jar -Dclassifier=sources
