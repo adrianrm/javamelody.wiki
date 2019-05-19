@@ -13,6 +13,7 @@
 
 </config>
 ```
+ * fix to still flush the response when no content in FilterServletResponseWrapper.flushBuffer() ([#836](../issues/836))
  * fix the database reports for MariaDb following [PR 820](../pull/820) ([45dc506](../commit/45dc506))
  * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukáš Karabec_)
  * improved: missing German translations ([c19539b](../commit/c19539b), thanks to _Michael Dobrovnik_)
