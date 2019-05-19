@@ -13,7 +13,7 @@
 
 </config>
 ```
- * fix the database reports for MariaDb following [PR 820](../pull/820) ([45dc506](../commit/45dc506)
+ * fix the database reports for MariaDb following [PR 820](../pull/820) ([45dc506](../commit/45dc506))
  * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukáš Karabec_)
  * improved: missing German translations ([c19539b](../commit/c19539b), thanks to _Michael Dobrovnik_)
  * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
