@@ -13,8 +13,10 @@
 
 </config>
 ```
+ * fix the database reports for MariaDb following [PR 820](../pull/820) ([45dc506](../commit/45dc506)
  * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukáš Karabec_)
  * improved: missing German translations ([c19539b](../commit/c19539b), thanks to _Michael Dobrovnik_)
+ * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), improved the rendering of the management links in the Administer page ([JENKINS-57373](https://issues.jenkins-ci.org/browse/JENKINS-57373)). Note that the link on "_Monitoring of memory, cpu, http requests and more in Jenkins master._" goes to the "/monitoring" page. And the link on "_You can also view the monitoring of builds, build queue and Jenkins nodes._" goes to the "/monitoring/nodes" page.
 
 ### 1.77.0 ###
