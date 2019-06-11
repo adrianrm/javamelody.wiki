@@ -13,6 +13,7 @@
 
 </config>
 ```
+ * added: display an alert at the top of the monitoring page when there is an exception while collecting data, in order to make easier to fix basic technical issues in javamelody ([a7a8b26](../commit/a7a8b26)). For example, `IOException: No space left on device`.
  * fix to still flush the response when no content in FilterServletResponseWrapper.flushBuffer() ([#836](../issues/836))
  * fix the database reports for MariaDb following [PR 820](../pull/820) ([45dc506](../commit/45dc506))
  * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukáš Karabec_)
