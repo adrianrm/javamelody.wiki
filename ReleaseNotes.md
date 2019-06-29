@@ -16,6 +16,7 @@
  * added: display an alert at the top of the monitoring page when there is an exception while collecting data, in order to make easier to fix basic technical issues in javamelody ([a7a8b26](../commit/a7a8b26)). For example, `IOException: No space left on device`.
  * fix to still flush the response when no content in FilterServletResponseWrapper.flushBuffer() ([#836](../issues/836))
  * fix the database reports for MariaDb following [PR 820](../pull/820) ([45dc506](../commit/45dc506))
+ * added: SQLite support in the database reports ([PR 840](../pull/840), thanks to _mpe85_)
  * added: Czech translations ([2d85a88](../commit/2d85a88), thanks to _Lukáš Karabec_)
  * improved: missing German translations ([c19539b](../commit/c19539b), thanks to _Michael Dobrovnik_)
  * To contribute in your own language, join the translation project at [https://poeditor.com/join/project/QIaCp4bThS](https://poeditor.com/join/project/QIaCp4bThS).
