@@ -443,6 +443,7 @@ To monitor them, it is needed to do the following, for each JDBC DataSource:
 
 <a href='resources/images/GlassFish_create-custom-resource.png'><img src='resources/images/GlassFish_create-custom-resource.png' alt='New Custom Resource' width='80%' />
 </a>
+
 or use the following asadmin command
 
 ` asadmin create-custom-resource --restype javax.naming.spi.ObjectFactory --factoryclass javamelody.CachedObjectFactory --property jndi-ref=jdbc/MyDataSource_uncached jdbc/MyDataSource `
