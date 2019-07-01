@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ * 
+
+### 1.78.0 ###
+
  * added: support of JCache (javax cache api of JSR107) and of Ehcache3 ([#574](../issues/574) with help from _James Pether Sörling_). Caches using Ehcache 1 & 2 are already automatically displayed in the monitoring reports. And now, caches using any JCache providers, such as Ehcache3, are also displayed in the reports. To display efficiency values, it is needed to enable JCache statistics. For example, in your ehcache.xml file:
 ```xml
 <config xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns='http://www.ehcache.org/v3'
