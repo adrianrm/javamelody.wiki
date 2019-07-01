@@ -130,7 +130,7 @@ That’s all and I do not know at the moment how the story ends and if someone i
 
 ## CachedGenericFacesPortlet
 
-As said above, the following portlet code has reduced response time, CPU and used memory of a Liferay web site by keeping in cache, the static content parts such as the header, footer and menu portlets. (Some specific conditions on when using the cache or not were removed here.)
+As said above, the following portlet code has reduced response time, CPU and used memory of a Liferay web site by keeping in cache, the static content parts such as the header, footer and menu portlets. (Some specific conditions, depending on portlet attributes, for when using the cache or not were removed here.)
 
 ```java
 /*
