@@ -8,26 +8,17 @@ You can also [browse the javadoc](https://javadoc.io/doc/net.bull.javamelody/jav
 
 ### Building from sources ###
 
-The "Source code" zip file available in "[Releases](../releases)" contains the java sources with an [ant](http://ant.apache.org) script javamelody-core/build.xml and a javamelody-core/pom.xml file for [maven](http://maven.apache.org).
+The "Source code" zip file available in "[Releases](../releases)" contains the java sources with a javamelody-core/pom.xml file for [maven](http://maven.apache.org).
 If you want to rebuild the development version and not a particular release, clone from
 https://github.com/javamelody/javamelody/
 
-After decompressing the zip file or after the checkout, in the javamelody-core directory, you can use the "all" target of the ant script (without maven) to recompile from sources
-and to rebuild the javamelody.jar and javamelody.war files which are those available in "Releases".
-You must define the environment variable JAVA\_HOME with the path of a JDK 1.7 to compile the sources.
-
-For example:
-
-```
-<path_to_ant>/bin/ant -f <path_to_javamelody>/build.xml all
-```
-
-You can also use the maven goals "clean site" to build a maven site with documentations and reports on analysis of sources or on unit tests (checkstyle, findbugs, pmd, cpd, junit, cobertura).
-
+After decompressing the zip file or after the checkout, in the javamelody-core directory, you can use the "mvn clean install -DskipTests" command using [maven](http://maven.apache.org)
+to rebuild the javamelody-core.jar and javamelody-collector-server.war files which are those available in "Releases".
+You must define the environment variable JAVA\_HOME with the path of a JDK 1.8 to compile the sources.
 
 ### Development ###
 
-The development is done with [Eclipse](http://www.eclipse.org) in its latest version and with the jdk 1.7 at least for compilation.
+The development is done with [Eclipse](http://www.eclipse.org) in its latest version and with the jdk 1.8 for compilation.
 
 The manager of sources is GitHub at https://github.com/javamelody/javamelody/
 
@@ -68,7 +59,6 @@ This is an internal reminder of the steps of the release process.
     * revert files if needed
     * mvn release:prepare release:perform
     * tag is created [here](../releases)
-  * ~~call **ant** target "zip" of build.xml to package files~~
   * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
   * **package collector server**: put release version in javamelody-collector-server/pom.xml and clean install
   * **package spring boot starter**: put release version in javamelody-spring-boot-starter/pom.xml and clean install
