@@ -39,15 +39,21 @@ And the network bandwidth to Internet was increased using new hardware at the ho
 Fortunately, the web site now uses javamelody continuously in production. And in this case, it is the javamelody plugin for Liferay.
 
 So let’s open the monitoring page of one of the two Liferay instance. Here are the graphics at the top of the monitoring page, after clicking on the “Week” button:
- 
+
+![graphics](resources/realcase/1/01-graphics.png)
+
 I will look at the graphics in the display order.
 
 ### First, look at the used memory
+
+![used memory](resources/realcase/1/02-used-memory.png)
  
 It is the memory used by the JVM in the heap. As you can see, the used memory decreases suddenly from times to times (on Friday near midnight, on Monday near midday and on Tuesday in the afternoon). This is done by a major GC in the JVM, to remove objects which are no longer used.
 
 You can also see small holes in all the graphics and all at the same time, with sometimes a blank vertical line:
- 
+
+![graphics holes](resources/realcase/1/03-graphics-holes.png)
+
 The holes in the graphics were caused by restarts of the server (when no JVM, no measures obviously).
 
 We could also see that the used memory is quite high, for a Java app mainly rendering the pages of a web site: minimum used memory is 5 GB, mean is 10 GB, maximum is 20 GB with a Xmx of 24GB.
@@ -55,17 +61,23 @@ We could also see that the used memory is quite high, for a Java app mainly rend
 At this point, you could think that Liferay (with custom made components) is eating memory like a dog. But in fact, it was even worse before putting in cache the static content parts of pages, explained in the second season above.
 
 ### Then, look at the % CPU
- 
+
+![cpu](resources/realcase/1/04-cpu.png)
+
 We can see short spikes in the % CPU graphic every day, in general between midnight and midday.
 
 We can also see short spikes at the same time in the Http hits per minute and in the Sql hits per minute:
-  
+
+![http hits per minute](resources/realcase/1/05-http-hits-per-minute.png)![sql hits per minute](resources/realcase/1/06-sql-hits-per-minute.png)
+
 We could ask what the cause of those regular spikes is. And we have found outside of javamelody (in the access logs on the Apache reverse proxy) that those spikes are caused by thousands of http hits in a short time, exactly like a DOS attack!!! But the URLs called and the single IP of the client has guided us to a robot of the hosting service scanning mainly PHP vulnerabilities every day. (The question why vulnerability scans behaves like DOS attacks and why they are consuming so much CPU and Sql hits in Liferay is a problem for another day, as long as it does not slow the web site for too long.)
 
 We can also see that % CPU remains high for days, but not every day. We will come back to that later and let’s see what else we can look at.
 
 ### Look at http sessions
- 
+
+![http sessions](resources/realcase/1/07-http-sessions.png)
+
 That’s the http sessions of only one of the 2 server instances. The total number of http sessions would be about doubled. So we have:
   * a maximum of about 650 http sessions at the same time, but this is a web site so visits are in fact only 1 minute long, while sessions inactivity timeout before destruction may be 30 minutes. So the maximum number of users really looking at the web site is far less than that.
   * http sessions and visitors are 2/3 of the maximum on week-ends: this is a web site and not a business app which would be used only on working days.
@@ -75,23 +87,36 @@ To be sure, we could check in the other server instance if the numbers are about
 
 ### Look at http hits and sql hits
 
+![http hits per minute](resources/realcase/1/05-http-hits-per-minute.png)![http mean times](resources/realcase/1/08-http-mean-times.png)
+![sql hits per minute](resources/realcase/1/06-sql-hits-per-minute.png)![sql mean times](resources/realcase/1/09-sql-mean-times.png)
+
 If we ignore the short spikes in the graphics which we have already seen, we see that there is a mean of 272 http hits per minute for one server instance (about 540 for two server instances), night and day included, http hits cached in the reverse proxy like icons excluded. And the mean time of the http hits is 305 ms. With the http statistics below the graphics in the monitoring page, we may try to improve the long http requests which are often called, depending on which sql requests they call, but that’s a problem for another day.
 
 And we see that there is a mean of 2000 sql hits per minute for one server instance, with a mean time of 2 ms.
 
 ### Look again at the % CPU
 
+![cpu](resources/realcase/1/04-cpu.png)
+
 We see that % CPU is high for days but not every day. There is probably a relation between that and the intermittent slowdowns. If the server is using CPU what is it doing? We could zoom on the active threads graphic:
  
+![active threads](resources/realcase/1/10-active-threads.png)
+
 Indeed, for this graphic for the last day, we can see that there are 3 active threads which are continuously running and consuming CPU.
  
+![active jdbc connections](resources/realcase/1/11-active-jdbc-connections.png)
+
 In the active jdbc connections graphic, the green is near 0 most of the time: so there are no long sql requests running for days which could cause those long http requests. (And if the server was really waiting for long sql requests, it would not consume CPU in the java server anyway.)
 
 In summary, there are several very long http requests using each an active thread running continuously in java code without ending for days. It’s time to look at the Current requests in the monitoring page when CPU is high or at the Threads in the monitoring page, in particular at the stack-trace of the threads in running state.
- 
+
+![current requests](resources/realcase/1/12-current-requests.png)
+
 We see indeed a long http request and it is currently running a UIComponent.popComponentFromEL method. And in this case, it includes calls to other URLs: /c/portal/layout?... and /html/common/themes/portal.jsp?...
 
 And when hovering over the thread name, we see the current stack-trace of the thread (cut at the bottom for brevity):
+
+![stack trace](resources/realcase/1/13-stack-trace.png)
  
 We can refresh the page to have many stack-traces of this thread, but it does not change much in this case.
 
