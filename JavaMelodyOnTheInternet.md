@@ -4,11 +4,11 @@
   * [JavaMelody questions](http://stackoverflow.com/questions/tagged/java-melody) on StackOverflow
 
 **SILL in the French ministries**:
-  * The French DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) recommends the use of JavaMelody for the monitoring of JavaEE applications, in the French ministries (departments) and in the administrations. In fact, JavaMelody is in the 2018 list of FOSS (free and open-source software) recommended in the French ministries.
+  * The French DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) recommends the use of JavaMelody for the monitoring of JavaEE applications, in the French ministries (departments) and in the administrations. In fact, JavaMelody is in the 2019 list of FOSS (free and open-source software) recommended in the French ministries.
 
-  * La DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) et les DSI ministérielles recommandent l'utilisation de JavaMelody pour le monitoring des applications JavaEE, dans les ministères français et dans les administrations. En effet, JavaMelody fait partie de la liste 2018, du Socle Interministériel de Logiciels Libres (SILL) recommandé aux ministères.
+  * La DINSIC (Direction interministérielle du numérique et du système d'information et de communication de l'Etat) et les DSI ministérielles recommandent l'utilisation de JavaMelody pour le monitoring des applications JavaEE, dans les ministères français et dans les administrations. En effet, JavaMelody fait partie de la liste 2019, du Socle Interministériel de Logiciels Libres (SILL) recommandé aux ministères.
 
-  * **Référence**: http://references.modernisation.gouv.fr/socle-logiciels-libres & page 3: http://references.modernisation.gouv.fr/sites/default/files/SILL%202018%20-%20socle%20interministeriel%20de%20logiciels%20libres.pdf
+  * **Référence**: http://references.modernisation.gouv.fr/socle-logiciels-libres & page 2: https://www.mim-libre.fr/wp-content/uploads/2019/05/sill-2019-pub.pdf
 
 **A selection of blogs**:
   * [Slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) of David Karlsen at the Roots Conference
