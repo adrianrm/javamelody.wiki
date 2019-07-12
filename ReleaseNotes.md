@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+ * fix [#843](../issues/843): Tomcat info is not available anymore since Tomcat 8.5.35 and Tomcat 9.0.13.
  * added: monitor mongodb collections automatically, when using spring-boot-data-mongodb or when MongoDbFactory is in Spring's context ([4c9d3af](../commit/4c9d3af)).
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix broken 'report' link in Available and Updated tabs of plugin manager ([JENKINS-58388](https://issues.jenkins-ci.org/browse/JENKINS-58388)).
 
