@@ -365,6 +365,12 @@ public class Factory {
 }
 ```
 
+Or if you want to monitor only a piece of code without creating a method around that piece of code, you can do like the following and the results will be displayed in the statistics, _since 1.77_:
+```java
+    try (Stopwatch stopwatch = new Stopwatch("name you want")) {
+        // your piece of code
+    }
+```
 
 ## Enable Hotspots detection ##
 
