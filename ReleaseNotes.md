@@ -3,6 +3,7 @@
  * fix: when no content in the http response, MonitoringFilter should not flush buffer, caused by [e0c2fe0](../commit/e0c2fe0) since 1.78.0. ([068775a](../commit/068775a) for [JENKINS-58419](https://issues.jenkins-ci.org/browse/JENKINS-58419): No redirect after CAS login, in the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring)).
  * fix [#843](../issues/843): Tomcat info is not available anymore since Tomcat 8.5.35 and Tomcat 9.0.13.
  * fix [#847](../issues/847): When downloading more than 2GB, assertionError may occur.
+ * fix: for a JSR107 jcache, the clear button and the link to cache keys are now unavaliable, when the cache was created from a CacheManager initialized by an URI ([071032c](../commit/071032c)).
  * added: monitor mongodb collections automatically, when using spring-boot-data-mongodb or when MongoDbFactory is in Spring's context ([4c9d3af](../commit/4c9d3af)).
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix broken 'report' link in Available and Updated tabs of plugin manager ([JENKINS-58388](https://issues.jenkins-ci.org/browse/JENKINS-58388)).
 
