@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * fix: when no content in the http response, MonitoringFilter should not flush buffer, since 1.78.0 and caused by [e0c2fe0](../commit/e0c2fe0). ([068775a](../commit/068775a) for [JENKINS-58419](https://issues.jenkins-ci.org/browse/JENKINS-58419): No redirect after CAS login, in the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring)).
+ * fix: when no content in the http response, MonitoringFilter should not flush buffer, caused by [e0c2fe0](../commit/e0c2fe0) since 1.78.0. ([068775a](../commit/068775a) for [JENKINS-58419](https://issues.jenkins-ci.org/browse/JENKINS-58419): No redirect after CAS login, in the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring)).
  * fix [#843](../issues/843): Tomcat info is not available anymore since Tomcat 8.5.35 and Tomcat 9.0.13.
  * fix [#847](../issues/847): When downloading more than 2GB, assertionError may occur.
  * added: monitor mongodb collections automatically, when using spring-boot-data-mongodb or when MongoDbFactory is in Spring's context ([4c9d3af](../commit/4c9d3af)).
