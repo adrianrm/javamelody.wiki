@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * 
+ * fix [#848](../issues/848): When using spring-boot-devtools, NPE after hot restart.
 
 ### 1.79.0 ###
 
