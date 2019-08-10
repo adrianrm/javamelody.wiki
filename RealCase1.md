@@ -1,6 +1,6 @@
 # JavaMelody real case: Investigation of a large web site with intermittent slowdowns
 
-Here is a real case of monitoring and improving the performance of Java web site using JavaMelody.
+Here is a real case of monitoring and improving the performance of a Java web site using JavaMelody.
 
 ## The context
 
