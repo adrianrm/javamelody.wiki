@@ -129,7 +129,7 @@ After the first optimizations were put in production, we looked again at statist
 
 And it was then found that the sql request having the most cumulative time was a request with specific conditions on some master data, so it can also be put in cache. It was called in loop with a lot of other requests but it was a bit longer than others.
 
-We put the specific request in the second level cache without a second thought.
+We put the specific sql request in the second level cache without a second thought.
 
 ### N+1 anti-pattern
 
