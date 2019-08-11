@@ -77,7 +77,7 @@ By definition, the number of active jdbc connections is less than the number of 
 
 ### Statistics http - 1 week – summary
 
-![http-statistics-details](resources/realcase/2/09-http-statistics-details.png)
+![http-statistics-summary](resources/realcase/2/08-http-statistics-summary.png)
 
 Zoom in your browser and see that the statistics of http requests display first a summary of all requests (global), of requests beyond the threshold of alert level 1 (warning), and of requests beyond the threshold of alert level 2 (severe). By default, the warning threshold is 1 x standard deviation and the severe threshold is 2 x standard deviation. The [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of all requests is displayed on the http global row: 2454 ms. So, time of requests is displayed in orange between 2.45 s and 4.9 s and it is displayed in red beyond 4.9 s. 
 
