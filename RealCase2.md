@@ -1,6 +1,8 @@
 # JavaMelody real case: Investigation of a Java application with some very slow screens
 
-Here is a real case of monitoring and improving the performance of a Java application using JavaMelody.
+Here is a second real case of monitoring and improving the performance of a Java application using JavaMelody.
+
+You can also read the [first JavaMelody real case](RealCase1).
 
 ## The context
 
