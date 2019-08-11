@@ -1,18 +1,20 @@
 # JavaMelody real case: Investigation of a Java application with some very slow screens
 
-Here is a real case of monitoring and improving the performance of a Java application using JavaMelody.
+Here is a second real case of monitoring and improving the performance of a Java application using JavaMelody.
+
+You can also read the [first JavaMelody real case](RealCase1).
 
 ## The context
 
 An application is used in a French public administration by hundreds of people. The application is 13 years old and had a lot of functional evolutions over the years to follow the changes of laws. The company I work for is maintaining this application for about a year.
 
-The technologies of this application are Java, Tomcat, Postgresql, Apache reverse proxy. We have migrated Java 7 to Java 8, Tomcat 7 to Tomcat 9, Postgresql 9.1 to Postgresql 9.6. (I am convinced that technologies are not the cause of the issue here. It all depends on developers who have forgotten to fix their code.)
+The technologies of this application are Java, Tomcat, Postgresql, Apache reverse proxy. We have migrated Java 7 to Java 8, Tomcat 7 to Tomcat 9, Postgresql 9.1 to Postgresql 9.6. And I wish to see a migration to more recent versions of Java and Postgresql. (I am convinced that technologies are not the cause of the issue here. It all depends on developers who have forgotten to fix their code.)
 
 There are 4 Tomcat instances for the users and 2 Tomcat instances dedicated for the clustered batchs. Each Tomcat instance has 8 CPU cores, 3 GB for Xmx and 6 GB for physical memory.
 
 There are 356 tables in the database and the total size of data is about 12 GB in binary dumps of the database. Several tables at the heart of the application have more than 10 millions of rows.
 
-The issue is that some screens are very, very slow in production and also while testing: 30 seconds of response time is not uncommon. Many other screens are just a bit slow. Users are unhappy. And the batchs are sometimes running all night, which is an issue for backups and for distant territories in other time zones.
+The issue is that some screens are very, very slow in production and also while testing: 30 seconds of response time is not uncommon. Many other screens are just a bit slow. Users are unhappy. And the batchs are sometimes running all night, which is an issue for taking backups of data and also for distant territories in other time zones.
 
 ## Investigation
 
@@ -20,23 +22,33 @@ The application uses JavaMelody in dev, in test and in production. JavaMelody is
 
 So let’s open the monitoring page of the aggregated data for the 4 instances. Here are the graphics at the top of the monitoring page for the day period:
 
+![day-graphics](resources/realcase/2/01-day-graphics.png)
+
 And the same for the week period:
+
+![week-graphics](resources/realcase/2/02-week-graphics.png)
 
 ### Used memory
 The used memory is the aggregated memory used by the JVM heaps. It is the sum of the used memory of each instance.
 
 ### % CPU
-The % CPU between 0 and 100 is the aggregated percentage of all cores of all instances. The mean of % CPU is 513 m and the maximum is 13108 m for the week period. In the graphics, the units of the values are "m" for milli (1 / 1000), "k" for kilo/thousands, "M" for mega/millions, "G" for giga/billions and "u" for micro (1 / 1000000). So the mean of % CPU is 0.5 % and the maximum is 13 %.
+The % CPU between 0 and 100 is the aggregated percentage of all cores of all instances. In the % CPU graphic, the mean is 513 m and the maximum is 13108 m for the week period. In all graphics, the units of the values are "m" for milli (1 / 1000), "k" for kilo/thousands, "M" for mega/millions, "G" for giga/billions and "u" for micro (1 / 1000000). So the mean of % CPU is 0.5 % and the maximum is 13 %.
 
 We can already conclude that the 8 CPU cores for each of the 4 Tomcat instances are underused at all times. And we could reduce the number of CPU cores to half.
 
 ### Http sessions
 
-In a zoom of http sessions, we see that the application is used only by this French public administration with only a few users before 7:00 and after 20:00. And most users are leaving for lunch at 12 with each others.
+![day-http-sessions](resources/realcase/2/03-day-http-sessions.png)
+
+In a zoom of http sessions, we see that the application is used only by this French public administration with fixed hours and with only a few users before 7:00 and after 20:00. And most users are leaving for lunch at 12 with each others.
+
+![week-http-sessions](resources/realcase/2/04-week-http-sessions.png)
 
 There are a maximum of about 850 connected users simultaneously at 11:00 and 15:30.
 
 ### Active threads
+
+![active-threads](resources/realcase/2/05-active-threads.png)
 
 The active threads are the number of current HTTP requests, which are started but not yet completed.
 The mean number of active threads here is 0.3 and the maximum is 17. Given that there is no activity at night, we could also say that the mean number of active threads is in fact 0.6 from 8:00 to 20:00. Compared to the [case of the website](RealCase1), we have 10 times less active threads in the application than in the website, but the mean http time is 3 times higher with often more work to do in the application than just displaying content like in the website.
@@ -47,6 +59,8 @@ If there is a way to handle high load, it is not to have many CPU cores to handl
 
 ### Used jdbc connections
 
+![used-jdbc-connections](resources/realcase/2/06-used-jdbc-connections.png)
+
 The used jdbc connections are the connections opened (taken from the pool of connections in general) and not yet closed (returned to the pool). When used, a jdbc connection is ready to execute SQL requests.
 
 The used jdbc connections can’t be higher than the maximum value configured in the pool of connections (in the DataSource configuration in general, which is often displayed in the System informations of the monitoring page). 
@@ -55,11 +69,15 @@ Most applications use no more than 1 jdbc connection per active thread, in order
 
 ### Active jdbc connections
 
+![active-jdbc-connections](resources/realcase/2/07-active-jdbc-connections.png)
+
 The active jdbc connections are the connections opened and now executing a SQL request (that is the execution itself, without the fetching of the data from a select).
 
 By definition, the number of active jdbc connections is less than the number of used jdbc connections at all times.
 
 ### Statistics http - 1 week – summary
+
+![http-statistics-summary](resources/realcase/2/08-http-statistics-summary.png)
 
 The statistics of http requests display first a summary of all requests (global), of requests beyond the threshold of alert level 1 (warning), and of requests beyond the threshold of alert level 2 (severe). By default, the warning threshold is 1 x standard deviation and the severe threshold is 2 x standard deviation. The standard deviation of all requests is displayed on the http global row: 2454 ms. So, time of requests is displayed in orange between 2.45 s and 4.9 s and it is displayed in red beyond 4.9 s. 
 
@@ -68,6 +86,8 @@ And if we look at the “Hits” column, 3164+2342 among 1010015 http hits were 
 The summary of statistics also shows that the mean response of http requests is 185 ms for the last 7 days starting at midnight. And there was a mean of 59 sql hits per http hit and that there was a mean of 106 ms in sql requests per http hit (so 106/185 = 57 % of http time is in execution of sql requests). 59 sql hits per http hit is quite a lot, we will see why.
 
 ### Statistics http - 1 week - details
+
+![http-statistics-details](resources/realcase/2/09-http-statistics-details.png)
 
 Let’s look at the details of the statistics of the http requests to see which one are “slow” and used often enough to bother. (The requests names were hidden in the screenshot.)
 
@@ -125,6 +145,8 @@ So, without trying to rewrite the sql request, we have just simplified some cond
 
 When opening the details of the longest http request by cumulative time, we see long a sql request. (The request details were hidden in the screenshot).
 
+![useless-union](resources/realcase/2/10-useless-union.png)
+
 The “Hits by parent request” columns shows that it is called only once per call of the http request. But if we compare the mean time of the sql request (9.2 s) compared to the mean time of the http request (13.3 s), we that this sql request is a large contributor to the execution time of the http request. So an optimization of the sql request would have a large impact.
 
 The sql request was in fact written with unions between four selects. And after careful reading of the joins and conditions, it was found that one of the unions selects a subset of another union. That is useless to add an union on a subset of data already selected.
@@ -137,15 +159,15 @@ We replaced the hard-coded values with jdbc binded parameters in this sql reques
 
 ### Code refactoring
 
-We have already seen above that the second longest http request by cumulative time is only 168 ms, but it is called very often. When opening the details of this http request, there is also a sql request longer than the other. This sql request is only used as a condition to display or not a button. Other java conditions such as hiding based on the connected user’s profile were unfortunately coded after the call to the sql request.
+We have already seen above that the second longest http request by cumulative time is only 168 ms, but it is called very often. When opening the details of this http request, there is also a sql request longer than the others. This sql request is only used as a condition to display or not a button. Other java conditions such as hiding based on the connected user’s profile were unfortunately coded after the call to the sql request.
 
-Moving the java conditions before the call to the sql request was enough to not execute the sql request most of the time.
+Moving the java conditions before the condition based on the sql request was enough to not execute the sql request most of the time.
 
 ### Index for search
 
 A long and complex sql request attracted our attention because several percents ended in error as displayed by the “% of system error” column and its max time was exactly 300 s like a timeout to cancel the request.
 
-The errors of this request were an issue because it is used in an important search. The sql request was not optimal because its main condition was written with “some_code like upper(?||’%’)”, where “?” is a value binded to a parameter. Such a condition would not use the index on the some_code column as checked with the explain command.
+The timeout errors of this request were an issue because it is used in an important search. The sql request was not optimal because its main condition was written with “some_code like upper(?||’%’)”, where “?” is a value binded to a parameter. Such a condition would not use the index on the some_code column as checked with the explain command.
 
 We added another index for this search, using an operator class varchar_pattern_ops suitable for the like operator.
 
@@ -159,7 +181,7 @@ We reproduced the bug and fixed it.
 
 12 years ago several dashboards were created in the application with a quickly made data warehouse in the relational database. These dashboards were created for some national statistics and for the local management of tasks, while waiting for the definition and creation of Business Intelligence dashboards using dedicated database and tools. But for whatever reason, the Business Intelligence dashboards were never defined and created successfully.
 
-12 years later, we now have to maintain the still used but quickly made data warehouse in the relational database. But the iterative import of data for the dashboards is made by a Postgresql stored function. The execution of the stored function was taking between 30 and 60 minutes every night and it needed to be optimized. A difficulty was that JavaMelody monitors the calls to the stored function in the database, but JavaMelody cannot monitor the calls to the sql requests in the stored function. So, we installed the pg_stat_statements module in the test database to measure the statistics of the execution times of the sql requests. One day later, we understood that the longest sql request in the stored function was taking 30 % of the stored function time. And surprise, that long sql request was in fact for some not well-known dashboard which has almost no data since a change of the law seven years ago. In fact, the last event to potentially be displayed in this dashboard was two years ago and there will be possibly none in the future.
+12 years later, we now have to maintain the still used but quickly made data warehouse in the relational database. But the iterative import of data in the data warehouse for the dashboards is made by a Postgresql stored function. The execution of the stored function was taking between 30 and 60 minutes every night and it needed to be optimized. A difficulty was that JavaMelody monitors the calls to the stored function in the database, but JavaMelody cannot monitor the calls to the sql requests in the stored function. So, we installed the [pg_stat_statements module](https://www.postgresql.org/docs/11/pgstatstatements.html) in the test database to measure the statistics of the execution times of the sql requests. One day later, we understood that the longest sql request in the stored function was taking 30 % of the stored function time. And surprise, that long sql request was in fact for some not well-known dashboard which has almost no data since a change of the law seven years ago. In fact, the last event to potentially be displayed in this dashboard was two years ago, for a recourse in a file seven years old governed by the law of that time, and there will be possibly no more events like this in the future.
 
 Thanks to the monitoring with pg_stat_statements, we removed the useless management dashboard and the long sql request which was importing data for this dashboard. The duration of the daily import of data for the management dashboards was reduced by 30 %.
 
