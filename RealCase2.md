@@ -157,9 +157,9 @@ We replaced the hard-coded values with jdbc binded parameters in this sql reques
 
 ### Code refactoring
 
-We have already seen above that the second longest http request by cumulative time is only 168 ms, but it is called very often. When opening the details of this http request, there is also a sql request longer than the other. This sql request is only used as a condition to display or not a button. Other java conditions such as hiding based on the connected user’s profile were unfortunately coded after the call to the sql request.
+We have already seen above that the second longest http request by cumulative time is only 168 ms, but it is called very often. When opening the details of this http request, there is also a sql request longer than the others. This sql request is only used as a condition to display or not a button. Other java conditions such as hiding based on the connected user’s profile were unfortunately coded after the call to the sql request.
 
-Moving the java conditions before the call to the sql request was enough to not execute the sql request most of the time.
+Moving the java conditions before the condition based on the sql request was enough to not execute the sql request most of the time.
 
 ### Index for search
 
