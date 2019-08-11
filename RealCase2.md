@@ -20,7 +20,11 @@ The application uses JavaMelody in dev, in test and in production. JavaMelody is
 
 So let’s open the monitoring page of the aggregated data for the 4 instances. Here are the graphics at the top of the monitoring page for the day period:
 
+![day-graphics](resources/realcase/2/01-day-graphics.png)
+
 And the same for the week period:
+
+![week-graphics](resources/realcase/2/02-week-graphics.png)
 
 ### Used memory
 The used memory is the aggregated memory used by the JVM heaps. It is the sum of the used memory of each instance.
@@ -32,11 +36,17 @@ We can already conclude that the 8 CPU cores for each of the 4 Tomcat instances 
 
 ### Http sessions
 
+![day-http-sessions](resources/realcase/2/03-day-http-sessions.png)
+
 In a zoom of http sessions, we see that the application is used only by this French public administration with only a few users before 7:00 and after 20:00. And most users are leaving for lunch at 12 with each others.
+
+![week-http-sessions](resources/realcase/2/04-week-http-sessions.png)
 
 There are a maximum of about 850 connected users simultaneously at 11:00 and 15:30.
 
 ### Active threads
+
+![active-threads](resources/realcase/2/05-active-threads.png)
 
 The active threads are the number of current HTTP requests, which are started but not yet completed.
 The mean number of active threads here is 0.3 and the maximum is 17. Given that there is no activity at night, we could also say that the mean number of active threads is in fact 0.6 from 8:00 to 20:00. Compared to the [case of the website](RealCase1), we have 10 times less active threads in the application than in the website, but the mean http time is 3 times higher with often more work to do in the application than just displaying content like in the website.
@@ -47,6 +57,8 @@ If there is a way to handle high load, it is not to have many CPU cores to handl
 
 ### Used jdbc connections
 
+![used-jdbc-connections](resources/realcase/2/06-used-jdbc-connections.png)
+
 The used jdbc connections are the connections opened (taken from the pool of connections in general) and not yet closed (returned to the pool). When used, a jdbc connection is ready to execute SQL requests.
 
 The used jdbc connections can’t be higher than the maximum value configured in the pool of connections (in the DataSource configuration in general, which is often displayed in the System informations of the monitoring page). 
@@ -55,11 +67,15 @@ Most applications use no more than 1 jdbc connection per active thread, in order
 
 ### Active jdbc connections
 
+![active-jdbc-connections](resources/realcase/2/07-active-jdbc-connections.png)
+
 The active jdbc connections are the connections opened and now executing a SQL request (that is the execution itself, without the fetching of the data from a select).
 
 By definition, the number of active jdbc connections is less than the number of used jdbc connections at all times.
 
 ### Statistics http - 1 week – summary
+
+![http-statistics-summary](resources/realcase/2/08-http-statistics-summary.png)
 
 The statistics of http requests display first a summary of all requests (global), of requests beyond the threshold of alert level 1 (warning), and of requests beyond the threshold of alert level 2 (severe). By default, the warning threshold is 1 x standard deviation and the severe threshold is 2 x standard deviation. The standard deviation of all requests is displayed on the http global row: 2454 ms. So, time of requests is displayed in orange between 2.45 s and 4.9 s and it is displayed in red beyond 4.9 s. 
 
@@ -68,6 +84,8 @@ And if we look at the “Hits” column, 3164+2342 among 1010015 http hits were 
 The summary of statistics also shows that the mean response of http requests is 185 ms for the last 7 days starting at midnight. And there was a mean of 59 sql hits per http hit and that there was a mean of 106 ms in sql requests per http hit (so 106/185 = 57 % of http time is in execution of sql requests). 59 sql hits per http hit is quite a lot, we will see why.
 
 ### Statistics http - 1 week - details
+
+![http-statistics-details](resources/realcase/2/09-http-statistics-details.png)
 
 Let’s look at the details of the statistics of the http requests to see which one are “slow” and used often enough to bother. (The requests names were hidden in the screenshot.)
 
@@ -124,6 +142,8 @@ So, without trying to rewrite the sql request, we have just simplified some cond
 ### Useless union
 
 When opening the details of the longest http request by cumulative time, we see long a sql request. (The request details were hidden in the screenshot).
+
+![useless-union](resources/realcase/2/10-useless-union.png)
 
 The “Hits by parent request” columns shows that it is called only once per call of the http request. But if we compare the mean time of the sql request (9.2 s) compared to the mean time of the http request (13.3 s), we that this sql request is a large contributor to the execution time of the http request. So an optimization of the sql request would have a large impact.
 
