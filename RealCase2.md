@@ -89,7 +89,7 @@ The summary of statistics also shows that the mean response of http requests is 
 
 ![http-statistics-details](resources/realcase/2/09-http-statistics-details.png)
 
-Let’s look at the details of the statistics of the http requests to see which one are “slow” and used often enough to bother. (The requests names were hidden in the screenshot.)
+Let’s look at the details of the statistics of the http requests to see which ones are “slow” and used often enough to bother. (The requests names were hidden in the screenshot.)
 
 By default, the requests are sorted by cumulative time descendant (that is by hits x mean time descendant). So, “fast” http requests may be before “slow” http requests, when they are called often and have more impact on the users. For example, the second http request in the list is fast with a mean time of 168 ms, but it is the second one having the most impact on the users because it is called very often and it is still worth to optimize it to reduce the waiting time for the users. We can reorder the request by clicking on headers, for example by max time or by mean hits sql, depending on what kind of issues we want to look at.
 
