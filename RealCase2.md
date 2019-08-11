@@ -40,7 +40,7 @@ We can already conclude that the 8 CPU cores for each of the 4 Tomcat instances 
 
 ![day-http-sessions](resources/realcase/2/03-day-http-sessions.png)
 
-In a zoom of http sessions, we see that the application is used only by this French public administration with only a few users before 7:00 and after 20:00. And most users are leaving for lunch at 12 with each others.
+In a zoom of http sessions, we see that the application is used only by this French public administration with fixed hours and with only a few users before 7:00 and after 20:00. And most users are leaving for lunch at 12 with each others.
 
 ![week-http-sessions](resources/realcase/2/04-week-http-sessions.png)
 
