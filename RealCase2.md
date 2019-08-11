@@ -32,7 +32,7 @@ And the same for the week period:
 The used memory is the aggregated memory used by the JVM heaps. It is the sum of the used memory of each instance.
 
 ### % CPU
-The % CPU between 0 and 100 is the aggregated percentage of all cores of all instances. The mean of % CPU is 513 m and the maximum is 13108 m for the week period. In the graphics, the units of the values are "m" for milli (1 / 1000), "k" for kilo/thousands, "M" for mega/millions, "G" for giga/billions and "u" for micro (1 / 1000000). So the mean of % CPU is 0.5 % and the maximum is 13 %.
+The % CPU between 0 and 100 is the aggregated percentage of all cores of all instances. In the % CPU graphic, the mean is 513 m and the maximum is 13108 m for the week period. In all graphics, the units of the values are "m" for milli (1 / 1000), "k" for kilo/thousands, "M" for mega/millions, "G" for giga/billions and "u" for micro (1 / 1000000). So the mean of % CPU is 0.5 % and the maximum is 13 %.
 
 We can already conclude that the 8 CPU cores for each of the 4 Tomcat instances are underused at all times. And we could reduce the number of CPU cores to half.
 
