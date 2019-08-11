@@ -44,7 +44,7 @@ In a zoom of http sessions, we see that the application is used only by this Fre
 
 ![week-http-sessions](resources/realcase/2/04-week-http-sessions.png)
 
-There are a maximum of about 850 connected users simultaneously at 11:00 and 15:30.
+There are a maximum of about 850 connected users simultaneously at 11:00 and 15:30 almost every day.
 
 ### Active threads
 
