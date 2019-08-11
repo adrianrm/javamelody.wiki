@@ -169,7 +169,7 @@ A long and complex sql request attracted our attention because several percents 
 
 The timeout errors of this request were an issue because it is used in an important search. The sql request was not optimal because its main condition was written with “some_code like upper(?||’%’)”, where “?” is a value binded to a parameter. Such a condition would not use the index on the some_code column, as we have checked with the [Postgresql explain command](https://www.postgresql.org/docs/11/sql-explain.html).
 
-We added another index for this search, using an operator class varchar_pattern_ops suitable for the like operator.
+We added another index for this search, using an [operator class varchar_pattern_ops](https://www.postgresql.org/docs/11/indexes-opclass.html) suitable for the like operator.
 
 ### Other errors in sql
 
