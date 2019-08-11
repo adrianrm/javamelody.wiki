@@ -165,7 +165,7 @@ Moving the java conditions before the condition based on the sql request was eno
 
 A long and complex sql request attracted our attention because several percents ended in error as displayed by the “% of system error” column and its max time was exactly 300 s like a timeout to cancel the request.
 
-The errors of this request were an issue because it is used in an important search. The sql request was not optimal because its main condition was written with “some_code like upper(?||’%’)”, where “?” is a value binded to a parameter. Such a condition would not use the index on the some_code column as checked with the explain command.
+The timeout errors of this request were an issue because it is used in an important search. The sql request was not optimal because its main condition was written with “some_code like upper(?||’%’)”, where “?” is a value binded to a parameter. Such a condition would not use the index on the some_code column as checked with the explain command.
 
 We added another index for this search, using an operator class varchar_pattern_ops suitable for the like operator.
 
