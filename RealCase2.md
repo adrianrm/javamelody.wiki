@@ -113,7 +113,7 @@ We put the specific request in the second level cache without a second thought.
 
 ### N+1 anti-pattern
 
-The monitoring page also displays statistics for Quartz scheduler jobs like for http requests.
+The monitoring page also displays statistics for Quartz scheduler jobs like for http requests. In this application, they are batchs which are mainly call at night.
 
 In one complex transaction inside a Quartz job running for about 30 minutes, there were a lot of sql requests in loops.
 
