@@ -2,6 +2,8 @@
 
 Here is a real case of monitoring and improving the performance of a Java web site using JavaMelody.
 
+You can also read the [second JavaMelody real case](RealCase2).
+
 ## The context
 
 A web site is available on the Internet and used by hundreds of people every day. Like most web site visits are very short: often 2 or 3 pages and sometimes a bit more.
