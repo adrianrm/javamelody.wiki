@@ -11,6 +11,7 @@
 ***
 * [JavaMelody users' group](http://groups.google.com/group/javamelody)
 * [Real case 1](RealCase1)
+* [Real case 2](RealCase2)
 * [Advanced user's guide](UserGuideAdvanced)
 * [External API](ExternalAPI)
 * [JavaMelody on the Internet](JavaMelodyOnTheInternet)
