@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+ * fix [#851](../issues/851): When using spring-boot and when having @Service and @MonitoredWithSpring, @Async or @Scheduled on the same classes, hits are counted several times.
  * fix [#848](../issues/848): When using spring-boot-devtools, NPE after hot restart.
 
 ### 1.79.0 ###
