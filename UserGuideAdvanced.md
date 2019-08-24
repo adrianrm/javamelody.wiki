@@ -856,6 +856,7 @@ The JSP tags provided allows to export metrics from:
 * MBeans like in JMX
 * Custom java code
 * Some HTTP or other request in the statistics (counter metrics of hits count, errors count, durations sum for the specific request)
+* Standards metrics like from `.../monitoring?format=prometheus`
 
 For example, the following JSP exports a counter of the cpu time of the JVM from MBeans, a gauge of the used memory in the JVM from custom java code calling the Runtime class. It also exports the standard metrics, that is the same metrics than from `.../monitoring?format=prometheus`.
 
@@ -868,10 +869,10 @@ For example, the following JSP exports a counter of the cpu time of the JVM from
 	<%= Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory() %>
 </prometheus:custom>
 <prometheus:request requestId="http9b051a0212745888c373b46ee5f27d9d6d905d45" />
-<prometheus:standard/>
+<prometheus:standard includeLastValue="false"/>
 ```
 
-The JSP needs to start by the `taglib` line to have tags available and it needs to have the two `page` line in order to export correct syntax. The `request` needs the requestId like `http9b051a0212745888c373b46ee5f27d9d6d905d45` of the http, sql or other request, which can be find in the url of the detail page of the request.
+The JSP needs to start by the `taglib` line to have tags available and it needs to have the two `page` line in order to export correct syntax. The `request` needs the requestId like `http9b051a0212745888c373b46ee5f27d9d6d905d45` of the http, sql or other request, which can be find in the url of the detail page of the request. The mbean, custom and request JSP tags accept an optional `metricHelp` attribute to give a description of the concerned metric to Prometheus.
 
 You can add your `prometheus-metrics.jsp` file of the JSP at the root of the war of the webapp (in src/main/webapp/ in Maven) and access the prometheus-metrics.jsp directly in your browser or in Prometheus with a [scrape config](#example-scrape_config). Or if you want to have the same authentication for the prometheus-metrics.jsp than for the monitoring url, put the prometheus-metrics.jsp file in the WEB-INF directory of the webapp and declare it as a [custom report](#custom-reports). Then you will be able to access your jsp in your browser or in Prometheus with a url like `monitoring?report=Prometheus+metrics`.
 
