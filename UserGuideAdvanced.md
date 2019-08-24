@@ -850,8 +850,8 @@ The other collector integrations export the "lastValue" (the values that make up
 
 ## JSP tags for Prometheus ##
 
-_Since 1.80_, If you want other metrics for Prometheus, you can add a JSP (Java Server Page) in your webapp for that.
-And in your JSP, you can use JSP tags provided by JavaMelody to make it easier.
+_Since 1.80_, If you want other metrics for Prometheus than the standard ones as said above, you can write and add a JSP (Java Server Page) in your webapp for that.
+And in your JSP, you can use JSP tags provided by JavaMelody to make writing it easier.
 The JSP tags provided allows to export metrics from:
 * MBeans like in JMX
 * Custom java code
