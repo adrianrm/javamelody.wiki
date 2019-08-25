@@ -873,7 +873,7 @@ For example, the following JSP exports a counter of the cpu time of the JVM from
 <prometheus:standard includeLastValue="false"/>
 ```
 
-The JSP needs to start by the `taglib` line to have tags available and it needs to have the two `page` line in order to export correct syntax.
+The JSP needs to start by the `taglib` line to have tags available and it needs to have the two `page` lines in order to export correct syntax.
 
 The `mbean` tag needs a jmxValue, which is the same than in the '-' link at the left of the attributes in the JavaMelody MBeans page. (The jmxValue is a MBean objectname like `java.lang:type=OperatingSystem` and an attribute name like `ProcessCpuTime`). The `request` tag needs the requestId like `http9b051a0212745888c373b46ee5f27d9d6d905d45` of the http, sql or other request, which can be find in the url of the monitoring detail page of the request. The mbean, custom and request tags also accept an optional `metricHelp` attribute to give a description of the concerned metric to Prometheus.
 
