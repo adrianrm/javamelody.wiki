@@ -856,9 +856,9 @@ The JSP tags provided allows to export metrics from:
 * MBeans like in JMX
 * Custom java code
 * Some HTTP or other request in the statistics (counter metrics of hits count, errors count, durations sum for the specific request)
-* Standards metrics like from `.../monitoring?format=prometheus`
+* Standard JavaMelody metrics
 
-For example, the following JSP exports a counter of the cpu time of the JVM from MBeans, a gauge of the used memory in the JVM from custom java code calling the Runtime class. It also exports the standard metrics, that is the same metrics than from `.../monitoring?format=prometheus`.
+For example, the following JSP exports a counter of the cpu time of the JVM from MBeans, a gauge of the used memory in the JVM from custom java code calling the Runtime class, counter metrics of the statistics for the "/ GET" http request. It also exports the standard JavaMelody metrics, that is the same metrics than from `.../monitoring?format=prometheus`.
 
 ```jsp
 <%@ taglib uri="javamelody-prometheus" prefix="prometheus" %>
