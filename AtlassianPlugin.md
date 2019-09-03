@@ -5,11 +5,18 @@
 For Bitbucket, see the [next chapter](#Bitbucket). For information on the data center use case with several nodes, see the [Atlassian Data Center](#atlassian-data-center) chapter.
 
 If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file:
-* in the `JIRA x.x.x/atlassian-jira/WEB-INF/lib` directory for JIRA,
-* in `Bamboo/atlassian-bamboo/WEB-INF/lib` for Bamboo (or in `Bamboo/webapp/WEB-INF/lib` for older Bamboo)
-* or upload the file with the "Plugin manager" in the "Administration" menu for Confluence.
+* in the `atlassian-jira-software-x.x.x/atlassian-jira/WEB-INF/lib` directory for JIRA,
+* in `atlassian-bamboo-x.x.x/atlassian-bamboo/WEB-INF/lib` for Bamboo (or in `Bamboo/webapp/WEB-INF/lib` for older Bamboo)
+* or upload the file with the "Manage apps" or "Plugin manager" in the "Administration" menu for Confluence.
 
 Restart the server.
+
+To uninstall before an upgrade, stop the server and remove the **jira-confluence-javamelody.jar** file from:
+* the `atlassian-jira-software-x.x.x/atlassian-jira/WEB-INF/lib` directory for JIRA,
+* `atlassian-bamboo-x.x.x/atlassian-bamboo/WEB-INF/lib` for Bamboo (or in `Bamboo/webapp/WEB-INF/lib` for older Bamboo)
+* or click the "Uninstall" button next to "Disable" in the "Manage apps" or "Plugin manager" in the "Administration" menu for Confluence. (If the "Uninstall" button is not available, remove the **jira-confluence-javamelody.jar** file from `atlassian-confluence-x.x.x\confluence\WEB-INF\lib`)
+
+Then install as above.
 
 Then you can open the report from the address `http://<host>:<port>/monitoring` (the "Monitoring" link is also available in the "Administration" menu or "Manage add-ons" page).
 That's it in general.
