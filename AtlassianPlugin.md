@@ -16,7 +16,7 @@ To uninstall before an upgrade, stop the server and remove the **jira-confluence
 * `atlassian-bamboo-x.x.x/atlassian-bamboo/WEB-INF/lib` for Bamboo (or in `Bamboo/webapp/WEB-INF/lib` for older Bamboo)
 * or click the "Uninstall" button next to "Disable" in the "Manage apps" or "Plugin manager" in the "Administration" menu for Confluence. (If the "Uninstall" button is not available, remove the jira-confluence-javamelody.jar file from `atlassian-confluence-x.x.x\confluence\WEB-INF\lib`)
 
-Then you can open the report from the address `http://<host>:<port>/monitoring` (the "Monitoring" link is also available in the "Administration" menu or "Manage add-ons" page).
+After the install, you can open the report from the address `http://<host>:<port>/monitoring` (the "Monitoring" link is also available in the "Administration" menu or "Manage add-ons" page).
 That's it in general.
 
 Note: The jdbc connections and the SQL requests are monitored in JIRA, Confluence and Bamboo if a jdbc datasource from jndi is used, instead of the default direct jdbc connection.
