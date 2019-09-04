@@ -197,7 +197,9 @@ We have added an index on the code number in the buffer table to reduce signific
 
 ### Purge
 
-The database contains data for the last 14 years now and the client has never wanted in 14 years to delete data, in case of litigations. At last, the client has decided to purge some of the very old data when litigations were not possible anymore. It is long to remove rows among millions and keep it consistent, but bits by bits it was deleted using jdbc prepared statements in batch mode.
+The database contains data for the last 14 years now and the client has never wanted in 14 years to delete data, in case of litigations. At last, the client has decided to purge some of the very old data when litigations were not possible anymore. It is long to remove rows among millions and keep it consistent, but bits by bits it will be deleted using jdbc prepared statements in batch mode.
+
+With less rows in the main tables, the purge is expected to reduce the execution times of some SQL requests.
 
 ## Conclusion
 
