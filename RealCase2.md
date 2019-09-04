@@ -195,6 +195,10 @@ When opening the details of the job, we see that each job execution calls thousa
 
 We have added an index on the code number in the buffer table to reduce significantly the execution time of the job.
 
+### Purge
+
+The database contains data for the last 14 years now and the client has never wanted in 14 years to delete data, in case of litigations. At last, the client has decided to purge some of the very old data when litigations were not possible anymore. It is long to remove rows among millions and keep it consistent, but bits by bits it was deleted using jdbc prepared statements in batch mode.
+
 ## Conclusion
 
 Optimizations were found for all the issues explained. And some optimizations are already put in production. So we can compare the metrics and the statistics in production between before and after the first optimizations:
