@@ -37,6 +37,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Sending metrics to Datadog](#sending-metrics-to-datadog)
   * [Sending metrics to StatsD](#sending-metrics-to-statsd)
   * [Exposing metrics to Prometheus](#exposing-metrics-to-prometheus)
+  * [JSP tags for Prometheus](#jsp-tags-for-prometheus)
   * [Exposing data as JMX MBeans](#exposing-data-as-jmx-mbeans)
   * [Upload heap dumps to AWS S3](#upload-heap-dumps-to-aws-s3)
   * [Clearing all statistics and all graphs](#clearing-all-statistics-and-all-graphs)
@@ -789,6 +790,12 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 
 To enable sending the metrics, add a parameter `datadog-api-key` with your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
 
+## Sending metrics to StatsD ##
+
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.70_, you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter). The names of metrics are like `javamelody.appContext.hostName.metricName`, so you will be able to filter metrics, for example for one application deployed to several hosts.
+
+To enable sending the metrics, add a parameter `statsd-address` with hostname:port of the StatsD daemon, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.statsd-address=11.22.33.44:8125`.
+
 ## Exposing metrics to Prometheus ##
 
 As an extra, _since 1.70_, you can export metrics in a format that can be scraped by [Prometheus](https://prometheus.io/). Prometheus differs from the other collector integrations in that Prometheus is designed to scrape an available URL rather than receive metrics. The metrics that are exposed by this report are real-time values of the JavaMelody counters, allowing the metrics resolution to be controlled by the Prometheus `scrape_interval` settings. The metrics then can be visualized via the Prometheus web interface or in [Grafana](http://grafana.org/) dashboards.
@@ -841,11 +848,36 @@ The other collector integrations export the "lastValue" (the values that make up
 
 ~~To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.~~
 
-## Sending metrics to StatsD ##
+## JSP tags for Prometheus ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.70_, you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter). The names of metrics are like `javamelody.appContext.hostName.metricName`, so you will be able to filter metrics, for example for one application deployed to several hosts.
+_Since 1.80_, If you want other metrics for Prometheus than the standard ones as said above, you can write and add a JSP (Java Server Page) in your webapp for that.
+And in your JSP, you can use JSP tags provided by JavaMelody to make writing it easier.
+The JSP tags provided allow to export metrics from:
+* MBeans like in JMX
+* Custom java code
+* Some HTTP or other request in the statistics (counter metrics of hits count, errors count, durations sum for the specific request)
+* Standard JavaMelody metrics
 
-To enable sending the metrics, add a parameter `statsd-address` with hostname:port of the StatsD daemon, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.statsd-address=11.22.33.44:8125`.
+For example, the following JSP exports a counter of the cpu time of the JVM from MBeans, a gauge of the used memory in the JVM from custom java code calling the Runtime class, counter metrics of the statistics for the "/ GET" http request. It also exports the standard JavaMelody metrics, that is the same metrics than from `.../monitoring?format=prometheus`.
+
+```jsp
+<%@ taglib uri="javamelody-prometheus" prefix="prometheus" %>
+<%@ page contentType="text/plain; version=0.0.4;charset=UTF-8" %>
+<%@ page trimDirectiveWhitespaces="true" %>
+<prometheus:mbean jmxValue="java.lang:type=OperatingSystem.ProcessCpuTime" 
+   metricName="process_cpu_nanos_total" metricType="counter" />
+<prometheus:custom metricName="memory_used_bytes" metricType="gauge">
+	<%= Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory() %>
+</prometheus:custom>
+<prometheus:request requestId="http9b051a0212745888c373b46ee5f27d9d6d905d45" />
+<prometheus:standard includeLastValue="false"/>
+```
+
+The JSP needs to start by the `taglib` line to have tags available and it needs to have the two `page` lines in order to export correct syntax.
+
+The `mbean` tag needs a jmxValue, which is the same than in the '-' link at the left of the attributes in the JavaMelody MBeans page. (The jmxValue is a MBean objectname like `java.lang:type=OperatingSystem` and an attribute name like `ProcessCpuTime`). The `request` tag needs the requestId like `http9b051a0212745888c373b46ee5f27d9d6d905d45` of the http, sql or other request, which can be find in the url of the monitoring detail page of the request. The mbean, custom and request tags also accept an optional `metricHelp` attribute to give a description of the concerned metric to Prometheus.
+
+You can add your `prometheus-metrics.jsp` file of the JSP at the root of the war of the webapp (in src/main/webapp/ in Maven) and access the prometheus-metrics.jsp directly in your browser or in Prometheus with a [scrape config](#example-scrape_config). Or if you want to have the same authentication for the prometheus-metrics.jsp than for the monitoring url, put the prometheus-metrics.jsp file in the WEB-INF directory of the webapp and declare it as a [custom report](#custom-reports). Then you will be able to access your jsp in your browser or in Prometheus with a url like `monitoring?report=Prometheus+metrics`.
 
 ## Exposing data as JMX MBeans ##
 
