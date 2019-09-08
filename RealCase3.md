@@ -36,7 +36,7 @@ In the statistics of the sql requests of the application, the sql request having
 
 After checking the sql statistics, many other entities and specific sql requests are for reference data or master data.
 
-Those entities, their relations to collections and those specific queries have been put in second level cache. When using Hibernate, like in these applications, this can be done by an annotation on the entities classes, and also on OneToMany and ManyToMany relations in the entities, and with setCacheable(true) for queries.
+Those entities, their relations to collections and those specific queries have now been put in second level cache. When using Hibernate, like in these applications, this can be done by an annotation on the entities classes, and also on OneToMany and ManyToMany relations in the entities, and with setCacheable(true) for queries.
 
 ### Configuration of the time to live
 
