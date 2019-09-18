@@ -47,3 +47,8 @@ JavaMelody users' group is at http://groups.google.com/group/javamelody (email: 
 There are a [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) and a [JIRA/Confluence/Bamboo/Bitbucket plugin](https://marketplace.atlassian.com/plugins/net.bull.javamelody) and [other plugins](UserGuide#javamelody-plugins).
 
 [Roots conference slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) by David Karlsen
+
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.bull.javamelody/javamelody-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/net.bull.javamelody/javamelody-core)
+[![Percentage of issues still open](http://isitmaintained.com/badge/open/javamelody/javamelody.svg)](http://isitmaintained.com/project/javamelody/javamelody "Percentage of issues still open")
+![GitHub stars](https://img.shields.io/github/stars/javamelody/javamelody?style=social)
+![Twitter Follow](https://img.shields.io/twitter/follow/java_melody?label=Follow&style=social)
