@@ -45,13 +45,14 @@ For features needing JavaMelody parameters, here is a summary.
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-excluded-packages | Packages to exclude from sampling | see doc | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-included-packages | White list of package to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
+| update-check-disabled | Disables the updated javamelody version check | false | [doc](UserGuideAdvanced#update-check) |
 | custom-reports | Add links to custom reports in the floating menu | | [doc](UserGuideAdvanced#custom-reports) |
-| jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
 | graphite-address | _Since 1.68_, publish metrics to [Graphite](https://graphiteapp.org/) | | [doc](UserGuideAdvanced#sending-metrics-to-graphite) |
 | cloudwatch-namespace | _Since 1.68_, publish metrics to [AWS CloudWatch](https://aws.amazon.com/cloudwatch/) | | [doc](UserGuideAdvanced#sending-metrics-to-aws-cloudwatch) |
 | influxdb-url | _Since 1.69_, publish metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/) | | [doc](UserGuideAdvanced#sending-metrics-to-influxdb) |
 | datadog-api-key | _Since 1.69_, publish metrics to [Datadog](https://www.datadoghq.com/) | | [doc](UserGuideAdvanced#sending-metrics-to-datadog) |
 | statsd-address | _Since 1.70_, publish metrics to [StatsD](https://github.com/etsy/statsd) | | [doc](UserGuideAdvanced#sending-metrics-to-statsd) |
+| jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
 | heap-dump-s3-bucketname | _Since 1.77_, send heap dumps to [AWS S3](https://aws.amazon.com/s3/) | | [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) |
 | plugin-authentication-disabled | In Jenkins, Liferay, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |
 | transport-format | In the collect server, `xml` value to have xml transport between app and collect server using xstream instead of java serialization | serialized | [doc](UserGuideAdvanced#2-deployment-of-the-webapp-of-monitoring) |
@@ -64,7 +65,6 @@ For features needing JavaMelody parameters, here is a summary.
 | obsolete-graphs-days | Retention of obsolete graph files (rrd) in days | 90 | 
 | obsolete-stats-days | Retention of stats files (ser.gz) in days | 365 |
 | csrf-protection-enabled | Enables protection against [CSRF](https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)) on actions such as run GC, invalidate sessions, kill thread by id ... <font size=-5>(Not enabled by default since an attacker would need to know about javamelody in an application and about its URLs and would need to force an administrator to access the monitoring and even in this case, the attacker certainly can't make the application unvailable and can't steal data or anything.)</font> | false |
-| update-check-disabled | Disables the updated javamelody version check | false |
 | rewrap-datasources | In Tomcat or Jetty, use rewrap strategy instead of rebind of datasources in JNDI for jdbc monitoring | false |
 | locale | Fix the locale of the reports for example to `en_US`, whatever the language in the browser | browser's language |
 | dns-lookups-disabled | Disables dns lookups using InetAddress.getLocalHost() to prevent long hangs on startup/shutdown in some particular environments | false |
