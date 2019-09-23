@@ -28,6 +28,7 @@ For standard documentation, see the [User's guide](UserGuide)
   * [Embedding JavaMelody in a standalone app](#embedding-javamelody-in-a-standalone-app)
   * [Spring-boot app](#spring-boot-app)
   * [Debugging logs](#debugging-logs)
+  * [Update check](#update-check)
   * [Custom reports](#custom-reports)
   * [Customizing styles, icons and other resources in the html reports](#customizing-styles-icons-and-other-resources-in-the-html-reports)
   * [Using a servlet to display the monitoring reports](#using-a-servlet-to-display-the-monitoring-reports)
@@ -660,6 +661,10 @@ Here is an example of debugging logs:
 11:11:00.792 [main] DEBUG net.bull.javamelody - mail reports scheduled for xxx
 11:11:00.792 [main] DEBUG net.bull.javamelody - JavaMelody filter init done
 ```
+
+## Update check ##
+
+New version updates are automatically checked. A message is displayed at the top of the report to notify when there is a new version available. And to better understand javamelody users, anonymous data such as javamelody version, java version and OS is sent to that server at the same time. You may disable the update check with the javamelody parameter `update-check-disabled` in web.xml, in context or in system properties like the other [javamelody parameters](UserGuide#6-optional-parameters). For example, `-Djavamelody.update-check-disabled=true`.
 
 ## Custom reports ##
 
