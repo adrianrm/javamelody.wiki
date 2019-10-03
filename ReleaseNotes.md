@@ -3,6 +3,7 @@
  * After the [JavaMelody real case 1](RealCase1), the [real case 2](RealCase2) is an the investigation of a Java application with some very slow screens, with detailed explanation on monitoring metrics, statistics and found issues. And the [real case 3](RealCase3) on the investigation of why dozen of users are working extra-hours and of other issues. [#JavaMelodyRealCase](https://twitter.com/search?q=%23JavaMelodyRealCase)
  * fix [#851](../issues/851): When using spring-boot and when having @Service and @MonitoredWithSpring, @Async or @Scheduled on the same classes, hits are counted several times.
  * fix [#848](../issues/848): When using spring-boot-devtools, NPE after hot restart.
+ * fix [#863](../issues/863): NullPointerException in JdbcWrapper if executeBatch without prepareStatement or addBatch
  * added JSP tags to export other metrics to Prometheus: from MBeans like in JMX, from custom java code, from some HTTP request or other in the statistics (see [documentation](UserGuideAdvanced#jsp-tags-for-prometheus), [6fbf3d8](../commit/6fbf3d8)).
  * added new Prometheus metrics in `.../monitoring?format=prometheus`: used non-heap memory, used buffered memory, used physical memory, used swap space, loaded classes count ([a704562](../commit/a704562)).
 
