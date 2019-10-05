@@ -6,6 +6,7 @@
  * fix [#863](../issues/863): NullPointerException in JdbcWrapper if executeBatch without prepareStatement or addBatch
  * added JSP tags to export other metrics to Prometheus: from MBeans like in JMX, from custom java code, from some HTTP request or other in the statistics (see [documentation](UserGuideAdvanced#jsp-tags-for-prometheus), [6fbf3d8](../commit/6fbf3d8)).
  * added new Prometheus metrics in `.../monitoring?format=prometheus`: used non-heap memory, used buffered memory, used physical memory, used swap space, loaded classes count ([a704562](../commit/a704562)).
+ * improved some German translations ([PR 868](../pull/868), thanks to _Marco W._)
 
 ### 1.79.0 ###
 
