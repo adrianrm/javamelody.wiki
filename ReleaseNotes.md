@@ -6,7 +6,7 @@
  * fix [#863](../issues/863): NullPointerException in JdbcWrapper if executeBatch without prepareStatement or addBatch
  * added JSP tags to export other metrics to Prometheus: from MBeans like in JMX, from custom java code, from some HTTP request or other in the statistics (see [documentation](UserGuideAdvanced#jsp-tags-for-prometheus), [6fbf3d8](../commit/6fbf3d8)).
  * added new Prometheus metrics in `.../monitoring?format=prometheus`: used non-heap memory, used buffered memory, used physical memory, used swap space, loaded classes count ([a704562](../commit/a704562)).
- * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), added a graph of the sum of waiting durations in seconds of the builds in the build queue ([efa4d03](https://github.com/jenkinsci/monitoring-plugin/commit/efa4d0317122ed629190d7206a32a462a0228b5f)).
+ * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), added a graph in /monitoring/nodes of the sum of waiting durations in seconds of the builds in the build queue ([efa4d03](https://github.com/jenkinsci/monitoring-plugin/commit/efa4d0317122ed629190d7206a32a462a0228b5f)).
  * improved some German translations ([PR 868](../pull/868), thanks to _Marco W._)
 
 ### 1.79.0 ###
