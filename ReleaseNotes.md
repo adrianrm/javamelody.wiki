@@ -4,6 +4,7 @@
  * fix [#851](../issues/851): When using spring-boot and when having @Service and @MonitoredWithSpring, @Async or @Scheduled on the same classes, hits are counted several times.
  * fix [#848](../issues/848): When using spring-boot-devtools, NPE after hot restart.
  * fix [#863](../issues/863): NullPointerException in JdbcWrapper if executeBatch without prepareStatement or addBatch
+ * added: monitor elasticsearch calls automatically, when using spring-boot-starter-data-elasticsearch or when ElasticsearchRestTemplate (or ElasticsearchTemplate) is in Spring's context ([1739587](../commit/1739587)).
  * added JSP tags to export other metrics to Prometheus: from MBeans like in JMX, from custom java code, from some HTTP request or other in the statistics (see [documentation](UserGuideAdvanced#jsp-tags-for-prometheus), [6fbf3d8](../commit/6fbf3d8)).
  * added new Prometheus metrics in `.../monitoring?format=prometheus`: used non-heap memory, used buffered memory, used physical memory, used swap space, loaded classes count ([a704562](../commit/a704562)).
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), added a graph in /monitoring/nodes of the sum of waiting durations in seconds of the builds in the build queue ([efa4d03](https://github.com/jenkinsci/monitoring-plugin/commit/efa4d0317122ed629190d7206a32a462a0228b5f)).
@@ -15,7 +16,7 @@
  * fix [#843](../issues/843): Tomcat info is not available anymore since Tomcat 8.5.35 and Tomcat 9.0.13.
  * fix [#847](../issues/847): When downloading more than 2GB, assertionError may occur.
  * fix: for a JSR107 jcache, the clear button and the link to cache keys are now unavailable, when the cache was created from a CacheManager initialized by an URI ([071032c](../commit/071032c)).
- * added: monitor mongodb collections automatically, when using spring-boot-data-mongodb or when MongoDbFactory is in Spring's context ([4c9d3af](../commit/4c9d3af)).
+ * added: monitor mongodb collections automatically, when using spring-boot-starter-data-mongodb or when MongoDbFactory is in Spring's context ([4c9d3af](../commit/4c9d3af)).
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix broken 'report' link in Available and Updated tabs of plugin manager ([JENKINS-58388](https://issues.jenkins-ci.org/browse/JENKINS-58388)).
 
 ### 1.78.0 ###
