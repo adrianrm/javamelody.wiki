@@ -72,7 +72,7 @@ We can also see short spikes at the same time in the Http hits per minute and in
 
 ![http hits per minute](resources/realcase/1/05-http-hits-per-minute.png)![sql hits per minute](resources/realcase/1/06-sql-hits-per-minute.png)
 
-We could ask what the cause of those regular spikes is. And we have found outside of javamelody (in the access logs on the Apache reverse proxy) that those spikes are caused by thousands of http hits in a short time, exactly like a DOS attack!!! But the URLs called and the single IP of the client has guided us to a robot of the hosting service scanning mainly PHP vulnerabilities every day. (The question why vulnerability scans behaves like DOS attacks and why they are consuming so much CPU and Sql hits in Liferay is a problem for another day, as long as it does not slow the web site for too long.)
+We could ask what the cause of those regular spikes is. And we have found outside of javamelody (in the access logs on the Apache reverse proxy) that those spikes are caused by thousands of http hits in a short time, exactly like a DOS attack!!! But the URLs called and the single IP of the client has guided us to a robot of the hosting service scanning mainly PHP vulnerabilities every day. (The question why vulnerability scans behave like DOS attacks and why they are consuming so much CPU and Sql hits in Liferay is a problem for another day, as long as it does not slow the web site for too long.)
 
 We can also see that % CPU remains high for days, but not every day. We will come back to that later and let’s see what else we can look at.
 
@@ -81,7 +81,7 @@ We can also see that % CPU remains high for days, but not every day. We will com
 ![http sessions](resources/realcase/1/07-http-sessions.png)
 
 That’s the http sessions of only one of the 2 server instances. The total number of http sessions would be about doubled. So we have:
-  * a maximum of about 650 http sessions at the same time, but this is a web site so visits are in fact only 1 minute long, while sessions inactivity timeout before destruction may be 30 minutes. So the maximum number of users really looking at the web site at the same time is far less than that.
+  * a maximum of about 650 http sessions at the same time (for 2 instances), but this is a web site so visits are in fact only 1 minute long, while sessions inactivity timeout before destruction may be 30 minutes. So the maximum number of users really looking at the web site at the same time is far less than that.
   * http sessions and visitors are 2/3 of the maximum on week-ends: this is a web site and not a business app which would be used only on working days.
   * http sessions are still 1/3 of the maximum during the night: this is a web site visited from many time zones.
 
