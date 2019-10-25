@@ -20,7 +20,7 @@ Some years ago, when the new web site went live the first time, it crashed a few
 
 To reproduce the same load, all the GET http requests from the access logs were copied and run against a test environment. And then I was called to help understand the issues, using the javamelody plugin for Liferay of course.
 
-To see what is going on just now, the best is to look at the stack-traces of the running threads (hint: the running threads are in state RUNNABLE or sometimes BLOCKED). So we open the list of the threads in a new page and refresh the page every 20 s, to see in the stack-traces if some threads are often running the same methods and which one. And while reproducing the crash, we have seen that the used memory increased up to the Xmx value with out of memory errors. So when the memory was high and before the crash, we looked at the heap histogram page of javamelody.
+To see what is going on just now, the best is to look at the stack-traces of the running threads. So we open the list of the threads in a new page and refresh the page every 20 s, to see in the stack-traces if some threads are often running the same methods and which one (hint: the running threads are in state RUNNABLE or sometimes BLOCKED). And while reproducing the crash, we have seen that the used memory increased up to the Xmx value with out of memory errors. So when the memory was high and before the crash, we looked at the heap histogram page of javamelody.
 
 In the heap histogram, we have seen a lot of instances of the DLFileEntry class which were suspects among other objects. In the stack-traces of the running threads, there were often executions of methods of a custom component loading DLFileEntry instances from the database.
 
