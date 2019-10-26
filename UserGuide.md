@@ -76,7 +76,7 @@ See [this page](SpringBootStarter).
 
 ### Jenkins Plugin ###
 
-If you want to monitor a [Jenkins](http://jenkins-ci.org/) server, you can install JavaMelody by pointing and clicking with a [Jenkins plugin](http://wiki.jenkins-ci.org/display/Jenkins/Monitoring).
+If you want to monitor a [Jenkins](http://jenkins-ci.org/) server, you can install JavaMelody by pointing and clicking with a [Jenkins plugin](https://plugins.jenkins.io/monitoring).
 
 For this, open Jenkins and click "Manage Jenkins", "Manage plugins", "Available" then check the plugin called "Monitoring" and click the "Install" button at the bottom of the page. Restart Jenkins after the installation of the plugin.
 
