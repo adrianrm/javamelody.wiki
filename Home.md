@@ -44,7 +44,7 @@ Read the [User's guide](UserGuide) to install JavaMelody.
 
 JavaMelody users' group is at http://groups.google.com/group/javamelody (email: javamelody@googlegroups.com).
 
-There are a [Jenkins plugin](http://wiki.jenkins-ci.org/display/JENKINS/Monitoring) and a [JIRA/Confluence/Bamboo/Bitbucket plugin](https://marketplace.atlassian.com/plugins/net.bull.javamelody) and [other plugins](UserGuide#javamelody-plugins).
+There are a [Jenkins plugin](https://plugins.jenkins.io/monitoring) and a [JIRA/Confluence/Bamboo/Bitbucket plugin](https://marketplace.atlassian.com/plugins/net.bull.javamelody) and [other plugins](UserGuide#javamelody-plugins).
 
 [Roots conference slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) by David Karlsen
 
