@@ -24,7 +24,7 @@ To see what is going on just now, the best is to look at the stack-traces of the
 
 In the heap histogram, we have seen a lot of instances of the DLFileEntry class which were suspects among other objects. The top of the stack-traces of the running threads shows what the threads are currently doing: there were often executions of methods reading data from the database on a socket and these executions were coming from methods of a custom component loading DLFileEntry instances from the database.
 
-By inspecting the source code, we understood that a buggy view mode in this custom component was unfortunately loading all the images of the web site each time some pages were displayed. We fixed it before going live again.
+By inspecting the source code involved in the stack-trace in an IDE, we understood that a buggy view mode in this custom component was unfortunately loading all the images of the web site each time some pages were displayed. We fixed it before going live again.
 
 So when reproducing the issue under load, several stack-traces of the running threads guided us to a hotspot in the code and the heap histogram confirmed the memory problem related to this code.
 
