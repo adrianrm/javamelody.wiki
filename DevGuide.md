@@ -76,7 +76,7 @@ This is an internal reminder of the steps of the release process.
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-spring-boot-starter-version.pom -Dfile=javamelody-spring-boot-starter-version-javadoc.jar -Dclassifier=javadoc
     * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=alfresco-javamelody-addon-version.pom -Dfile=alfresco-javamelody-addon-version.amp
     * https://oss.sonatype.org/ : log in, close and release
-  * **jenkins plugin** (https://github.com/jenkinsci/monitoring-plugin)
+  * **jenkins plugin** (https://github.com/jenkinsci/monitoring-plugin, https://plugins.jenkins.io/monitoring)
     * increment javamelody-core version in pom.xml
     * ~~mvn versions:set -DnewVersion=1.xx.0 -DgenerateBackupPoms=false~~
     * ~~mvn clean deploy~~
@@ -84,7 +84,7 @@ This is an internal reminder of the steps of the release process.
     * ~~mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare~~
     * ~~mvn org.apache.maven.plugins:maven-release-plugin:2.5:perform~~
     * mvn release:prepare release:perform
-    * edit release notes for version: https://plugins.jenkins.io/monitoring
+    * edit release notes for version: https://github.com/jenkinsci/monitoring-plugin
   * **jira / confluence / bamboo / bitbucket plugin**
     * increment javamelody-core version and project's version in https://github.com/javamelody/jira-confluence-javamelody/blob/master/pom.xml
     * mvn clean package to package the jar file in the target directory
