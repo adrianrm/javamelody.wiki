@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * Look further to display the remote user in the current requests, in case of [Jenkins plugin](https://plugins.jenkins.io/monitoring) or [JIRA/Confluence/Bamboo plugin](https://marketplace.atlassian.com/apps/20909/javamelody-monitoring-plugin). And add sessionId attribute in the current requests for the [External API](ExternalAPI). ([PR 873](../pull/873), thanks to _Eugene Kortov_)
+ * added: graph of Usable disk space next to Free disk space (the usable disk space may be lower than the free disk space, [#875](../issues/875)).
 
 ### 1.80.0 ###
 
