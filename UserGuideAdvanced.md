@@ -314,7 +314,7 @@ With the offline viewer tool ([src](../tree/master/javamelody-offline-viewer)), 
 
 For that:
 
-1. First, download the [offline viewer](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.77.0/javamelody-offline-viewer.jar).
+1. First, download the [offline viewer](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.80.0/javamelody-offline-viewer.jar).
 2. Connect to the server to access files and copy a snapshot of the files from the javamelody storage directory to your computer (you may zip the files to do the transfer faster).
 3. If needed, you may also connect to other servers and copy the files from other instances of your application next to the first directory on your computer, to have aggregated data in the reports.
 3. Run the following command on your computer with the downloaded offline viewer `java -Djavamelody.storage-directory=/path/to/javamelody -jar javamelody-offline-viewer.jar` where `/path/to/javamelody` is a directory containing a subdirectory with the data of your application, or several subdirectories for several instances of your application. Your browser is automatically opened to browse the reports on `http://localhost:8080` and you may then change the period displayed.
