@@ -406,7 +406,7 @@ Inspired by [Apache Sirona](http://sirona.incubator.apache.org/)
 
 If you use JPA with a persistence.xml file, you can monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html).
 
-To enable the JPA monitoring with JPA statistics in the reports, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
+_Since 1.81_ and with JPA 2, the JPA monitoring should be always enabled, with JPA statistics in the reports. If it's not in your case, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.0"
@@ -722,7 +722,7 @@ Then the url "monitoring?resource=monitoring.css" will return the content of you
 
 This configuration is for a monitored webapp. For the optional collector server, see [issue 414](../issues/414) instead.
 
-_Since 1.74_, an alternative is to add the `/net/bull/javamelody/resource/themedMonitoring.css` or `/net/bull/javamelody/resource/themedMonitoring.js` files as resources in your application to override or add values in the css and js of the monitoring reports. This is the case in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency.
+_j 1.74_, an alternative is to add the `/net/bull/javamelody/resource/themedMonitoring.css` or `/net/bull/javamelody/resource/themedMonitoring.js` files as resources in your application to override or add values in the css and js of the monitoring reports. This is the case in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency.
 
 ## Using a servlet to display the monitoring reports ##
 
