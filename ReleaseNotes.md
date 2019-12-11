@@ -2,6 +2,7 @@
 
  * fix [#869](../issues/869), `PersistenceException: No Persistence provider for EntityManager`, with Hibernate 5.4 and JPA. And now, the JPA monitoring is always enabled when using JPA 2 directly, even if `<provider>net.bull.javamelody.JpaPersistence</provider>` is not added in persistence.xml.
  * fix [#871](../issues/871), thanks to _Vicente Rossello Jaume_: In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), each current request already displayed once is not displayed anymore after refresh.
+ * fix [#876](../issues/876), StopWatch not displayed in statistics by default.
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [JENKINS-60433](https://issues.jenkins-ci.org/browse/JENKINS-60433): JEP-200 error on HsErrPid.
  * Look further to display the remote user in the current requests, in case of [Jenkins plugin](https://plugins.jenkins.io/monitoring) or [JIRA/Confluence/Bamboo plugin](https://marketplace.atlassian.com/apps/20909/javamelody-monitoring-plugin). And add sessionId attribute in the current requests for the [External API](ExternalAPI). ([PR 873](../pull/873), thanks to _Eugene Kortov_)
  * added: graph of Usable disk space next to Free disk space in "Other charts" (the usable disk space may be lower than the free disk space, [#875](../issues/875)).
