@@ -12,6 +12,7 @@ See also the [Scripts and alerts](ScriptsAndAlerts) page, to get the monitoring 
   * [jmxValue](#jmxvalue)
   * [XML](#xml)
   * [JSON](#json)
+  * [GSON](#gson)
   * [Serialized](#serialized)
   * [API when using a collect server](#api-when-using-a-collect-server)
 
@@ -102,6 +103,11 @@ The monitoring data is also available as JSON over http if the [XStream dependen
 
 The JSON API works the same as the XML API: just use "json" as "format" parameter instead of "xml" in the URLs given above.
 
+### GSON ###
+
+_Since 1.81_, as an alternative to JSON with the XStream dependency, the monitoring data is also available as JSON over http with the Google Gson dependency instead of XStream, if the [Gson dependency](https://search.maven.org/search?q=g:com.google.code.gson%20a:gson) is available in the webapp.
+
+The GSON API works the same as the XML and JSON API: just use "gson" as "format" parameter instead of "xml" in the URLs given above. The format of the JSON results with Gson are a bit different than with XStream.
 
 ### Serialized ###
 
