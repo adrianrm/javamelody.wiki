@@ -107,7 +107,7 @@ The JSON API works the same as the XML API: just use "json" as "format" paramete
 
 _Since 1.81_, as an alternative to JSON with the XStream dependency, the monitoring data is also available as JSON over http with the Google Gson dependency instead of XStream, if the [Gson dependency](https://search.maven.org/search?q=g:com.google.code.gson%20a:gson) is available in the webapp.
 
-The GSON API works the same as the XML and JSON API: just use "gson" as "format" parameter instead of "xml" in the URLs given above. The format of the JSON results with Gson are a bit different than with XStream.
+The GSON API works the same as the XML and JSON APIs: just use "gson" as "format" parameter instead of "xml" in the URLs given above. The format of the JSON results with Gson are a bit different than with XStream.
 
 ### Serialized ###
 
