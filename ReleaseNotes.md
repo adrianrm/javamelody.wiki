@@ -5,6 +5,7 @@
  * fix [#876](../issues/876), StopWatch not displayed in statistics by default.
  * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [JENKINS-60433](https://issues.jenkins-ci.org/browse/JENKINS-60433): JEP-200 error on HsErrPid.
  * Look further to display the remote user in the current requests, in case of [Jenkins plugin](https://plugins.jenkins.io/monitoring) or [JIRA/Confluence/Bamboo plugin](https://marketplace.atlassian.com/apps/20909/javamelody-monitoring-plugin). And add sessionId attribute in the current requests for the [External API](ExternalAPI). ([PR 873](../pull/873), thanks to _Eugene Kortov_)
+ * fix [#884](../issues/884), CircularReferenceException in [External API](ExternalAPI) with JSON for current requests.
  * added: Google Gson dependency as an alternative to the XStream dependency for JSON in the [External API](ExternalAPI) (see [doc](ExternalAPI#gson), [b7adc5b](../commit/b7adc5b)).
  * added: graph of Usable disk space next to Free disk space in "Other charts" (the usable disk space may be lower than the free disk space, [#875](../issues/875)).
  * added: if the monitoring of a Jenkins server is added in the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), the monitoring of Jenkins nodes including builds are automatically added at the same time ([ee06c01](../commit/ee06c01)).
