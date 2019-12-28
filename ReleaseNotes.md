@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ *
+
+### 1.81.0 ###
+
  * fix [#869](../issues/869), `PersistenceException: No Persistence provider for EntityManager`, with Hibernate 5.4 and JPA. And now, the JPA monitoring is always enabled when using JPA 2 directly, even if `<provider>net.bull.javamelody.JpaPersistence</provider>` is not added in persistence.xml.
  * fix [#871](../issues/871), thanks to _Vicente Rossello Jaume_: In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), each current request already displayed once is not displayed anymore after refresh.
  * fix [#876](../issues/876), StopWatch not displayed in statistics by default.
