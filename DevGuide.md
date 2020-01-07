@@ -56,9 +56,9 @@ This is an internal reminder of the steps of the release process.
 
   * Edit Maven password
   * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd
-  * **update [Release notes](ReleaseNotes)** with version
   * **Maven central**
     * https://oss.sonatype.org/ : log in, close and release to publish artefacts in Maven central
+  * **update [Release notes](ReleaseNotes)** with version
   * **jenkins plugin** (https://plugins.jenkins.io/monitoring)
     * edit release notes for version: https://github.com/jenkinsci/monitoring-plugin
   * **jira / confluence / bamboo / bitbucket plugin**
