@@ -55,55 +55,17 @@ The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan
 This is an internal reminder of the steps of the release process.
 
   * Edit Maven password
-  * **javamelody-core** (https://github.com/javamelody/javamelody/tree/master/javamelody-core)
-    * revert files if needed
-    * mvn release:prepare release:perform
-    * tag is created [here](../releases)
-  * ~~Edit version in README.md at https://github.com/javamelody/javamelody/blob/master/README.md~~
-  * **package collector server**: put release version in javamelody-collector-server/pom.xml and clean install
-  * **package spring boot starter**: put release version in javamelody-spring-boot-starter/pom.xml and clean install
-  * **package alfresco add-on**: put release version in alfresco-javamelody/pom.xml and clean install
-  * **increment versions in other pom.xml files**: parent, javamelody-collector-server, javamelody-test-webapp, javamelody-swing, javamelody-for-standalone, javamelody-spring-boot-starter, javamelody-for-spring-boot, javamelody-offline-viewer, javamelody-objectfactory
-  * **draft a new release** with the [tag](../releases) and **upload** jar, war, ~~zip and jira-javamelody.jar~~ files
+  * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd
   * **update [Release notes](ReleaseNotes)** with version
-  * **publish artefacts in Maven central**
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version.jar
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-sources.jar -Dclassifier=sources
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-core-version.pom -Dfile=javamelody-core-version-javadoc.jar -Dclassifier=javadoc
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-collector-server-version.pom -Dfile=javamelody-collector-server-version.war
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-spring-boot-starter-version.pom -Dfile=javamelody-spring-boot-starter-version.jar
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-spring-boot-starter-version.pom -Dfile=javamelody-spring-boot-starter-version-sources.jar -Dclassifier=sources
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=javamelody-spring-boot-starter-version.pom -Dfile=javamelody-spring-boot-starter-version-javadoc.jar -Dclassifier=javadoc
-    * mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=sonatype-nexus-staging -DpomFile=alfresco-javamelody-addon-version.pom -Dfile=alfresco-javamelody-addon-version.amp
-    * https://oss.sonatype.org/ : log in, close and release
-  * **jenkins plugin** (https://github.com/jenkinsci/monitoring-plugin, https://plugins.jenkins.io/monitoring)
-    * increment javamelody-core version in pom.xml
-    * ~~mvn versions:set -DnewVersion=1.xx.0 -DgenerateBackupPoms=false~~
-    * ~~mvn clean deploy~~
-    * ~~mvn versions:set -DnewVersion=1.xy.0-SNAPSHOT -DgenerateBackupPoms=false~~
-    * ~~mvn org.apache.maven.plugins:maven-release-plugin:2.5:prepare~~
-    * ~~mvn org.apache.maven.plugins:maven-release-plugin:2.5:perform~~
-    * mvn release:prepare release:perform
+  * **Maven central**
+    * https://oss.sonatype.org/ : log in, close and release to publish artefacts in Maven central
+  * **jenkins plugin** (https://plugins.jenkins.io/monitoring)
     * edit release notes for version: https://github.com/jenkinsci/monitoring-plugin
   * **jira / confluence / bamboo / bitbucket plugin**
-    * increment javamelody-core version and project's version in https://github.com/javamelody/jira-confluence-javamelody/blob/master/pom.xml
-    * mvn clean package to package the jar file in the target directory
-    * create [release](https://github.com/javamelody/jira-confluence-javamelody/releases) and attach the jar file
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
-    * add version
-  * **sonar plugin**
-    * increment javamelody-core version and project's version in https://github.com/javamelody/sonar-javamelody/blob/master/pom.xml
-    * mvn clean package to package the jar file in the target directory
-    * create [release](https://github.com/javamelody/sonar-javamelody/releases) and attach the jar file
+    * add version from [releases](https://github.com/javamelody/jira-confluence-javamelody/releases)
   * **liferay plugin**
-    * increment javamelody-core version and project's version in https://github.com/javamelody/liferay-javamelody/blob/master/pom.xml
-    * mvn clean package to package the jar file in the target directory
-    * create [release](https://github.com/javamelody/liferay-javamelody/releases) and attach the jar file
-    * Login and [Add new version](https://web.liferay.com/web/evernat/developer-apps) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)
-  * **alfresco plugin**
-    * increment javamelody-core version and project's version in https://github.com/javamelody/alfresco-javamelody/blob/master/pom.xml
-    * mvn clean package to package the amp file in the target directory
-    * create [release](https://github.com/javamelody/alfresco-javamelody/releases) and attach the amp file
+    * Login and [Add new version](https://web.liferay.com/web/evernat/developer-apps) from [releases](https://github.com/javamelody/liferay-javamelody/releases) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies) and in [SpringBootStarter](SpringBootStarter)
   * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
@@ -111,7 +73,6 @@ This is an internal reminder of the steps of the release process.
     * edit user / password in .grails\settings.groovy
     * grails clean && grails compile && grails publish-plugin
     * (See plugin in http://grails.org/plugin/grails-melody ~~http://www.grails.org/plugins.html#plugin/grails-melody-plugin~~)
-  * **publish** [drafted release](../releases)
   * update latest version in [javamelody.org](http://javamelody.org)
   * **twitter announce** https://twitter.com/#!/java_melody
   * **users' group announce** https://groups.google.com/forum/?fromgroups#!forum/javamelody ([example](https://groups.google.com/forum/?fromgroups#!topic/javamelody/w-8Xhi7G5x8))
