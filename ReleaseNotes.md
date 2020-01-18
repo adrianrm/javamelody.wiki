@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- *
+ * improved: in the http sessions, identify the new MS Edge browser as Edg instead of Chrome ([304819f](../commit/304819f)).
 
 ### 1.81.0 ###
 
