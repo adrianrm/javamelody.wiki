@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+ * fix [#889](../issues/889), GSON format should not depend on XStream.
  * improved: in the http sessions, identify the new MS Edge browser as Edg instead of Chrome ([304819f](../commit/304819f)).
 
 ### 1.81.0 ###
