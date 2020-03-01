@@ -4,6 +4,7 @@
  * fix [#889](../issues/889), GSON format should not depend on XStream.
  * improved: in the http sessions, identify the new MS Edge browser as Edg instead of Chrome ([304819f](../commit/304819f)).
  * optimized: when displaying the report, lazy load images in "Other charts" ([cb18db5](../commit/cb18db5)).
+ * clarify that statistics in reports starts at midnight (in the server's time zone), for example "1 day since midnight" ([#891](../issues/891)).
 
 ### 1.81.0 ###
 
