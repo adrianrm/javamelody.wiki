@@ -5,6 +5,7 @@
  * improved: in the http sessions, identify the new MS Edge browser as Edg instead of Chrome ([304819f](../commit/304819f)).
  * optimized: when displaying the report, lazy load images in "Other charts" ([cb18db5](../commit/cb18db5)).
  * clarify that statistics in reports starts at midnight (in the server's time zone), for example "1 day since midnight" ([#891](../issues/891)).
+ * added: log the response status when using the javamelody log parameter ([#888](../pull/888)).
 
 ### 1.81.0 ###
 
