@@ -55,7 +55,6 @@ The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan
 This is an internal reminder of the steps of the release process.
 
   * Edit Maven password
-  * 
   * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd after `set releaseVersion=x.y.z` and `set developmentVersion=x.y.z-SNAPSHOT`
   * **Maven central**
     * https://oss.sonatype.org/ : log in, close and release to publish artefacts in Maven central
