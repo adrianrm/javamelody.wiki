@@ -578,11 +578,11 @@ which implements org.springframework.aop.Pointcut and add the following lines in
 Note : The [documentation](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html#aop-proxying) and [blog](http://spring.io/blog/2007/07/19/debunking-myths-proxies-impact-performance/)
 of Spring AOP advises to use JDK dynamic proxies and not CGLIB, which should pose no problem for facades with separate interfaces and implementations.
 
-  * **Alternative in order to use AspectJ**, in case that proxies don't work (thanks to [Witek Wolejszo](http://touk.pl/blog/2011/03/07/javamelody-spring-and-aspectj/))
+  * **Alternative in order to use Spring's Cglib or AspectJ**, in case that proxies don't work (thanks to [Witek Wolejszo](http://touk.pl/blog/2011/03/07/javamelody-spring-and-aspectj/))
 
 Sometimes proxies can't work is some circumstances, for example if you don't use interfaces.
-In this case, it is possible to use AspectJ with the following context file:
-`net/bull/javamelody/monitoring-spring-aspectj.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
+In this case, it is possible to use Spring's Cglib with the following context file:
+`net/bull/javamelody/monitoring-spring-aop.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aop.xml) in the provided jar, or AspectJ with this context file: `net/bull/javamelody/monitoring-spring-aspectj.xml`, also [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
 `net/bull/javamelody/monitoring-spring.xml`.
 
 You can then use the @MonitoredWithSpring annotation as said above,
