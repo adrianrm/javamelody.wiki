@@ -1,5 +1,7 @@
 ### Next release (master) ###
 
+ *
+
 ### 1.82.0 ###
 
  * fix [#890](../issues/890), warnings on javamelody-prometheus.tld when org.apache.catalina.STRICT_SERVLET_COMPLIANCE=true in Tomcat
