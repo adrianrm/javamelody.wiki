@@ -1,5 +1,7 @@
 ### Next release (master) ###
 
+### 1.82.0 ###
+
  * fix [#890](../issues/890), warnings on javamelody-prometheus.tld when org.apache.catalina.STRICT_SERVLET_COMPLIANCE=true in Tomcat
  * fix [#889](../issues/889), GSON format should not depend on XStream.
  * improved: in the http sessions, identify the new MS Edge browser as Edg instead of Chrome ([304819f](../commit/304819f)).
