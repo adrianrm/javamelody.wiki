@@ -582,7 +582,7 @@ of Spring AOP advises to use JDK dynamic proxies and not CGLIB, which should pos
 
 Sometimes proxies can't work is some circumstances, for example if you don't use interfaces.
 In this case, it is possible to use Spring's Cglib with the following context file:
-`net/bull/javamelody/monitoring-spring-aop.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aop.xml) in the provided jar, or AspectJ with this context file: `net/bull/javamelody/monitoring-spring-aspectj.xml`, also [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
+`net/bull/javamelody/monitoring-spring-aop.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aop.xml) in the provided jar _since 1.82_, or AspectJ with this context file: `net/bull/javamelody/monitoring-spring-aspectj.xml`, also [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
 `net/bull/javamelody/monitoring-spring.xml`.
 
 You can then use the @MonitoredWithSpring annotation as said above,
