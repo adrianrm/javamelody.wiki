@@ -8,7 +8,7 @@
  * fix [#889](../issues/889), GSON format should not depend on XStream.
  * improved: in the http sessions, identify the new MS Edge browser as Edg instead of Chrome ([304819f](../commit/304819f)).
  * optimized: when displaying the report, lazy load images in "Other charts" ([cb18db5](../commit/cb18db5)).
- * clarify that statistics in reports starts at midnight (in the server's time zone), for example "1 day since midnight" ([#891](../issues/891)).
+ * clarify that statistics in reports starts at midnight (in the server's time zone), for example "1 day since midnight" ([#897](../issues/897)).
  * added: log the response status when using the javamelody log parameter ([#888](../pull/888)).
  * added: when [monitoring with Spring](UserGuide#9-business-facades-if-spring) using AspectJ with [net/bull/javamelody/monitoring-spring-aspectj.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml), it can be used Spring's Cglib instead with [net/bull/javamelody/monitoring-spring-aop.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aop.xml) ([ee919d0](../commit/ee919d0)).
 
