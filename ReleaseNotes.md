@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- *
+ * improved: database report on locks for Postgresql 9.2+ ([e349ac0](../commit/e349ac0)).
 
 ### 1.82.0 ###
 
