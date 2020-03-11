@@ -20,8 +20,10 @@ If you have never used PayPal before, then the site will ask you about your cred
 ### Donators ###
 
 
-| **2019**| |
+| **2020**| |
 |:-----------|:----------|
+| Nathan Weisz, Nice software! | $5 USD |
+| **2019**| |
 | Michael Rozenblat | $10 USD |
 | Adam Morris | $25 USD |
 | Rémy Marin ([zefyr.net](http://zefyr.net/)) | €100 EUR |
