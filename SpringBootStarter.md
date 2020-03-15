@@ -95,22 +95,18 @@ Or you may want to use Spring security. For that:
 @Configuration
 @EnableWebSecurity
 public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
-	@Override
-	protected void configure(HttpSecurity http) throws Exception {
-		http.httpBasic().and().authorizeRequests().antMatchers("/monitoring").hasRole("ADMIN")
-				.anyRequest().permitAll();
-	}
+  @Override
+  protected void configure(HttpSecurity http) throws Exception {
+    http.httpBasic().and().authorizeRequests().antMatchers("/monitoring").hasRole("ADMIN").anyRequest().permitAll();
+  }
 
-	@Bean
-	@Override
-	public UserDetailsService userDetailsService() {
-		UserDetails user = User.withDefaultPasswordEncoder().username("user").password("password")
-				.roles("USER").build();
-		UserDetails admin = User.withDefaultPasswordEncoder().username("admin").password("password")
-				.roles("ADMIN").build();
-
-		return new InMemoryUserDetailsManager(user, admin);
-	}
+  @Bean
+  @Override
+  public UserDetailsService userDetailsService() {
+    UserDetails user = User.withDefaultPasswordEncoder().username("user").password("password").roles("USER").build();
+    UserDetails admin = User.withDefaultPasswordEncoder().username("admin").password("password").roles("ADMIN").build();
+    return new InMemoryUserDetailsManager(user, admin);
+  }
 }
 ```
 
