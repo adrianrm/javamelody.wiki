@@ -78,6 +78,42 @@ javamelody.init-parameters.log=true
 # javamelody.init-parameters.monitoring-path=/admin/performance
 ```
 
+## Security
+
+To secure the access to the /monitoring URL, you may want to use javamelody parameters `allowed-addr-pattern` to restrict using a regexp for IP address or `authorized-users` for http basic auth as shown above in Configuration.
+
+Or you may want to use Spring security. For that:
+1. add the starter dependency in pom.xml:
+```xml
+	<dependency>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-security</artifactId>
+	</dependency>
+```
+2. configure Spring security with `.antMatchers("/monitoring").hasRole("ADMIN")` (and http basic auth and in memory user's storage for example):
+```java
+@Configuration
+@EnableWebSecurity
+public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
+	@Override
+	protected void configure(HttpSecurity http) throws Exception {
+		http.httpBasic().and().authorizeRequests().antMatchers("/monitoring").hasRole("ADMIN")
+				.anyRequest().permitAll();
+	}
+
+	@Bean
+	@Override
+	public UserDetailsService userDetailsService() {
+		UserDetails user = User.withDefaultPasswordEncoder().username("user").password("password")
+				.roles("USER").build();
+		UserDetails admin = User.withDefaultPasswordEncoder().username("admin").password("password")
+				.roles("ADMIN").build();
+
+		return new InMemoryUserDetailsManager(user, admin);
+	}
+}
+```
+
 ## Configuration in case of management port
 
 _(Since 1.76)_ 
