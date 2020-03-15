@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * improved: database report on locks for Postgresql 9.2+ ([e349ac0](../commit/e349ac0)).
+ * added: [doc](https://github.com/javamelody/javamelody/wiki/SpringBootStarter#security) to configure security of the monitoring reports in Spring boot, using Spring security for example.
  * added: In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), display an alert in the report of a monitored application with several nodes, if some of the nodes are unavailable ([481da3e](../commit/481da3e)).
 
 ### 1.82.0 ###
