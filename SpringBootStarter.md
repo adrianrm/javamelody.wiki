@@ -113,7 +113,7 @@ javamelody:
 - `http://localhost:8081/actuator/monitoring` is now available
 
 4. Secure the access to the monitoring endpoint:
-See [doc](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html#production-ready-endpoints-security) or use the `authorized-users` or `allowed-addr-pattern` javamelody init-parameters in application.yml/application.properties.
+See [doc](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html#production-ready-endpoints-security) or use the `authorized-users` or `allowed-addr-pattern` javamelody init-parameters in application.yml/application.properties.
 
 ## Or integration without the Spring Boot Starter
   * Add [javamelody-core dependency](UserGuide#dependencies) in your pom.xml.
