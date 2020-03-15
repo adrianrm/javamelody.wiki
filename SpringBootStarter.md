@@ -80,7 +80,7 @@ javamelody.init-parameters.log=true
 
 ## Security
 
-To secure the access to the /monitoring URL, you may want to use javamelody parameters `allowed-addr-pattern` to restrict using a regexp for IP address or `authorized-users` for http basic auth as shown above in Configuration.
+To secure the access to the /monitoring URL, you may want to use the parameters `allowed-addr-pattern` to restrict access using a regexp for IP address or `authorized-users` for http basic auth as shown above in Configuration.
 
 Or you may want to use Spring security. For that:
 1. add the starter dependency in pom.xml:
