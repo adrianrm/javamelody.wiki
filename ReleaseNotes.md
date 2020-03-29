@@ -4,7 +4,7 @@
  * added: If using the `authorized-users` javamelody parameter, you may not want to write the parameter like `user:password` as clear text in configuration or script files, so you can write it like `user:{SHA-256}c33d66fe65ffcca1f2260e6982dbf0c614b6ea3ddfdb37d6142fbec0feca5245` with a one-way hash of the password instead ([92e04f2](../commit/92e04f2)). To compute the hash of the password (with a fixed salt against [rainbow tables](https://en.wikipedia.org/wiki/Rainbow_table)):
    * use the html page at .../monitoring?part=hashPassword in a webapp monitored by javamelody 1.83.0 or later (it is recommended to choose a complex password and the SHA-256 algorithm at least)
    * or use the html page at http://javamelody.org/demo/monitoring?part=hashPassword
-   * or on the command line: `java -cp javamelody-core-1.83.0.jar net.bull.javamelody.internal.common.MessageDigestPasswordEncoder passwordToHash` (_TODO : download javamelody-core-1.83.0.jar_)
+   * or on the command line: `java -cp javamelody-core-1.83.0.jar net.bull.javamelody.internal.common.MessageDigestPasswordEncoder passwordToHash` (_TODO : download javamelody-core-1.83.0.jar or later_)
  * added: [doc](https://github.com/javamelody/javamelody/wiki/SpringBootStarter#security) to configure security of the monitoring reports in Spring boot, using Spring security for example.
  * added: In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), display an alert in the report of a monitored application with several nodes, if some of the nodes are unavailable ([481da3e](../commit/481da3e)).
 
