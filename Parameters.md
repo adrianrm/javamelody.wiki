@@ -64,6 +64,7 @@ For features needing JavaMelody parameters, here is a summary.
 | no-database | Disables the jdbc and sql monitoring and the database reports | false  |
 | obsolete-graphs-days | Retention of obsolete graph files (rrd) in days | 90 | 
 | obsolete-stats-days | Retention of stats files (ser.gz) in days | 365 |
+| max-rrd-disk-usage-mb | Max disk space used by RRD files for graphs, at midnight, in MegaBytes | 20 |
 | csrf-protection-enabled | Enables protection against [CSRF](https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)) on actions such as run GC, invalidate sessions, kill thread by id ... <font size=-5>(Not enabled by default since an attacker would need to know about javamelody in an application and about its URLs and would need to force an administrator to access the monitoring and even in this case, the attacker certainly can't make the application unvailable and can't steal data or anything.)</font> | false |
 | rewrap-datasources | In Tomcat or Jetty, use rewrap strategy instead of rebind of datasources in JNDI for jdbc monitoring | false |
 | locale | Fix the locale of the reports for example to `en_US`, whatever the language in the browser | browser's language |
