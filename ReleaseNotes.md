@@ -7,6 +7,7 @@
    * or use the html page at http://javamelody.org/demo/monitoring?part=hashPassword
    * or on the command line: `java -cp javamelody-core-1.83.0.jar net.bull.javamelody.internal.common.MessageDigestPasswordEncoder passwordToHash` (_TODO : download javamelody-core-1.83.0.jar or later_, _TODO doc in user's guide_)
  * added: [doc](https://github.com/javamelody/javamelody/wiki/SpringBootStarter#security) to configure security of the monitoring reports in Spring boot, using Spring security for example.
+ * added: if using Tomcat, display sources of Tomcat's classes from stack-traces like for the webapp's dependencies ([9907e93](../commit/9907e93)).
  * added: In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), display an alert in the report of a monitored application with several nodes, if some of the nodes are unavailable ([481da3e](../commit/481da3e)).
 
 ### 1.82.0 ###
