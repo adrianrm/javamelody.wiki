@@ -4,7 +4,7 @@
 
 For Bitbucket, see the [next chapter](#Bitbucket). For information on the data center use case with several nodes, see the [Atlassian Data Center](#atlassian-data-center) chapter.
 
-If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a JIRA/Confluence/Bamboo plugin. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file:
+If you want to monitor a [JIRA](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/) or a [Bamboo](http://www.atlassian.com/software/bamboo/) server, you can install JavaMelody easily with a [JIRA/Confluence/Bamboo plugin](https://github.com/javamelody/jira-confluence-javamelody). For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file:
 * in the `atlassian-jira-software-x.x.x/atlassian-jira/WEB-INF/lib` directory for JIRA,
 * in `atlassian-bamboo-x.x.x/atlassian-bamboo/WEB-INF/lib` for Bamboo (or in `Bamboo/webapp/WEB-INF/lib` for older Bamboo)
 * or upload the file with the "Manage apps" or "Plugin manager" in the "Administration" menu for Confluence.
@@ -90,7 +90,7 @@ Read [Weekly, daily or monthly reports by mail](UserGuide#14-weekly-daily-or-mon
 
 # Bitbucket #
 
-If you want to monitor a [Bitbucket](https://www.atlassian.com/software/bitbucket) server, you can install JavaMelody easily with the same plugin as for JIRA/Confluence/Bamboo. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file in the `$BITBUCKET_HOME/shared/plugins/installed-plugins/` directory.
+If you want to monitor a [Bitbucket](https://www.atlassian.com/software/bitbucket) server, you can install JavaMelody easily with the same [plugin](https://github.com/javamelody/jira-confluence-javamelody) as for JIRA/Confluence/Bamboo. For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file in the `$BITBUCKET_HOME/shared/plugins/installed-plugins/` directory.
 
 But unlike in JIRA/Confluence/Bamboo, the access to the monitoring page is not restricted to the administrator, because there is no easy access to the user from the http session and Bitbucket's AuthenticationContext does not give access to the user given the order of servlet filters, so it is recommended to add basic authentication. For example, with a system property like `-Djavamelody.authorized-users=admin:pwd`.
 
