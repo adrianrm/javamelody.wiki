@@ -22,6 +22,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2020**| |
 |:-----------|:----------|
+| David G Tinker | $10 USD |
 | Nathan Weisz, Nice software! | $5 USD |
 | **2019**| |
 | Michael Rozenblat | $10 USD |
