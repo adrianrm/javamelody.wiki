@@ -230,7 +230,7 @@ can be added in the `web.xml` file of the monitored application to restrict acce
 </init-param>
 ```
 
-If the monitored application is a Jenkins, JIRA, Confluence or Bamboo server, the system property -Djavamelody.plugin-authentication-disabled=true can be added to the monitored server in order to disable authentication of the monitoring page in the javamelody plugin and to be able to add the server to a centralized collect server. (A system property like -Djavamelody.allowed-addr-pattern=127\.0\.0\.1 can also be added with the ip address of the collect server.)
+If the monitored application is a Jenkins, JIRA, Confluence or Bamboo server, the system property -Djavamelody.plugin-authentication-disabled=true can be added to the monitored server in order to disable authentication of the monitoring page in the javamelody plugin and to be able to add the server to a centralized collect server. (A system property like `-Djavamelody.allowed-addr-pattern=127\.0\.0\.1` can also be added with the ip address of the collect server.)
 
 Instead of using `allowed-addr-pattern`, for example when you don't know upfront the ip address of the collect server, you may want to secure access with http basic authentication (username and password) in the monitored application. For that, add the following in the `web.xml` file of the monitored application:
 
