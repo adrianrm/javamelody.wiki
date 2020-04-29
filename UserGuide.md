@@ -307,7 +307,7 @@ in the log category corresponding to the name of the filter set in `web.xml` fil
 using Logback or Log4J if present in your application, or using java.util.logging otherwise.
 
 The parameter `storage-directory` is the name of the directory of storage (javamelody by default).
-If the name of the directory starts with '/' (or on Windows, with drive specifier followed by '\\', or if its prefix is "\\"), it is considered as an absolute path,
+If the name of the directory starts with '/' (or on Windows, with drive specifier followed by '\\', or if its prefix is "\\\\"), it is considered as an absolute path,
 otherwise it is considered as relative to the temporary directory
 (`<temp>`  in `TOMCAT_HOME` for tomcat).
 If this parameter is changed later, it is recommended to rename the physical directory at the same time. When using Tomcat, you can use [variable substitution](https://tomcat.apache.org/tomcat-8.0-doc/config/) with system properties in the context xml file or in the web.xml file of your webapp. For example, to set the storage directory relative to the Tomcat home, add the following in the context file of the webapp in Tomcat conf: `<Parameter name='javamelody.storage-directory' value='${catalina.base}/javamelody' override='false'/>`.
