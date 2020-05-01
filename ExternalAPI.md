@@ -72,7 +72,7 @@ Note: There is also a [Nagios plugin](https://github.com/sbower/nagios_javamelod
 
 ### Dump graph as XML or TXT ###
 
-For each graphic displayed, it is also possible to retrieve the values in the graphic as XML or TXT.
+_Since 1.83_, for each graphic displayed, it is also possible to retrieve the values in the graphic as XML or TXT.
 
 For example: 
   * http://localhost:8080/mywebapp/monitoring?graph=usedMemory&period=jour&format=xml
