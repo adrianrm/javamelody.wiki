@@ -10,7 +10,7 @@
  * added: [doc](https://github.com/javamelody/javamelody/wiki/SpringBootStarter#security) to configure security of the monitoring reports in Spring boot, using Spring security for example.
  * added: if using Tomcat, display sources of Tomcat's classes from stack-traces like for the webapp's dependencies ([9907e93](../commit/9907e93)).
  * added: As an external API, dump of graphs values as XML or as TXT, for the choosen period or for all periods ([d11e6a8](../commit/d11e6a8)). See [doc](ExternalAPI#dump-graph-as-xml-or-txt).
- * added: Links to Last value, Dump XML, Dump TXT below the zoomed graphics ([ea20d5c](../commit/ea20d5c)).
+ * added: Links to Last value, Dump XML, Dump TXT below the zoomed graphics ([3967ea2](../commit/3967ea2)).
  * added: In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), display an alert in the report of a monitored application with several nodes, if some of the nodes are unavailable ([481da3e](../commit/481da3e)).
 
 ### 1.82.0 ###
