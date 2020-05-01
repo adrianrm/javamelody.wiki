@@ -9,6 +9,7 @@ See also the [Scripts and alerts](ScriptsAndAlerts) page, to get the monitoring 
   * [HTML](#html)
   * [PDF](#pdf)
   * [PNG and lastValue](#png-and-lastvalue)
+  * [Dump graph as XML or TXT](#dump-graph-as-xml-or-txt)
   * [jmxValue](#jmxvalue)
   * [XML](#xml)
   * [JSON](#json)
@@ -68,6 +69,28 @@ Usual graphics names include:
 Note: The lastValue and jmxValue API may be used in a [Munin](http://munin.projects.linpro.no/) or [Nagios](http://www.nagios.org/) plugin, to make your own graphics or alerts using something like [this](https://github.com/coderholic/munin-popularity-plugins).
 
 Note: There is also a [Nagios plugin](https://github.com/sbower/nagios_javamelody_plugin) by Shawn Bower based on a command reading the last values in the RRD files (it starts a JVM for each value, which may not scale a lot).
+
+### Dump graph as XML or TXT ###
+
+For each graphic displayed, it is also possible to retrieve the values in the graphic as XML or TXT.
+
+For example: 
+  * http://localhost:8080/mywebapp/monitoring?graph=usedMemory&period=jour&format=xml
+  * http://localhost:8080/mywebapp/monitoring?graph=usedMemory&period=jour&format=txt
+
+The graph parameter can be the same as for the [lastValue](#png-and-lastvalue).
+
+The period parameter can be:
+  * `jour`
+  * `semaine`
+  * `mois`
+  * `annee`
+  * `tout`
+  * or a range like `2020-03-17%7C2020-05-11`
+
+When the period parameter is `tout`, the dump contains all the values, for all the periods, like [rrddump](https://oss.oetiker.ch/rrdtool/doc/rrddump.en.html). Otherwise, the dump contains the average values in the highest resolution available for the choosen period, like [rrdfetch](https://oss.oetiker.ch/rrdtool/doc/rrdfetch.en.html).
+
+Links below zoomed graphics are provided for this.
 
 ### jmxValue ###
 
