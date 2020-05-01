@@ -86,7 +86,7 @@ The period parameter can be:
   * `mois`
   * `annee`
   * `tout`
-  * or a range like `2020-03-17%7C2020-05-11`
+  * or a customized range like `2020-03-17%7C2020-05-11`
 
 When the period parameter is `tout`, the dump contains all the values, for all the periods, like [rrddump](https://oss.oetiker.ch/rrdtool/doc/rrddump.en.html). Otherwise, the dump contains the average values in the highest resolution available for the choosen period, like [rrdfetch](https://oss.oetiker.ch/rrdtool/doc/rrdfetch.en.html).
 
