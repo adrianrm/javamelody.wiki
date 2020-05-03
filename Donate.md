@@ -2,16 +2,20 @@
 
 **You can support the JavaMelody project by making a donation like $10. It will be used to buy hardware or hosting services.**
 
-<table><tr><td align='center'>
-<a href='https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2E5AT6SXBA4JS'><img src='https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif' /></a>
-<br />
-<b>in US-Dollars</b>
+<table><tr>
+<td align='center'><b><a href='https://github.com/sponsors/evernat'>❤️ Sponsor</a> <br/> as GitHub sponsor</b>
 </td><td align='center'>
 or<br>
 </td><td align='center'>
 <a href='https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=62HZLCPN8WEE2'><img src='https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif' /></a>
 <br />
 <b>in Euros</b>
+</td><td align='center'>
+or<br>
+</td><td align='center'>
+<a href='https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2E5AT6SXBA4JS'><img src='https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif' /></a>
+<br />
+<b>in US-Dollars</b>
 </td></tr>
 </table>
 <br />
