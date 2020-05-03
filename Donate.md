@@ -21,6 +21,12 @@ or<br>
 <br />
 If you have never used PayPal before, then the site will ask you about your credit card details, your country, address and your home phone number. This information is required by PayPal to do the money transaction and is not required by or visible to the JavaMelody project.</blockquote>
 
+### GitHub sponsors ###
+
+| **2020**| |
+|:-----------|:----------|
+| Eugene Kortov | May |
+
 ### Donators ###
 
 
