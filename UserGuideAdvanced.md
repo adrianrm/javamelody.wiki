@@ -288,7 +288,7 @@ When starting your webapp:
 // name of the application in the collect server (if null, "contextPath_hostname" will be used)
 String applicationName = "AwesomeApp";
 // url of the collect server
-URL collectServerUrl = new URL("http://11.22.33.44:8080");
+URL collectServerUrl = new URL("http://11.22.33.44:8080/");
 // url of the application node to be called by the collect server to collect data
 URL applicationNodeUrl = new URL("http://myhost:8080/mywebapp");
 net.bull.javamelody.MonitoringFilter.registerApplicationNodeInCollectServer(
