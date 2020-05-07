@@ -104,7 +104,7 @@ The plugin does not work as is in Fisheye when using "Manage add-ons", because o
 
 # Atlassian Data Center #
 
-You can use the same JavaMelody monitoring plugin with [Atlassian Data Center](https://www.atlassian.com/enterprise/data-center): JIRA Data Center, Confluence Data Center and Bitbucket Data Center. For that, install the plugin in your data center, as said above for a single server. _(Official compatibility as a data center compliant add-on is under review by Atlassian - February 2019.)_ 
+You can use the same JavaMelody monitoring plugin with [Atlassian Data Center](https://www.atlassian.com/enterprise/data-center): JIRA Data Center, Confluence Data Center and Bitbucket Data Center. For that, install the plugin in your data center, as said above for a single server. _(Officialy approved as a data center compliant add-on by Atlassian in February 2019, but can not yet be published as such, DCHELP-697.)_ 
 
 For information on the behavior of the plugin when used in a data center with several nodes, the plugin behaves on each node of a cluster like it would on a single server environment, independently of the other nodes. So the data displayed in the monitoring reports is the data for a single node. And the data is stored on the hard drive for each node separately. (You can use the storage directory parameter as said above to configure where you want to store the data. It is recommended to store the data outside of the "shared home" of the data center.)
 
