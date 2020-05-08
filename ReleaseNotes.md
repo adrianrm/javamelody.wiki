@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ *
+
+### 1.83.0 ###
+
  * improved: If there are http or sql requests with many dynamic values like "/get/entity/10" or "select * from table where id in (123, 456)" (dynamic values in sql without binded parameters), you should already use the [javamelody parameters](UserGuide#6-optional-parameters) `http-transform-pattern` or `sql-transform-pattern`, in order to limit disk IO and disk space usage for the statistics and RRD graphs. If you forget that, some RRD files will now be automatically deleted everyday at midnight to limit the disk space used by RRD files under 20 MB. You may configure that limit with the javamelody parameter `max-rrd-disk-usage-mb` (20 by default). And old statistics and graphs are automatically deleted like before. ([553b323](../commit/553b323))
  * fix in the [Liferay plugin](LiferayPlugin), to allow JDBC monitoring in Tomcat in an OSGi environment (Liferay 7+), [PR 15](https://github.com/javamelody/liferay-javamelody/pull/15) thanks to _Adrian Rodriguez_.
  * fix [#910](../issues/910) In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), only one instance registered when using MonitoringFilter.registerApplicationNodeInCollectServer in several instances.
