@@ -912,6 +912,12 @@ Or, if you want BASIC authentication with username and password, but do no want 
 ...
 ```
 
+_Since 1.83,_ you may not want to write the parameter like `user1:pwd1` as clear text in configuration or script files, so you can write it like `user1:{SHA-256}c375ad9edb07c1f1ce9c6868f6c4b4af1da7cb777abfcda713d86f09e992ece8` with a one-way hash of the password instead. To compute the hash of the password (with a fixed salt against [rainbow tables](https://en.wikipedia.org/wiki/Rainbow_table)):
+- use the html page at .../monitoring?part=hashPassword in a webapp monitored by javamelody 1.83.0 or later (it is recommended to choose a complex password and the SHA-256 algorithm at least)
+- or use the html page at http://javamelody.org/demo/monitoring?part=hashPassword
+- or on the command line: `java -cp javamelody-core-1.83.0.jar net.bull.javamelody.internal.common.MessageDigestPasswordEncoder passwordToHash` (Download [javamelody-core-1.83.0.jar](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.83.0/javamelody-core-1.83.0.jar))
+
+
 ### 17. SecurityManager ###
 
 If your are one of the rare people with a security manager enabled in your server, there will be
