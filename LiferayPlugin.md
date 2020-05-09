@@ -19,6 +19,39 @@ Then, if you want to monitor the SQL requests executed by Liferay and the jdbc c
 ```
 jdbc.default.jndi.name=jdbc/LiferayPool
 ```
+
+  * From Liferay 7.0, also modify the default `module.framework.system.packages.extra`to add the package `org.apache.naming.factory`.
+Example with the portal properties of Liferay Portal 7.2 from https://docs.liferay.com/ce/portal/7.2-latest/propertiesdoc/portal.properties.html#Module Framework
+```
+   module.framework.system.packages.extra=\
+        com.ibm.crypto.provider,\
+        com.ibm.db2.jcc,\
+        com.microsoft.sqlserver.jdbc,\
+        com.mysql.cj.jdbc,\
+        com.mysql.jdbc,\
+        com.p6spy.engine.spy,\
+        com.sun.security.auth.module,\
+        com.sybase.jdbc4.jdbc,\
+        oracle.jdbc,\
+        org.postgresql,\
+        org.hsqldb.jdbc,\
+        org.mariadb.jdbc,\
+        sun.misc,\
+        sun.net.util,\
+        sun.security.provider,\
+        \
+        #
+        # WebSocket Support
+        #
+        \
+        com.ibm.websphere.wsoc,\
+        io.undertow.websockets.jsr,\
+        javax.websocket,\
+        javax.websocket.server,\
+        org.apache.tomcat.websocket.server,\
+        weblogic.websocket.tyrus,\
+        org.apache.naming.factory
+```
   * Add a resource link with a name starting with "jdbc/" in the ```$TOMCAT_HOME/conf/context.xml``` file:
 ```xml
 <Context>
