@@ -22,7 +22,7 @@ jdbc.default.jndi.name=jdbc/LiferayPool
 
   * From Liferay 7.0, also modify the default `module.framework.system.packages.extra` in `portal-ext.properties` to add the package `org.apache.naming.factory`.
 
-Example with the portal properties of Liferay Portal 7.2 from https://docs.liferay.com/ce/portal/7.2-latest/propertiesdoc/portal.properties.html#Module Framework
+Example with the portal properties of Liferay Portal 7.2 from https://docs.liferay.com/ce/portal/7.2-latest/propertiesdoc/portal.properties.html#Module%20Framework
 ```
    module.framework.system.packages.extra=\
         com.ibm.crypto.provider,\
